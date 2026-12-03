@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "a103d97c086ed78c",
+  "release": "2ce9f15ce26fa694",
   "sourceHTMLSHA256": "ea080a0d421e347981a8c3a9c3533d079ec41b6dae8596a9102ef1d29c52e655",
-  "indexHTMLSHA256": "d7bb2a50cce50a6c469beaed5fbf92837d66590d9831853d3f5a528e5c381332",
+  "indexHTMLSHA256": "5a51c7270479af61b8200c4e752c1bde7e0932adc380e024abf8e0095b158db8",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -13,30 +13,91 @@
   "maps": 31,
   "embeddedPlayerPayloadUnchanged": true,
   "translation": "English presentation labels only. Raw names, source-name disclosures, codes, select machine values and game data stay unchanged. English search aliases added.",
-  "menu": "Direct Items / Monsters / Maps. No welcome banner, hero artwork or slogans. Compact data totals.",
-  "offlinePrecacheAssets": 10,
+  "menu": "Direct Items / Monsters / Maps / Classes & Jobs. No welcome banner, hero artwork or slogans. Compact data totals.",
+  "jobsSourceCounts": {
+    "class": 165,
+    "class_str": 165,
+    "class__m_strlinkclassskill": 1650,
+    "classskill": 504,
+    "classskill_str": 504,
+    "skill": 77,
+    "skill_str": 77,
+    "force": 88,
+    "force_str": 88
+  },
+  "jobDescriptionsAvailable": false,
+  "offlinePrecacheAssets": 12,
   "tests": {
-    "release": "a103d97c086ed78c",
-    "result": "RF DB ENGLISH PWA PASS",
-    "browser": "Workspace Chromium; physical Android installation not performed",
-    "branding": "Document title/header/manifest are RF DB. Supplied Drive rf_black.ico is copied byte-for-byte as favicon and used to derive 192/512/maskable/touch icons. Largest native source image is 256px.",
-    "simpleMenu": "Items | Monsters | Maps; promotional hero, welcome text and artwork removed; compact totals only.",
-    "english": "Checked initial catalogue, item tooltip, armor tooltip, monster catalogue/spoiler, maps, legend, local monster popup, drop list, nested loot tooltip and concise PWA help for untranslated Indonesian UI labels. Source-name disclosures intentionally remain raw.",
-    "filterIntegrity": "Every category count matches raw D.items filtering; English option labels preserve original machine values. Combined weapon/type/grade/race/level filter, 7,158 helmet rows, English Helmet search and original suffix/code search passed.",
-    "itemIntegrity": "Wind Beam Saber retains original attack 375–633, translated Movement speed +1.00 and Right hand. Shared armor kind/grade remain consistent. Original glove name disclosure exact.",
-    "mapIntegrity": "524 known-spawn monsters and 20 known-level maps shown by default. Exact marker opens local popup without changing map viewBox. Hobo Rover still 648 possible items across 14 active loot pools; nested item spoiler works.",
-    "responsiveWidths": [
-      320,
-      390,
-      768,
-      1100
+    "release": "2ce9f15ce26fa694",
+    "status": "PASS",
+    "browserHarness": "rf-pwa-preview/rf-jobs-checks.html",
+    "browserResult": "RF DB JOBS PWA PASS",
+    "sourceDriveId": "19scYdlosYQIrEmTwzbPT0r0lOLBMjlvS",
+    "sourceFile": "google_drive/rf-db-jobs-skills-20261203-154048-ad4aa0.zip",
+    "sourceMD5": "670a5bd7b2196668b1e886c3acaf359d",
+    "sourceSHA256": "155f57006e5f1113076c71845b87b125df36a71285bbd0132eaf66272d58c8db",
+    "sourceCRC": "PASS",
+    "allNineTablesExactInPackagedJS": true,
+    "counts": {
+      "class": 165,
+      "class_str": 165,
+      "class__m_strlinkclassskill": 1650,
+      "classskill": 504,
+      "classskill_str": 504,
+      "skill": 77,
+      "skill_str": 77,
+      "force": 88,
+      "force_str": 88
+    },
+    "namedJobs": 60,
+    "unnamedClassRecordsExcluded": 105,
+    "directClassSkillLinks": 137,
+    "unresolvedClassSkillLinks": 0,
+    "duplicateSkillCodes": {
+      "8F04A": 2,
+      "4F074": 2,
+      "7F09B": 2,
+      "8F0C5": 2,
+      "4F16E": 2,
+      "4F16F": 2,
+      "4F170": 2,
+      "7F19A": 2,
+      "8F1C2": 2,
+      "8F1C3": 2,
+      "8F1C4": 2
+    },
+    "scope": "Static GoMMO data only; no live server, PT, service, character, account or DB operations.",
+    "descriptions": {
+      "available": false,
+      "ui": "Explicit Not supplied in server export",
+      "needed": "Matching GoMMO client tooltip/description text; do not invent or use public RF descriptions"
+    },
+    "browserTests": [
+      "English interface, exact four-menu navigation, supplied icon",
+      "Unchanged 50664 items / 1317 monsters / 31 maps",
+      "Item categories, grades, armor PT labels, raw-name search and source stats",
+      "Monster default hide 524 and map default hide 20",
+      "Hobo Rover 648 possible items / 14 pools; same local exact-marker popup and nested item info",
+      "Responsive original UI and jobs / expanded skills at 320 / 390 / 768 / 1100 px",
+      "All 60 named jobs render every linked source skill variant",
+      "Accretia 3 / Bellato 4 / Cora 4 base trees",
+      "Same-class branch diagrams and separate complete cross-class arrays",
+      "Duplicate skill code variants not overwritten",
+      "Howl HP FP SP cost / raw action delay / source seconds",
+      "Job code search and empty-state; reset and return to original Items",
+      "All three skill libraries page 24 records; no guessed race mask filters",
+      "Repo-relative English PWA manifest, 12 precached resources including jobs-data.js and jobs.js",
+      "Existing installed worker Update path succeeded twice"
     ],
-    "pwa": "English standalone manifest, repo-relative scope and ten cached app files verified; flat icon paths and icon decoding verified.",
-    "upgrade": "Existing Novus Guide release 4a3699e127262926 at /novus-guide/ was upgraded using its real Perbarui button to RF DB a103d97c086ed78c at the same URL; page reload and Offline ready succeeded.",
-    "offline": "After stopping the HTTP server, the upgraded RF DB was reloaded with HTTP 200 from the service worker; English UI and supplied icon rendered; live code search igafb04 returned the four correct glove variants with translated Armor type/Grade/Base defense fields.",
-    "payload": "Embedded compressed game-data blob is byte-for-byte identical to the original delivered HTML: 50,664 items, 1,317 monsters and 31 maps.",
-    "distribution": "ZIP CRC check passed; 14 files, all directly at root with no icons subfolder.",
-    "limitations": "Install eligibility, OS launcher label/icon refresh and actual Android installation require the user's HTTPS deployment and Android device. Source proper names are retained, not invented translations."
+    "localTests": [
+      "15 exporter safety tests PASS",
+      "Node jobs.js syntax PASS",
+      "ZIP CRC PASS",
+      "All nine job-source tables exact roundtrip to jobs-data.js",
+      "Player payload unchanged asserted by builder"
+    ],
+    "physicalAndroidInstallTested": false,
+    "publishedToGitHub": false
   },
   "files": {
     ".nojekyll": {
@@ -44,16 +105,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "README.md": {
-      "bytes": 5638,
-      "sha256": "86468307aeb64cd92bc981b7b6d1a463a7211815a82a42e4055d11a88e88c8af"
+      "bytes": 7490,
+      "sha256": "40f9a26225f4551877caf0caf248adf7e58a9a57a1745186e9e83b55cee92cfc"
     },
     "app-install.css": {
-      "bytes": 2429,
-      "sha256": "7f73ad261fbf532f0650a3e2d79359998e5582b5f234ec14d859675aa45f1075"
+      "bytes": 13320,
+      "sha256": "a393ef4437b06516dc2ef3282adb70e906a1fdf7b82c125a52ca20ac4a3516e2"
     },
     "app-install.js": {
-      "bytes": 3191,
-      "sha256": "b60d3bc1191bc9c2e98da47467bed0a3157c341dbcca24f5fccca861c434c657"
+      "bytes": 3190,
+      "sha256": "b83acf1051109247b030035ec298c313bf06fb394d0800800e1fbd4ee5518029"
     },
     "apple-touch-icon.png": {
       "bytes": 10612,
@@ -76,20 +137,28 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14441959,
-      "sha256": "d7bb2a50cce50a6c469beaed5fbf92837d66590d9831853d3f5a528e5c381332"
+      "bytes": 14442472,
+      "sha256": "5a51c7270479af61b8200c4e752c1bde7e0932adc380e024abf8e0095b158db8"
+    },
+    "jobs-data.js": {
+      "bytes": 2552497,
+      "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
+    },
+    "jobs.js": {
+      "bytes": 12063,
+      "sha256": "54ac26477e095e7207c757e07e85234e3ff53334abac95ed3eee26be00097017"
     },
     "manifest.webmanifest": {
-      "bytes": 810,
-      "sha256": "49646a59976cec62f33c3c73cf680cca2a7e943b52fce3b9060168a69943a4b4"
+      "bytes": 827,
+      "sha256": "1162e998bb43f758b23c25d410636bda6959ea6074e0099de36c7705e0cc64db"
     },
     "maskable-512.png": {
       "bytes": 26386,
       "sha256": "305813f60d02cde2ba2163bf09cb6211915157930e6167b6df008beb0cfb9dcf"
     },
     "sw.js": {
-      "bytes": 2077,
-      "sha256": "809991de7a092282fa8ae69aa5d7c212b40b599ce203fd15846c997d432f2238"
+      "bytes": 2108,
+      "sha256": "36f67bc777b11588b7a385e14fb7de7a66a67da7b3967781132bec99b7119df9"
     }
   }
 }

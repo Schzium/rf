@@ -2,14 +2,14 @@
   "id": "./",
   "name": "RF DB",
   "short_name": "RF DB",
-  "description": "RF Online database: items, monsters, drops and spawn maps. Offline after the first download.",
+  "description": "RF Online database: items, monsters, drops, spawn maps, classes and skills. Offline after the first download.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0f171c",
-  "theme_color": "#10191e",
+  "background_color": "#ffffff",
+  "theme_color": "#15130e",
   "categories": [
     "games",
     "reference"

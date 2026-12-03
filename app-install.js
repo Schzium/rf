@@ -22,7 +22,7 @@
  window.addEventListener('load',async()=>{
   try{
    registration=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
-   if(navigator.serviceWorker.controller)connection();else say('Preparing offline (~15 MB). Keep this page open…');
+   if(navigator.serviceWorker.controller)connection();else say('Menyiapkan offline (~15 MB). Jangan tutup dulu…');
    showUpdate();
    registration.addEventListener('updatefound',()=>{
     const worker=registration.installing;if(!worker)return;
