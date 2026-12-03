@@ -6,6 +6,9 @@
  const controlledAtStart=Boolean(navigator.serviceWorker?.controller);
  const say=text=>{status.textContent=text};
  const standalone=()=>window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ const check=document.getElementById('pwa-check');
+ const checkNow=async()=>{if(!registration)return;if(!navigator.onLine){connection();return}try{if(check)check.disabled=true;say('Checking for updates…');await registration.update();if(registration.waiting)showUpdate();else if(!registration.installing)connection()}catch{say('Could not check for updates. Try again when online.')}finally{if(check)check.disabled=false}};
+ if(check)check.onclick=checkNow;
  const showUpdate=()=>{if(registration?.waiting){update.hidden=false;say('An update is ready.')}};
  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;if(!standalone())install.hidden=false});
  install.addEventListener('click',async()=>{
@@ -22,7 +25,7 @@
  window.addEventListener('load',async()=>{
   try{
    registration=await navigator.serviceWorker.register('./sw.js',{scope:'./',updateViaCache:'none'});
-   if(navigator.serviceWorker.controller)connection();else say('Menyiapkan offline (~15 MB). Jangan tutup dulu…');
+   if(navigator.serviceWorker.controller)connection();else say('Preparing offline (~18 MB). Keep this page open…');
    showUpdate();
    registration.addEventListener('updatefound',()=>{
     const worker=registration.installing;if(!worker)return;
@@ -31,6 +34,7 @@
      if(worker.state==='redundant'&&!navigator.serviceWorker.controller)say('Offline download is incomplete. Reload when online.');
     });
    });
+   if(registration.active&&navigator.onLine)registration.update().catch(()=>{});
    await navigator.serviceWorker.ready;connection();
    // Check again on returning to a long-open installed app; failures are harmless offline.
    document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&navigator.onLine)registration.update().catch(()=>{})});
