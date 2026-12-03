@@ -4,10 +4,10 @@ Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_bla
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_PLAYER_JOBS.zip`.
+1. Ekstrak `RF_DB_ITEM_IMAGES.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
-4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
+4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
 5. `index.html` harus langsung di root repository. Jangan unggah ZIP saja, dan jangan membungkus semua file di dalam folder tambahan.
 
 Jika sebelumnya sudah mengunggah paket Novus Guide, unggah paket ini ke **repository dan lokasi yang sama**, pilih mengganti file dengan nama yang sama, lalu commit. Folder `icons` lama boleh dibiarkan; RF DB tidak menggunakannya lagi. Tidak perlu menghapus isi repository atau data aplikasi untuk memperbarui.
@@ -50,7 +50,19 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 - **5 nama parsial** mempertahankan kata sumber yang masih terbaca, tanpa mengarang bagian yang hilang.
 - **8 record tidak punya nama English utuh**: UI menulis **Name unavailable · [jenis]**, bukan menampilkan deretan tanda tanya atau menebak nama.
 - Semua nama asli tetap tersimpan dan dapat dicari/dibuka di Original source name, termasuk asal nama pengganti. Identitas, varian, statistik, PT, grade dan data drop tidak berubah.
-- Masih ada **325 ikon item tanpa sumber terverifikasi**: 320 komponen MAU, 3 armor, 2 ammo. Ini ditandai sebagai ikon tidak tersedia; tidak dipalsukan. Audit kategori ada di **ITEM_AUDIT.csv**.
+- Audit gambar lanjutan menemukan bahwa file ada belum tentu berisi gambar item. Hasil lengkap terbaru ada pada bagian audit gambar di bawah dan CSV yang disertakan.
+
+### Audit gambar — seluruh 50.664 item
+
+- Keberadaan file saja **bukan** bukti ada artwork. Pemeriksaan sebelumnya keliru menghitung file bertuliskan **Default / NO IMAGE** sebagai gambar item; hitungan itu dikoreksi di revisi ini.
+- **54 entri MAU kepala/badan diperbaiki**, memakai 18 tile dari sprite sumber. Halaman kepala dan badan pada folder ikon hasil ekstraksi tertukar. Halaman lengan, kaki, shoulder dan back diperiksa terpisah dan **tidak** ikut ditukar.
+- **119 file placeholder** ditolak sebagai artwork: 18 Force `Not Available` dan 101 gambar referensi dari beberapa kategori. Bukan diganti gambar item lain.
+- Hasil: **50.220 entri memiliki gambar**, **444 entri belum memiliki gambar terverifikasi**. Rinciannya: MAU 320, weapon 90, tools/other 22 (termasuk 18 Force `Not Available`), material 5, ammo 4, armor 3.
+- Force memiliki 94 record: **76 memakai artwork**, 18 record sumber bernama `Not Available` ditandai Image unavailable, bukan gambar NO IMAGE yang dianggap berhasil.
+- Semua entri tetap dapat dicari; tidak ada item dihapus atau disembunyikan untuk memperbagus persentase. Gambar kosong memakai simbol netral dan keterangan seragam pada katalog/detail/drop.
+- **3.948 file gambar tersisa berhasil didecode di Python dan browser.** Audit CSV mencatat setiap item, record sumber/indeks, status gambar dan alasan gap. Ini bukan klaim verifikasi visual manual terhadap seluruh 50.220 varian.
+- **320 gap MAU memakai indeks sumber 100**, yang tidak memiliki artwork sesuai pada paket kiriman. Memperbaiki semuanya memerlukan aset client yang cocok; tidak diisi dengan bagian MAU mirip/indeks terdekat.
+- Data item, nama mentah, grade, PT, statistik, probability/drop, monster, map dan spawn tetap sama. Berkas sumber kanonik tidak ditimpa; koreksi hanya diterapkan pada gambar saat build.
 
 ### Map / monster
 
@@ -70,14 +82,14 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 
 ### Upload dan update
 
-Upload **seluruh 18 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tekan **Check updates**. Bila masih belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
+Upload **seluruh 20 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tekan **Check updates**. Bila masih belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
 
 ## Batasan & sumber
 
 - Data GoMMO tertanam **tidak diubah**: 50.664 item, 1.317 monster, 31 map; grade/PT/drop/spawn sama dengan revisi sebelumnya.
 - English adalah lapisan tampilan. Nilai filter internal, nama asli sumber, kode item/monster/map dan angka tetap utuh. Nama item/map sebagai proper name tidak dikarang ulang. Pencarian juga menerima label jenis item dalam English.
 - Jenis armor berasal dari persyaratan PT; entri tanpa catatan tetap **Not recorded**, bukan ditebak dari nama.
-- 159 entri memakai ikon referensi kode yang sama; 325 entri belum punya ikon terverifikasi. Gambar custom bisa berbeda.
+- Setelah file placeholder ditolak, **58 entri** masih memakai gambar referensi kode yang benar-benar berisi artwork. **444 entri** belum punya gambar terverifikasi. Gambar custom bisa berbeda.
 - Ikon aplikasi memakai sumber ICO yang diberikan (resolusi maksimum 256×256). Ukuran 512 merupakan hasil resize, bukan klaim aset sumber 512. Varian maskable diberi ruang aman agar logo tidak terpotong.
 - Tidak ada analytics, login atau koneksi ke server game. Seluruh aset runtime berasal dari origin Pages yang sama; data/gambar game sudah tertanam.
 - Cache tidak permanen: Android/Chrome dapat menghapusnya karena ruang rendah atau penghapusan data browser. Buka saat online untuk menyimpan kembali.

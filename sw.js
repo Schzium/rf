@@ -1,6 +1,6 @@
 /* Generated release. All URLs are scoped to this repo, never the domain root. */
 'use strict';
-const VERSION='4765aa0732b8ee09';
+const VERSION='7f7810d3525e6c20';
 const PREFIX='novus-guide:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const FILES=["./jobs-data.js", "./jobs-art.js", "./jobs.js", "./index.html", "./app-install.js", "./app-install.css", "./english-ui.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./maskable-512.png", "./apple-touch-icon.png", "./favicon.ico"];

@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "4765aa0732b8ee09",
+  "release": "7f7810d3525e6c20",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "116ce7d20110272ddbc51cc467e78f68ed2f51dd310bc5200c2e67546cdf279f",
+  "indexHTMLSHA256": "20bf5684563bcca59a477caeabb1ff47359737dbdbeff9c14c7fab4c5e52a45a",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -11,7 +11,1229 @@
   "items": 50664,
   "monsters": 1317,
   "maps": 31,
-  "embeddedPlayerPayloadUnchanged": true,
+  "embeddedPlayerPayloadUnchanged": false,
+  "gameplayDataUnchanged": true,
+  "itemImageAudit": {
+    "totals": {
+      "itemsAudited": 50664,
+      "imageFilesDecoded": 3948,
+      "available": 50220,
+      "unavailable": 444,
+      "previouslyReportedMissing": 325,
+      "falseImagesRejected": 119,
+      "correctedMAUHeadBodyRows": 54,
+      "correctedUniqueTiles": 18,
+      "realExactCodeReferenceRows": 58
+    },
+    "categories": {
+      "Aksesori": {
+        "items": 2800,
+        "available": 2800
+      },
+      "Alat & lainnya": {
+        "items": 758,
+        "available": 736,
+        "unavailable": 22
+      },
+      "Amunisi": {
+        "items": 408,
+        "available": 404,
+        "unavailable": 4
+      },
+      "Armor": {
+        "items": 34462,
+        "available": 34459,
+        "unavailable": 3
+      },
+      "Consumable": {
+        "items": 443,
+        "available": 443
+      },
+      "Komponen MAU": {
+        "items": 492,
+        "unavailable": 320,
+        "available": 172
+      },
+      "Material": {
+        "items": 2195,
+        "available": 2190,
+        "unavailable": 5
+      },
+      "Perisai": {
+        "items": 1717,
+        "available": 1717
+      },
+      "Senjata": {
+        "items": 7265,
+        "available": 7175,
+        "unavailable": 90
+      },
+      "Siege kit": {
+        "items": 16,
+        "available": 16
+      },
+      "Tiket & portal": {
+        "items": 108,
+        "available": 108
+      }
+    },
+    "corrections": [
+      {
+        "row": 6469,
+        "code": "unhe022",
+        "name": "Advance Catapult Head",
+        "key": "unithead/4",
+        "page": 0,
+        "index": 4
+      },
+      {
+        "row": 6470,
+        "code": "unhe002",
+        "name": "Advance Goliath Head",
+        "key": "unithead/1",
+        "page": 0,
+        "index": 1
+      },
+      {
+        "row": 6510,
+        "code": "unhe021",
+        "name": "Catapult Head",
+        "key": "unithead/4",
+        "page": 0,
+        "index": 4
+      },
+      {
+        "row": 6553,
+        "code": "unhe001",
+        "name": "Goliath Head",
+        "key": "unithead/1",
+        "page": 0,
+        "index": 1
+      },
+      {
+        "row": 6626,
+        "code": "unup021",
+        "name": "Normal Armor",
+        "key": "unitupper/4",
+        "page": 1,
+        "index": 4
+      },
+      {
+        "row": 6646,
+        "code": "unup001",
+        "name": "Pressed Armor",
+        "key": "unitupper/1",
+        "page": 1,
+        "index": 1
+      },
+      {
+        "row": 8632,
+        "code": "unhe026",
+        "name": "Correct Brain Head",
+        "key": "unithead/4",
+        "page": 0,
+        "index": 4
+      },
+      {
+        "row": 8812,
+        "code": "unhe006",
+        "name": "Exact Head",
+        "key": "unithead/1",
+        "page": 0,
+        "index": 1
+      },
+      {
+        "row": 11429,
+        "code": "unhe027",
+        "name": "Far Sight Brain Head",
+        "key": "unithead/4",
+        "page": 0,
+        "index": 4
+      },
+      {
+        "row": 11720,
+        "code": "unhe007",
+        "name": "Hard Exact Head",
+        "key": "unithead/1",
+        "page": 0,
+        "index": 1
+      },
+      {
+        "row": 12923,
+        "code": "unup006",
+        "name": "Annex Hard Armor",
+        "key": "unitupper/1",
+        "page": 1,
+        "index": 1
+      },
+      {
+        "row": 13352,
+        "code": "unup026",
+        "name": "High Density Armor",
+        "key": "unitupper/4",
+        "page": 1,
+        "index": 4
+      },
+      {
+        "row": 16741,
+        "code": "unhe030",
+        "name": "Delicate Brain Head",
+        "key": "unithead/5",
+        "page": 0,
+        "index": 5
+      },
+      {
+        "row": 17067,
+        "code": "unhe010",
+        "name": "Flash Goliath Head",
+        "key": "unithead/2",
+        "page": 0,
+        "index": 2
+      },
+      {
+        "row": 17332,
+        "code": "unup010",
+        "name": "Heavy Duty Armor",
+        "key": "unitupper/2",
+        "page": 1,
+        "index": 2
+      },
+      {
+        "row": 17995,
+        "code": "unup030",
+        "name": "Stock Frame Armor",
+        "key": "unitupper/5",
+        "page": 1,
+        "index": 5
+      },
+      {
+        "row": 20899,
+        "code": "unhe031",
+        "name": "Correct Catapult Head",
+        "key": "unithead/5",
+        "page": 0,
+        "index": 5
+      },
+      {
+        "row": 20900,
+        "code": "unhe011",
+        "name": "Correct Eye Head",
+        "key": "unithead/2",
+        "page": 0,
+        "index": 2
+      },
+      {
+        "row": 30775,
+        "code": "unhe012",
+        "name": "Correct Image Head",
+        "key": "unithead/2",
+        "page": 0,
+        "index": 2
+      },
+      {
+        "row": 30876,
+        "code": "unup012",
+        "name": "F.Reflect Protect",
+        "key": "unitupper/2",
+        "page": 1,
+        "index": 2
+      },
+      {
+        "row": 30877,
+        "code": "unhe032",
+        "name": "Far Sight Head",
+        "key": "unithead/5",
+        "page": 0,
+        "index": 5
+      },
+      {
+        "row": 31079,
+        "code": "unup032",
+        "name": "High Density Armor",
+        "key": "unitupper/5",
+        "page": 1,
+        "index": 5
+      },
+      {
+        "row": 33292,
+        "code": "unhe015",
+        "name": "A R E S Head",
+        "key": "unithead/3",
+        "page": 0,
+        "index": 3
+      },
+      {
+        "row": 33293,
+        "code": "unup015",
+        "name": "A R E S Protect",
+        "key": "unitupper/3",
+        "page": 1,
+        "index": 3
+      },
+      {
+        "row": 33531,
+        "code": "unup035",
+        "name": "Artillary Protector",
+        "key": "unitupper/6",
+        "page": 1,
+        "index": 6
+      },
+      {
+        "row": 33532,
+        "code": "unhe035",
+        "name": "Artillery Sight Head",
+        "key": "unithead/6",
+        "page": 0,
+        "index": 6
+      },
+      {
+        "row": 34104,
+        "code": "unhe013",
+        "name": "Gigant Head",
+        "key": "unithead/3",
+        "page": 0,
+        "index": 3
+      },
+      {
+        "row": 34360,
+        "code": "unup013",
+        "name": "HA Gigant Body",
+        "key": "unitupper/3",
+        "page": 1,
+        "index": 3
+      },
+      {
+        "row": 34361,
+        "code": "unup033",
+        "name": "HA Siege Armor",
+        "key": "unitupper/6",
+        "page": 1,
+        "index": 6
+      },
+      {
+        "row": 34362,
+        "code": "unhe033",
+        "name": "HA Sight Head",
+        "key": "unithead/6",
+        "page": 0,
+        "index": 6
+      },
+      {
+        "row": 35767,
+        "code": "unhe014",
+        "name": "T R O S Head",
+        "key": "unithead/3",
+        "page": 0,
+        "index": 3
+      },
+      {
+        "row": 35768,
+        "code": "unup014",
+        "name": "T R O S Protect",
+        "key": "unitupper/3",
+        "page": 1,
+        "index": 3
+      },
+      {
+        "row": 35993,
+        "code": "unhe034",
+        "name": "VR Sight Head",
+        "key": "unithead/6",
+        "page": 0,
+        "index": 6
+      },
+      {
+        "row": 35994,
+        "code": "unup034",
+        "name": "VR Strike Armor",
+        "key": "unitupper/6",
+        "page": 1,
+        "index": 6
+      },
+      {
+        "row": 36025,
+        "code": "unhe036",
+        "name": "AAA Sight Head",
+        "key": "unithead/8",
+        "page": 0,
+        "index": 8
+      },
+      {
+        "row": 36438,
+        "code": "unhe016",
+        "name": "Peace Keeper Head",
+        "key": "unithead/7",
+        "page": 0,
+        "index": 7
+      },
+      {
+        "row": 37051,
+        "code": "unhe037",
+        "name": "A S W S Head",
+        "key": "unithead/8",
+        "page": 0,
+        "index": 8
+      },
+      {
+        "row": 37052,
+        "code": "unup036",
+        "name": "AAA Voltage Armor",
+        "key": "unitupper/8",
+        "page": 1,
+        "index": 8
+      },
+      {
+        "row": 37359,
+        "code": "unhe017",
+        "name": "Guardian Head",
+        "key": "unithead/7",
+        "page": 0,
+        "index": 7
+      },
+      {
+        "row": 37471,
+        "code": "unup016",
+        "name": "Peace Keeper Protect Core",
+        "key": "unitupper/7",
+        "page": 1,
+        "index": 7
+      },
+      {
+        "row": 38081,
+        "code": "unup037",
+        "name": "A S Torr Core",
+        "key": "unitupper/8",
+        "page": 1,
+        "index": 8
+      },
+      {
+        "row": 38767,
+        "code": "unup017",
+        "name": "Guardian Protect Core",
+        "key": "unitupper/7",
+        "page": 1,
+        "index": 7
+      },
+      {
+        "row": 38938,
+        "code": "unhe038",
+        "name": "J A Sight Head",
+        "key": "unithead/8",
+        "page": 0,
+        "index": 8
+      },
+      {
+        "row": 39796,
+        "code": "unhe018",
+        "name": "Titan Head",
+        "key": "unithead/7",
+        "page": 0,
+        "index": 7
+      },
+      {
+        "row": 39956,
+        "code": "unup018",
+        "name": "AA01 Titan Core",
+        "key": "unitupper/7",
+        "page": 1,
+        "index": 7
+      },
+      {
+        "row": 40351,
+        "code": "unup038",
+        "name": "Judgement Core",
+        "key": "unitupper/8",
+        "page": 1,
+        "index": 8
+      },
+      {
+        "row": 44492,
+        "code": "unhe039",
+        "name": "Alter Head",
+        "key": "unithead/16",
+        "page": 0,
+        "index": 16
+      },
+      {
+        "row": 44915,
+        "code": "unhe019",
+        "name": "Venom Head",
+        "key": "unithead/16",
+        "page": 0,
+        "index": 16
+      },
+      {
+        "row": 44971,
+        "code": "unup039",
+        "name": "Alter Core",
+        "key": "unitupper/16",
+        "page": 1,
+        "index": 16
+      },
+      {
+        "row": 45527,
+        "code": "unup019",
+        "name": "Venom Core",
+        "key": "unitupper/16",
+        "page": 1,
+        "index": 16
+      },
+      {
+        "row": 47610,
+        "code": "unhe040",
+        "name": "Irregular Head",
+        "key": "unithead/16",
+        "page": 0,
+        "index": 16
+      },
+      {
+        "row": 47613,
+        "code": "unhe020",
+        "name": "Mirage Head",
+        "key": "unithead/16",
+        "page": 0,
+        "index": 16
+      },
+      {
+        "row": 47614,
+        "code": "unup040",
+        "name": "Irregular Core",
+        "key": "unitupper/16",
+        "page": 1,
+        "index": 16
+      },
+      {
+        "row": 47615,
+        "code": "unup020",
+        "name": "Mirage Core",
+        "key": "unitupper/16",
+        "page": 1,
+        "index": 16
+      }
+    ],
+    "rejectedImages": [
+      {
+        "row": 448,
+        "code": "ibfir49",
+        "name": "Bullet",
+        "key": "reference/ibfir49"
+      },
+      {
+        "row": 449,
+        "code": "ibfir50",
+        "name": "Bullet",
+        "key": "reference/ibfir50"
+      },
+      {
+        "row": 25665,
+        "code": "iwuzh50",
+        "name": "Advanced Strength Intense Launcher50(45)",
+        "key": "reference/iwuzh50"
+      },
+      {
+        "row": 25776,
+        "code": "iwsbd46",
+        "name": "Baal Hamon's Black Stick Bid(Relic)",
+        "key": "reference/iwsbd46"
+      },
+      {
+        "row": 25777,
+        "code": "iwkbd46",
+        "name": "Baal Hamon's Gun Blade(Relic)",
+        "key": "reference/iwkbd46"
+      },
+      {
+        "row": 26038,
+        "code": "iwuzb50",
+        "name": "Endurance Intense Launcher50(45)",
+        "key": "reference/iwuzb50"
+      },
+      {
+        "row": 26271,
+        "code": "iwuzl50",
+        "name": "Grand Intense Launcher50(45)",
+        "key": "reference/iwuzl50"
+      },
+      {
+        "row": 26376,
+        "code": "iwuzj50",
+        "name": "Guardian Intense Launcher50(45)",
+        "key": "reference/iwuzj50"
+      },
+      {
+        "row": 26638,
+        "code": "iwuzc50",
+        "name": "Pain Intense Launcher50(45)",
+        "key": "reference/iwuzc50"
+      },
+      {
+        "row": 26921,
+        "code": "iwuzk50",
+        "name": "Sharp Intense Launcher50(45)",
+        "key": "reference/iwuzk50"
+      },
+      {
+        "row": 27025,
+        "code": "iwuzd50",
+        "name": "Smart Intense Launcher50(45)",
+        "key": "reference/iwuzd50"
+      },
+      {
+        "row": 27128,
+        "code": "iwuzf50",
+        "name": "Solid Intense Launcher50(45)",
+        "key": "reference/iwuzf50"
+      },
+      {
+        "row": 27300,
+        "code": "iwuzg50",
+        "name": "Strength Intense Launcher50(45)",
+        "key": "reference/iwuzg50"
+      },
+      {
+        "row": 27471,
+        "code": "iwuze50",
+        "name": "Strong Intense Launcher50(45)",
+        "key": "reference/iwuze50"
+      },
+      {
+        "row": 27702,
+        "code": "iwuzi50",
+        "name": "Vampire Intense Launcher50(45)",
+        "key": "reference/iwuzi50"
+      },
+      {
+        "row": 27821,
+        "code": "iwuza50",
+        "name": "wind Intense Launcher50(45)",
+        "key": "reference/iwuza50"
+      },
+      {
+        "row": 27892,
+        "code": "iwuqh50",
+        "name": "Advanced Strength Intense Launcher50(46)",
+        "key": "reference/iwuqh50"
+      },
+      {
+        "row": 28006,
+        "code": "iwuqb50",
+        "name": "Endurance Intense Launcher50(46)",
+        "key": "reference/iwuqb50"
+      },
+      {
+        "row": 28132,
+        "code": "iwuql50",
+        "name": "Grand Intense Launcher50(46)",
+        "key": "reference/iwuql50"
+      },
+      {
+        "row": 28195,
+        "code": "iwuqj50",
+        "name": "Guardian Intense Launcher50(46)",
+        "key": "reference/iwuqj50"
+      },
+      {
+        "row": 28281,
+        "code": "iwuqc50",
+        "name": "Pain Intense Launcher50(46)",
+        "key": "reference/iwuqc50"
+      },
+      {
+        "row": 28452,
+        "code": "iwuqk50",
+        "name": "Sharp Intense Launcher50(46)",
+        "key": "reference/iwuqk50"
+      },
+      {
+        "row": 28505,
+        "code": "iwuqd50",
+        "name": "Smart Intense Launcher50(46)",
+        "key": "reference/iwuqd50"
+      },
+      {
+        "row": 28566,
+        "code": "iwuqf50",
+        "name": "Solid Intense Launcher50(46)",
+        "key": "reference/iwuqf50"
+      },
+      {
+        "row": 28673,
+        "code": "iwuqg50",
+        "name": "Strength Intense Launcher50(46)",
+        "key": "reference/iwuqg50"
+      },
+      {
+        "row": 28777,
+        "code": "iwuqe50",
+        "name": "Strong Intense Launcher50(46)",
+        "key": "reference/iwuqe50"
+      },
+      {
+        "row": 28881,
+        "code": "iwuqi50",
+        "name": "Vampire Intense Launcher50(46)",
+        "key": "reference/iwuqi50"
+      },
+      {
+        "row": 28934,
+        "code": "iwuqa50",
+        "name": "wind Intense Launcher50(46)",
+        "key": "reference/iwuqa50"
+      },
+      {
+        "row": 29012,
+        "code": "iwumh50",
+        "name": "Advanced Strength Intense Launcher50(47)",
+        "key": "reference/iwumh50"
+      },
+      {
+        "row": 29229,
+        "code": "iwumb50",
+        "name": "Endurance Intense Launcher50(47)",
+        "key": "reference/iwumb50"
+      },
+      {
+        "row": 29435,
+        "code": "iwuml50",
+        "name": "Grand Intense Launcher50(47)",
+        "key": "reference/iwuml50"
+      },
+      {
+        "row": 29516,
+        "code": "iwumj50",
+        "name": "Guardian Intense Launcher50(47)",
+        "key": "reference/iwumj50"
+      },
+      {
+        "row": 29703,
+        "code": "iwumc50",
+        "name": "Pain Intense Launcher50(47)",
+        "key": "reference/iwumc50"
+      },
+      {
+        "row": 29953,
+        "code": "iwumk50",
+        "name": "Sharp Intense Launcher50(47)",
+        "key": "reference/iwumk50"
+      },
+      {
+        "row": 30042,
+        "code": "iwumd50",
+        "name": "Smart Intense Launcher50(47)",
+        "key": "reference/iwumd50"
+      },
+      {
+        "row": 30120,
+        "code": "iwumf50",
+        "name": "Solid Intense Launcher50(47)",
+        "key": "reference/iwumf50"
+      },
+      {
+        "row": 30274,
+        "code": "iwumg50",
+        "name": "Strength Intense Launcher50(47)",
+        "key": "reference/iwumg50"
+      },
+      {
+        "row": 30425,
+        "code": "iwume50",
+        "name": "Strong Intense Launcher50(47)",
+        "key": "reference/iwume50"
+      },
+      {
+        "row": 30579,
+        "code": "iwumi50",
+        "name": "Vampire Intense Launcher50(47)",
+        "key": "reference/iwumi50"
+      },
+      {
+        "row": 30662,
+        "code": "iwuma50",
+        "name": "wind Intense Launcher50(47)",
+        "key": "reference/iwuma50"
+      },
+      {
+        "row": 30720,
+        "code": "iwuvh50",
+        "name": "Advanced Strength Intense Launcher50(48)",
+        "key": "reference/iwuvh50"
+      },
+      {
+        "row": 30829,
+        "code": "iwuvb50",
+        "name": "Endurance Intense Launcher50(48)",
+        "key": "reference/iwuvb50"
+      },
+      {
+        "row": 30975,
+        "code": "iwuvl50",
+        "name": "Grand Intense Launcher50(48)",
+        "key": "reference/iwuvl50"
+      },
+      {
+        "row": 31032,
+        "code": "iwuvj50",
+        "name": "Guardian Intense Launcher50(48)",
+        "key": "reference/iwuvj50"
+      },
+      {
+        "row": 31121,
+        "code": "iwuvc50",
+        "name": "Pain Intense Launcher50(48)",
+        "key": "reference/iwuvc50"
+      },
+      {
+        "row": 31275,
+        "code": "iwuvk50",
+        "name": "Sharp Intense Launcher50(48)",
+        "key": "reference/iwuvk50"
+      },
+      {
+        "row": 31331,
+        "code": "iwuvd50",
+        "name": "Smart Intense Launcher50(48)",
+        "key": "reference/iwuvd50"
+      },
+      {
+        "row": 31387,
+        "code": "iwuvf50",
+        "name": "Solid Intense Launcher50(48)",
+        "key": "reference/iwuvf50"
+      },
+      {
+        "row": 31489,
+        "code": "iwuvg50",
+        "name": "Strength Intense Launcher50(48)",
+        "key": "reference/iwuvg50"
+      },
+      {
+        "row": 31591,
+        "code": "iwuve50",
+        "name": "Strong Intense Launcher50(48)",
+        "key": "reference/iwuve50"
+      },
+      {
+        "row": 31693,
+        "code": "iwuvi50",
+        "name": "Vampire Intense Launcher50(48)",
+        "key": "reference/iwuvi50"
+      },
+      {
+        "row": 31748,
+        "code": "iwuva50",
+        "name": "wind Intense Launcher50(48)",
+        "key": "reference/iwuva50"
+      },
+      {
+        "row": 31850,
+        "code": "iwukh50",
+        "name": "Advanced Strength Intense Launcher50(49)",
+        "key": "reference/iwukh50"
+      },
+      {
+        "row": 32001,
+        "code": "iwukb50",
+        "name": "Endurance Intense Launcher50(49)",
+        "key": "reference/iwukb50"
+      },
+      {
+        "row": 32180,
+        "code": "iwukl50",
+        "name": "Grand Intense Launcher50(49)",
+        "key": "reference/iwukl50"
+      },
+      {
+        "row": 32282,
+        "code": "iwukj50",
+        "name": "Guardian Intense Launcher50(49)",
+        "key": "reference/iwukj50"
+      },
+      {
+        "row": 32382,
+        "code": "iwukc50",
+        "name": "Pain Intense Launcher50(49)",
+        "key": "reference/iwukc50"
+      },
+      {
+        "row": 32629,
+        "code": "iwukk50",
+        "name": "Sharp Intense Launcher50(49)",
+        "key": "reference/iwukk50"
+      },
+      {
+        "row": 32685,
+        "code": "iwukd50",
+        "name": "Smart Intense Launcher50(49)",
+        "key": "reference/iwukd50"
+      },
+      {
+        "row": 32786,
+        "code": "iwukf50",
+        "name": "Solid Intense Launcher50(49)",
+        "key": "reference/iwukf50"
+      },
+      {
+        "row": 32936,
+        "code": "iwukg50",
+        "name": "Strength Intense Launcher50(49)",
+        "key": "reference/iwukg50"
+      },
+      {
+        "row": 33083,
+        "code": "iwuke50",
+        "name": "Strong Intense Launcher50(49)",
+        "key": "reference/iwuke50"
+      },
+      {
+        "row": 33231,
+        "code": "iwuki50",
+        "name": "Vampire Intense Launcher50(49)",
+        "key": "reference/iwuki50"
+      },
+      {
+        "row": 33288,
+        "code": "iwuka50",
+        "name": "wind Intense Launcher50(49)",
+        "key": "reference/iwuka50"
+      },
+      {
+        "row": 33422,
+        "code": "iwujh50",
+        "name": "Advanced Strength Intense Launcher50(50)",
+        "key": "reference/iwujh50"
+      },
+      {
+        "row": 33469,
+        "code": "iwuhh50",
+        "name": "Advanced Strength Launcher50",
+        "key": "reference/iwuhh50"
+      },
+      {
+        "row": 33543,
+        "code": "iwsbd51",
+        "name": "Baal Hamon's Black Stick Bid(Relic)",
+        "key": "reference/iwsbd51"
+      },
+      {
+        "row": 33544,
+        "code": "iwkbd51",
+        "name": "Baal Hamon's Gun Blade(Relic)",
+        "key": "reference/iwkbd51"
+      },
+      {
+        "row": 33816,
+        "code": "iwujb50",
+        "name": "Endurance Intense Launcher50(50)",
+        "key": "reference/iwujb50"
+      },
+      {
+        "row": 33862,
+        "code": "iwuhb50",
+        "name": "Endurance Launcher50",
+        "key": "reference/iwuhb50"
+      },
+      {
+        "row": 34052,
+        "code": "iwuhc50",
+        "name": "Fine Launcher50",
+        "key": "reference/iwuhc50"
+      },
+      {
+        "row": 34139,
+        "code": "iwujl50",
+        "name": "Grand Intense Launcher50(50)",
+        "key": "reference/iwujl50"
+      },
+      {
+        "row": 34141,
+        "code": "iwuhl50",
+        "name": "Grand Launcher50",
+        "key": "reference/iwuhl50"
+      },
+      {
+        "row": 34264,
+        "code": "iwujj50",
+        "name": "Guardian Intense Launcher50(50)",
+        "key": "reference/iwujj50"
+      },
+      {
+        "row": 34311,
+        "code": "iwuhj50",
+        "name": "Guardian Launcher50",
+        "key": "reference/iwuhj50"
+      },
+      {
+        "row": 34458,
+        "code": "iwlub50",
+        "name": "Intense Launcher50(B)",
+        "key": "reference/iwlub50"
+      },
+      {
+        "row": 34543,
+        "code": "iwlua50",
+        "name": "Launcher50(A)",
+        "key": "reference/iwlua50"
+      },
+      {
+        "row": 34605,
+        "code": "iwujc50",
+        "name": "Pain Intense Launcher50(50)",
+        "key": "reference/iwujc50"
+      },
+      {
+        "row": 34993,
+        "code": "iwujk50",
+        "name": "Sharp Intense Launcher50(50)",
+        "key": "reference/iwujk50"
+      },
+      {
+        "row": 35040,
+        "code": "iwuhk50",
+        "name": "Sharp Launcher50",
+        "key": "reference/iwuhk50"
+      },
+      {
+        "row": 35116,
+        "code": "iwujd50",
+        "name": "Smart Intense Launcher50(50)",
+        "key": "reference/iwujd50"
+      },
+      {
+        "row": 35117,
+        "code": "iwuhd50",
+        "name": "Smart Launcher50",
+        "key": "reference/iwuhd50"
+      },
+      {
+        "row": 35237,
+        "code": "iwujf50",
+        "name": "Solid Intense Launcher50(50)",
+        "key": "reference/iwujf50"
+      },
+      {
+        "row": 35284,
+        "code": "iwuhf50",
+        "name": "Solid Launcher50",
+        "key": "reference/iwuhf50"
+      },
+      {
+        "row": 35455,
+        "code": "iwujg50",
+        "name": "Strength Intense Launcher50(50)",
+        "key": "reference/iwujg50"
+      },
+      {
+        "row": 35502,
+        "code": "iwuhg50",
+        "name": "Strength Launcher50",
+        "key": "reference/iwuhg50"
+      },
+      {
+        "row": 35671,
+        "code": "iwuje50",
+        "name": "Strong Intense Launcher50(50)",
+        "key": "reference/iwuje50"
+      },
+      {
+        "row": 35718,
+        "code": "iwuhe50",
+        "name": "Strong Launcher50",
+        "key": "reference/iwuhe50"
+      },
+      {
+        "row": 35887,
+        "code": "iwuji50",
+        "name": "Vampire Intense Launcher50(50)",
+        "key": "reference/iwuji50"
+      },
+      {
+        "row": 35934,
+        "code": "iwuhi50",
+        "name": "Vampire Launcher50",
+        "key": "reference/iwuhi50"
+      },
+      {
+        "row": 36022,
+        "code": "iwuja50",
+        "name": "wind Intense Launcher50(50)",
+        "key": "reference/iwuja50"
+      },
+      {
+        "row": 36023,
+        "code": "iwuha50",
+        "name": "Wind Launcher50",
+        "key": "reference/iwuha50"
+      },
+      {
+        "row": 48625,
+        "code": "evddd04",
+        "name": "Broken Crystal",
+        "key": "reference/evddd04"
+      },
+      {
+        "row": 48628,
+        "code": "evddd01",
+        "name": "Broken Tombstone",
+        "key": "reference/evddd01"
+      },
+      {
+        "row": 48753,
+        "code": "evddd03",
+        "name": "Crystal of fire",
+        "key": "reference/evddd03"
+      },
+      {
+        "row": 48755,
+        "code": "iydon01",
+        "name": "Dalant",
+        "key": "reference/iydon01"
+      },
+      {
+        "row": 49129,
+        "code": "evddd02",
+        "name": "Key of Darkness",
+        "key": "reference/evddd02"
+      },
+      {
+        "row": 49521,
+        "code": "icata01",
+        "name": "Not Available",
+        "key": "forceitem/53"
+      },
+      {
+        "row": 49522,
+        "code": "icata02",
+        "name": "Not Available",
+        "key": "forceitem/54"
+      },
+      {
+        "row": 49523,
+        "code": "icata03",
+        "name": "Not Available",
+        "key": "forceitem/55"
+      },
+      {
+        "row": 49524,
+        "code": "icata04",
+        "name": "Not Available",
+        "key": "forceitem/56"
+      },
+      {
+        "row": 49525,
+        "code": "icdts01",
+        "name": "Not Available",
+        "key": "forceitem/10"
+      },
+      {
+        "row": 49526,
+        "code": "icdts02",
+        "name": "Not Available",
+        "key": "forceitem/11"
+      },
+      {
+        "row": 49527,
+        "code": "icdts03",
+        "name": "Not Available",
+        "key": "forceitem/12"
+      },
+      {
+        "row": 49528,
+        "code": "icfta01",
+        "name": "Not Available",
+        "key": "forceitem/37"
+      },
+      {
+        "row": 49529,
+        "code": "icfta02",
+        "name": "Not Available",
+        "key": "forceitem/38"
+      },
+      {
+        "row": 49530,
+        "code": "icfta03",
+        "name": "Not Available",
+        "key": "forceitem/39"
+      },
+      {
+        "row": 49531,
+        "code": "icfta04",
+        "name": "Not Available",
+        "key": "forceitem/40"
+      },
+      {
+        "row": 49532,
+        "code": "ichts01",
+        "name": "Not Available",
+        "key": "forceitem/22"
+      },
+      {
+        "row": 49533,
+        "code": "ichts02",
+        "name": "Not Available",
+        "key": "forceitem/23"
+      },
+      {
+        "row": 49534,
+        "code": "ichts03",
+        "name": "Not Available",
+        "key": "forceitem/24"
+      },
+      {
+        "row": 49535,
+        "code": "ictta01",
+        "name": "Not Available",
+        "key": "forceitem/69"
+      },
+      {
+        "row": 49536,
+        "code": "ictta02",
+        "name": "Not Available",
+        "key": "forceitem/70"
+      },
+      {
+        "row": 49537,
+        "code": "ictta03",
+        "name": "Not Available",
+        "key": "forceitem/71"
+      },
+      {
+        "row": 49538,
+        "code": "ictta04",
+        "name": "Not Available",
+        "key": "forceitem/72"
+      },
+      {
+        "row": 49540,
+        "code": "iynwa00",
+        "name": "Nuclear Controller(Accretia)",
+        "key": "reference/iynwa00"
+      },
+      {
+        "row": 49541,
+        "code": "iynwb00",
+        "name": "Nuclear Controller(Bellato)",
+        "key": "reference/iynwb00"
+      },
+      {
+        "row": 49542,
+        "code": "iynwc00",
+        "name": "Nuclear Controller(Cora)",
+        "key": "reference/iynwc00"
+      },
+      {
+        "row": 49708,
+        "code": "iymap02",
+        "name": "Ruined Nature Hologram",
+        "key": "reference/iymap02"
+      }
+    ],
+    "allItemGameplayFieldsUnchanged": true,
+    "allDropGameplayFieldsUnchanged": true,
+    "allOtherGameDataUnchanged": true,
+    "canonicalGzipUnchanged": true,
+    "policy": "Only image fields and image pool change at build time. No item hidden/deleted, no invented or nearest-match art. All 119 literal Default/NO IMAGE tiles reviewed. Existing verified code art retained.",
+    "remainingLimitation": "A complete source-correct image catalogue cannot be produced from missing artwork. Most MAU gaps use source index 100. Correct matching client assets are needed; do not fill them with a similar part."
+  },
   "translation": "English presentation labels only. Raw names, source-name disclosures, codes, select machine values and game data stay unchanged. English search aliases added.",
   "menu": "Direct Items / Monsters / Maps / Classes & Jobs. No welcome banner, hero artwork or slogans. Compact data totals.",
   "jobsSourceCounts": {
@@ -43,52 +1265,48 @@
     "sourceLocalizedFallbacks": 57,
     "partialSourceWords": 5,
     "explicitMissingNames": 8,
-    "missingIcons": 325
+    "missingIcons": 444
   },
   "jobDescriptionsAvailable": false,
   "offlinePrecacheAssets": 13,
   "tests": {
-    "release": "4765aa0732b8ee09",
+    "release": "7f7810d3525e6c20",
     "status": "PASS",
-    "browserHarness": "rf-pwa-preview/rf-player-jobs-checks.html",
-    "browserResult": "RF DB PLAYER JOBS PASS",
-    "sourcePlayerPayloadByteIdenticalToOriginalRFDB": true,
-    "allNineJobSourceTablesExact": true,
-    "promotedJobCards": 49,
-    "baseClassPortraits": 11,
-    "directJobSkillSlots": 137,
-    "playerCatalogues": {
-      "classskill": 120,
-      "skill": 56,
-      "force": 66
+    "browserHarness": "rf-pwa-preview/rf-item-image-checks.html",
+    "browserResult": "RF DB ITEM IMAGES PASS",
+    "auditTotals": {
+      "itemsAudited": 50664,
+      "imageFilesDecoded": 3948,
+      "available": 50220,
+      "unavailable": 444,
+      "previouslyReportedMissing": 325,
+      "falseImagesRejected": 119,
+      "correctedMAUHeadBodyRows": 54,
+      "correctedUniqueTiles": 18,
+      "realExactCodeReferenceRows": 58
     },
-    "removedUI": [
-      "! buttons",
-      "source/raw/code panels",
-      "job/skill details expanders",
-      "fabricated category icons",
-      "base-job cards",
-      "empty skill headings"
-    ],
+    "allOriginalGameplayFieldsExactToOriginalRFDB": true,
+    "canonicalPlayerGzipSHA256": "1144382fecff73fc05b1b962dd0af37d3d99a2ee40f90fd28c7f91e366853034",
     "browserTests": [
-      "Complete English item/monster/map/drop/filter/stat/name/contrast regression",
-      "All 49 promoted jobs and 137 linked skill slots",
-      "11 reference portrait images decode at 161x277",
-      "Base classes are text section headings only",
-      "No details/summary/raw source/! controls in jobs",
-      "Howl FP 60 retained as plain static row",
-      "Valid passive/trap skills retained",
-      "Disabled/empty/placeholder and duplicate skill codes hidden in display only",
-      "320/360/390/768/1100 widths no horizontal overflow",
-      "Return to Items and name searches",
-      "Standalone relative manifest icons decode",
-      "13 runtime resources cached including all job data/art",
-      "Cached preceding release updated via Update; Offline ready after reload"
+      "All 3948 retained item-image files decoded in browser",
+      "All 50664 rows carry audited image status; all item rows retained",
+      "54 MAU head/body rows, 18 corrected original sprite tiles",
+      "119 Default/NO IMAGE files removed from artwork pool and references",
+      "94 Force records: 76 real icons and 18 Not Available records explicit unavailable",
+      "Catalogue, detail and all referenced nested drop image pointers consistent",
+      "All previous English items/filters/grade/race/level/name/search/stat/drop/map regressions",
+      "49 promotion jobs/137 direct skill slots/11 race class portraits, no ! or raw panels",
+      "320/360/390/768/1100 responsive checks",
+      "Cached preceding release updated with Update; Offline ready confirmed",
+      "13 runtime files cached including job data/art"
     ],
     "limitations": [
-      "Browser/sandbox tests; no physical Android install or user GitHub deployment claimed",
-      "No skill descriptions in supplied export; no public description/stat substitution"
-    ]
+      "444 rows have no verified artwork, including 320 MAU source index 100",
+      "File decoding/index audits are not semantic visual certification of every item variant",
+      "No physical Android installation or user GitHub deployment claimed"
+    ],
+    "noGuessedArt": true,
+    "noHiddenItems": true
   },
   "files": {
     ".nojekyll": {
@@ -96,12 +1314,20 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "ITEM_AUDIT.csv": {
-      "bytes": 486,
-      "sha256": "43d6ae87f2f0fc1638ad0fdb38147470852f310788af5d8ef1c8e805196924a4"
+      "bytes": 488,
+      "sha256": "a95e2c14e66cd27354bdb185b26adce71bbeffd86927ef1fe5cd946aa00c90f9"
+    },
+    "ITEM_IMAGE_AUDIT.csv": {
+      "bytes": 5335645,
+      "sha256": "919e27f5260cb439f70ab12c12e4faf4aec399f1e2b9400b53f31ee2f57d1397"
+    },
+    "ITEM_IMAGE_ISSUES.csv": {
+      "bytes": 68691,
+      "sha256": "14376cbbda99526d6d6f52487b9a63d85b5f95d6289b38cd97077659d2438bad"
     },
     "README.md": {
-      "bytes": 8894,
-      "sha256": "6e90b1e48a01f092c6619a37a1df91dc783958d735428d487a9fca85c9c1ab2f"
+      "bytes": 10806,
+      "sha256": "e6bf6b0ea67fca5b62c4af177e78a249e0e45e3e968a2fdeb981acba06adf1c0"
     },
     "app-install.css": {
       "bytes": 15958,
@@ -132,8 +1358,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14456947,
-      "sha256": "116ce7d20110272ddbc51cc467e78f68ed2f51dd310bc5200c2e67546cdf279f"
+      "bytes": 14501889,
+      "sha256": "20bf5684563bcca59a477caeabb1ff47359737dbdbeff9c14c7fab4c5e52a45a"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -157,7 +1383,7 @@
     },
     "sw.js": {
       "bytes": 2125,
-      "sha256": "16c2db8b327f29485e346e8d5e30670a81a7d7e87da1968bfe5d693d63ccb473"
+      "sha256": "626cc683b6e4735a2f0a737ba356db91b920c4f7125b54724720dcb4c606410f"
     }
   }
 }
