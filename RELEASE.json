@@ -1,0 +1,82 @@
+{
+  "name": "Novus Guide — RF Online",
+  "release": "4a3699e127262926",
+  "sourceHTMLSHA256": "ea080a0d421e347981a8c3a9c3533d079ec41b6dae8596a9102ef1d29c52e655",
+  "indexHTMLSHA256": "925b600ae2074273addd19bf62bea7617a077f21d715aa19e1cbc36de063fabb",
+  "items": 50664,
+  "monsters": 1317,
+  "maps": 31,
+  "playerPayloadUnchanged": true,
+  "hosting": "Static HTTPS, GitHub Pages project or root site; all URLs repo-relative",
+  "offline": "Whole guide + install assets precached atomically per service-worker release",
+  "externalRuntimeDependencies": false,
+  "tests": {
+    "release": "4a3699e127262926",
+    "result": "PWA VALIDATION PASS",
+    "browser": "Workspace Chromium; actual Android installation not performed",
+    "subpath": "/novus-guide/",
+    "manifest": "Relative id, scope and start_url verified; standalone display; 192px, 512px and maskable PNG icons decoded successfully",
+    "precache": "All 9 expected app resources cached within repo scope; complete latest guide found in cache",
+    "update": "Previous release 7ee77ac0b86f0577 replaced by 4a3699e127262926 via real Perbarui button; controller reload succeeded; old cache removed after activation; one current release cache remains",
+    "offline": "Final release tested after stopping the HTTP server: reload returned 200 from service worker; guide rendered; live search iwkha30 returned Wind Beam Saber with original 375–633 attack and Rare A grade. Earlier stopped-server test opened matching helmet details successfully.",
+    "payload": "Embedded player-data blob exactly unchanged from delivered HTML: 50,664 items, 1,317 monsters, 31 maps",
+    "responsiveWidths": [
+      320,
+      390,
+      768,
+      1100
+    ],
+    "externalArtDependencies": false,
+    "androidCaveat": "Android Chrome install UI and OS installation require a real device and deployed HTTPS URL; not claimed as device-tested."
+  },
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "README.md": {
+      "bytes": 6914,
+      "sha256": "3fa993bf803768f5f1543b79730cd216bde30df33c888aa136078333f311d4e2"
+    },
+    "app-install.css": {
+      "bytes": 1070,
+      "sha256": "3ab5670ab7a4471c144d25b75393bb9f705f0e888b11951c179ef7b4d8f56381"
+    },
+    "app-install.js": {
+      "bytes": 3228,
+      "sha256": "e09456fb1ddb18563fc390babeea70ba03eb87932cbbc0b4b67f493e1132d944"
+    },
+    "icons/apple-touch-icon.png": {
+      "bytes": 5698,
+      "sha256": "dbabf59ec40b48fe961674c18575e51c636d69c1dcd8581aae3d55b1c4421663"
+    },
+    "icons/favicon.svg": {
+      "bytes": 356,
+      "sha256": "49f7515b3c25443360c9c62841b7d6e9b86e32da1ce531ca68a4477d49e25ca4"
+    },
+    "icons/icon-192.png": {
+      "bytes": 5757,
+      "sha256": "38f1887a9139544f9a4450c6db28616355daf8dd7f61df97d5df6ff0a74a7889"
+    },
+    "icons/icon-512.png": {
+      "bytes": 12189,
+      "sha256": "d0d49c6cfdd20a86f55de378b447a97cce1b610d16b3ad3cd1f6a1e8a55047f7"
+    },
+    "icons/maskable-512.png": {
+      "bytes": 12189,
+      "sha256": "d0d49c6cfdd20a86f55de378b447a97cce1b610d16b3ad3cd1f6a1e8a55047f7"
+    },
+    "index.html": {
+      "bytes": 14445686,
+      "sha256": "925b600ae2074273addd19bf62bea7617a077f21d715aa19e1cbc36de063fabb"
+    },
+    "manifest.webmanifest": {
+      "bytes": 776,
+      "sha256": "f6d3f99c9a2a9fbccb2099a08515ac9d9ba92cb369c3f7fecbf8685a2e206a8a"
+    },
+    "sw.js": {
+      "bytes": 2080,
+      "sha256": "f5482185a79d076f88b7a1abc6925b9ddd84561103a28592b089a8903a9fc6f3"
+    }
+  }
+}
