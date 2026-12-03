@@ -1,80 +1,60 @@
-# Novus Guide — aplikasi PWA untuk Chrome Android
+# RF DB — siap unggah ke GitHub Pages
 
-Paket siap unggah ke **GitHub Pages**. Tidak membutuhkan npm, server backend, APK, Play Store, atau domain berbayar. Statistik/drop tetap dari panduan GoMMO milikmu. Halaman aplikasi sudah membawa data dan gambar; internet hanya diperlukan untuk unduhan pertama dan pembaruan.
+Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_black.ico` yang kamu berikan. Menu langsung **Items · Monsters · Maps**, tanpa banner sambutan. Bisa dipasang dari Chrome Android dan dipakai offline setelah unduhan pertama selesai.
 
-## 1. Unggah ke GitHub
+## Upload: sekarang TIDAK ADA folder icons
 
-1. **Ekstrak ZIP ini** di komputer. Jangan hanya mengunggah ZIP sebagai satu file.
-2. Buat repository, misalnya `novus-guide`. Untuk GitHub Pages gratis yang paling sederhana, pilih **Public**. Jika memakai private repository, ketersediaan Pages bergantung paket akunmu.
-3. Di repository, pilih **Add file → Upload files**.
-4. Unggah **isi folder hasil ekstrak**: `index.html`, `sw.js`, `manifest.webmanifest`, `app-install.js`, `app-install.css`, folder `icons`, dan berkas panduan. `index.html` harus berada langsung di root repository, **bukan** terbungkus satu folder lagi. `.nojekyll` ikutkan jika terlihat; paket ini tidak memerlukan Jekyll.
-5. Pilih **Commit changes**.
+1. Ekstrak `RF_DB_PWA_GITHUB.zip`.
+2. Buka repository GitHub → **Add file → Upload files**.
+3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
+4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
+5. `index.html` harus langsung di root repository. Jangan unggah ZIP saja, dan jangan membungkus semua file di dalam folder tambahan.
 
-Struktur yang benar:
+Jika sebelumnya sudah mengunggah paket Novus Guide, unggah paket ini ke **repository dan lokasi yang sama**, pilih mengganti file dengan nama yang sama, lalu commit. Folder `icons` lama boleh dibiarkan; RF DB tidak menggunakannya lagi. Tidak perlu menghapus isi repository atau data aplikasi untuk memperbarui.
 
-```text
-novus-guide/                  ← root repository
-├── index.html               ← langsung di root, ~14,4 MB
-├── manifest.webmanifest
-├── sw.js
-├── app-install.js
-├── app-install.css
-├── icons/
-│   ├── icon-192.png
-│   ├── icon-512.png
-│   ├── maskable-512.png
-│   ├── apple-touch-icon.png
-│   └── favicon.svg
-├── .nojekyll
-├── README.md
-└── RELEASE.json
-```
+## GitHub Pages
 
-> **Perhatikan visibilitas data:** repository/Pages publik membuat statistik item, drop, dan data panduan di dalam HTML dapat dibaca atau diunduh siapa pun. Paket ini tidak menyertakan database server, file recovery, kredensial, atau data karakter. Jangan menambahkan berkas server/rahasia ke repository ini.
+- Repository → **Settings → Pages**.
+- Pilih **Deploy from a branch → main → /(root) → Save**. Jika nama branch-mu berbeda, pilih branch tempat file diunggah.
+- Tunggu deployment berhasil, kemudian buka URL HTTPS yang ditampilkan Pages, biasanya `https://USERNAME.github.io/NAMA-REPO/`.
+- Gunakan alamat **Pages**, bukan halaman `github.com/.../blob/` atau tombol Raw.
+- Nama repository tidak harus `rf-db`; semua alamat file bersifat relatif dan mendukung subfolder Pages.
+- Repo public paling sederhana untuk Pages gratis. Pages dari repo private bergantung paket akun.
 
-## 2. Aktifkan GitHub Pages
+> Repository/Pages publik membuat data panduan, statistik dan drop dapat diakses siapa pun. Paket ini tidak membawa kredensial, database server, file recovery, atau data karakter. Jangan menambahkan berkas rahasia/server ke repository.
 
-1. Buka repository → **Settings → Pages**.
-2. Di **Build and deployment**, pilih **Source: Deploy from a branch**.
-3. Pilih branch **main** (atau branch tempat file diunggah), folder **/(root)**, lalu **Save**.
-4. Tunggu deployment berstatus berhasil. Lihat alamat pada halaman **Pages** atau menu **Actions** jika masih diproses.
-5. Alamat biasanya berbentuk `https://USERNAME.github.io/novus-guide/`. Gunakan URL yang benar-benar ditampilkan GitHub; ganti `USERNAME` dan nama repo dengan milikmu. Paket tidak perlu diedit untuk nama repository yang berbeda.
-6. Gunakan **HTTPS**. Jika pengaturan **Enforce HTTPS** tersedia, aktifkan. Tidak perlu custom domain.
+## Pasang di Chrome Android
 
-**Jangan buka link `github.com/.../blob/.../index.html` atau link Raw.** Itu bukan alamat aplikasi Pages. Jangan buka file lokal `file://` untuk instalasi.
+1. Buka URL **HTTPS Pages** lewat Chrome Android terbaru, bukan browser di dalam aplikasi chat dan bukan mode incognito.
+2. Tunggu tulisan **Offline ready**. Unduhan awal sekitar 15 MB; penggunaan penyimpanan browser bisa lebih besar saat decoding atau pembaruan.
+3. Ketuk **Install app** bila tersedia. Alternatif: menu Chrome **⋮ → Instal aplikasi / Install app**, atau **Tambahkan ke layar utama → Instal**, tergantung versi Chrome.
+4. Ikuti konfirmasi. Aplikasi bernama **RF DB** akan memakai ikon RF Online dari file milikmu.
+5. Setelah siap offline, coba buka dari ikon saat mode pesawat. Pencarian, detail item/drop, dan peta memakai data yang sudah tertanam.
 
-## 3. Pasang dari Chrome Android
+Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangkat dan dapat membutuhkan kunjungan/interaksi awal. Uji pemasangan akhir dilakukan pada HP-mu setelah Pages aktif.
 
-1. Buka **alamat GitHub Pages** tadi langsung di **Chrome Android** terbaru—bukan browser di dalam aplikasi chat.
-2. Pada kunjungan pertama, tunggu panduan tampil dan status berubah dari **“Menyiapkan offline (~15 MB)”** menjadi **“Siap offline”**. Biarkan tab terbuka sampai selesai; koneksi awal mengunduh HTML dan menyimpan salinannya.
-3. Ketuk **Instal aplikasi** jika tombol tersedia. Jika belum muncul, buka menu Chrome **⋮ → Instal aplikasi** atau **Tambahkan ke layar utama → Instal**; tulisan menu bisa berbeda menurut versi Chrome/perangkat. Kunjungan/interaksi awal mungkin diperlukan agar Chrome menawarkan instalasi.
-4. Ikuti konfirmasi Chrome. Ikon **Novus Guide** akan muncul di layar utama/daftar aplikasi. Buka dari ikon untuk tampilan mandiri tanpa address bar.
-5. Setelah status **Siap offline**, coba aktifkan mode pesawat, tutup dan buka aplikasi lagi. Pencarian item, monster, drop, dan peta yang tertanam tetap dapat dipakai.
+## Memperbarui versi yang sudah terpasang
 
-Ini **PWA**, bukan APK native. Distribusi/fitur instalasi ditangani Chrome dan Android; tombol pemasangan bisa berbeda menurut kebijakan browser. Paket menyediakan manifest, ikon, HTTPS melalui Pages, dan service worker untuk instalasi/offline.
+- Buka aplikasi saat online. Jika muncul **Update**, ketuk saat aman; halaman dimuat ulang dan filter/peta saat ini direset.
+- Rilis baru diunduh lengkap sebelum aktif. Jika gagal mengunduh, cache rilis lama tidak dihapus oleh proses instalasi yang gagal.
+- Jika semua jendela lama ditutup, pembaruan yang siap dapat aktif pada pembukaan berikutnya.
+- Identitas PWA dan scope tetap relatif, sehingga pembaruan bekerja pada URL repo lama. Nama/ikon di launcher Android bisa membutuhkan waktu mengikuti pembaruan Chrome/OS. Jika situs sudah RF DB tetapi launcher masih memakai nama/ikon lama, tutup/buka lagi; reinstall melalui Chrome bisa diperlukan, lalu tunggu offline-ready kembali.
+- Untuk rilis data berikutnya, buat ulang paket beserta `sw.js` dan unggah seluruh file. Jangan mengganti `index.html` saja tanpa mengganti identitas VERSION di service worker.
 
-## 4. Pembaruan
+## Batasan & sumber
 
-- Versi aplikasi disimpan sebagai satu cache rilis. Versi baru diunduh lengkap sebelum dinyatakan siap; pembaruan gagal tidak sengaja menghapus rilis lama.
-- Ketika rilis baru sudah siap, muncul tombol **Perbarui**. Ketuk saat aman: halaman dimuat ulang dan filter/peta yang sedang dibuka akan direset. Jika semua jendela versi lama ditutup, pembaruan juga dapat aktif pada pembukaan berikutnya.
-- **Untuk merilis konten baru, buat paket PWA baru**, lalu unggah seluruh isinya ke repository yang sama. Jangan hanya mengganti `index.html` sementara `sw.js` masih memakai versi cache lama. `sw.js` harus dibuat ulang dengan identitas rilis baru.
-- Untuk perubahan kecil manual: ganti `VERSION` di `sw.js` dengan nilai baru yang unik, lalu unggah semua berkas yang berubah bersama-sama. Pastikan deployment berhasil sebelum menguji.
-- Pembaruan membutuhkan internet. Versi terpasang tetap memakai data lama saat offline.
+- Data GoMMO tertanam **tidak diubah**: 50.664 item, 1.317 monster, 31 map; grade/PT/drop/spawn sama dengan revisi sebelumnya.
+- English adalah lapisan tampilan. Nilai filter internal, nama asli sumber, kode item/monster/map dan angka tetap utuh. Nama item/map sebagai proper name tidak dikarang ulang. Pencarian juga menerima label jenis item dalam English.
+- Jenis armor berasal dari persyaratan PT; entri tanpa catatan tetap **Not recorded**, bukan ditebak dari nama.
+- 159 entri memakai ikon referensi kode yang sama; 325 entri belum punya ikon terverifikasi. Gambar custom bisa berbeda.
+- Ikon aplikasi memakai sumber ICO yang diberikan (resolusi maksimum 256×256). Ukuran 512 merupakan hasil resize, bukan klaim aset sumber 512. Varian maskable diberi ruang aman agar logo tidak terpotong.
+- Tidak ada analytics, login atau koneksi ke server game. Seluruh aset runtime berasal dari origin Pages yang sama; data/gambar game sudah tertanam.
+- Cache tidak permanen: Android/Chrome dapat menghapusnya karena ruang rendah atau penghapusan data browser. Buka saat online untuk menyimpan kembali.
 
-## 5. Bila ada masalah
+## Masalah umum
 
-- **404:** pastikan `index.html` berada di root branch yang dipilih Pages; periksa URL dan hasil deployment.
-- **Tidak ada menu instalasi:** gunakan HTTPS Pages di Chrome Android terbaru, tunggu selesai, interaksi sebentar, dan pastikan belum terpasang. Jangan memakai incognito, browser chat, atau halaman repository.
-- **Status offline tidak selesai:** periksa koneksi dan ruang penyimpanan, lalu muat ulang. Aplikasi memerlukan sekitar 15 MB file rilis, tetapi penggunaan browser sebenarnya bisa lebih besar saat decoding/pembaruan.
-- **Ikon/gambar hilang setelah upload:** pastikan seluruh folder `icons` ikut diunggah; nama berkas case-sensitive. Gambar game sendiri sudah tertanam di HTML.
-- **Masih versi lama:** buka saat online, lalu gunakan Perbarui bila tersedia. Hindari menghapus data situs kecuali perlu—penghapusan menghilangkan cache offline dan harus mengunduh lagi.
-- **Offline hilang setelah lama tidak dipakai:** Android/Chrome bisa menghapus penyimpanan situs karena ruang rendah, penghapusan data browser, atau kebijakan perangkat. Buka lagi saat online untuk menyimpan ulang. Instalasi bukan jaminan cache permanen.
-- Membuka HTML lama secara lokal tetap bisa menampilkan panduan, tetapi **tidak** memasang PWA. Gunakan URL Pages.
-
-## Sumber & batasan
-
-- Isi berdasarkan `PANDUAN_RF_ONLINE.html`, revisi label armor konsisten. Tidak mengubah statistik, persyaratan PT, grade, drop, atau spawn.
-- Nama asli tetap dapat dicari. Jenis armor berasal dari persyaratan PT; yang tidak tercatat tidak ditebak.
-- 159 entri memakai ikon referensi kode sama; 325 entri masih diberi label ikon belum tersedia. Model custom dapat berbeda.
-- Tidak ada analytics, login, atau unggahan data karakter. Tidak ada koneksi ke server game. Permintaan jaringan aplikasi hanya ke berkas statis rilis pada origin Pages yang sama; gambar/game data tidak diambil dari situs referensi saat dipakai.
-- Ikon aplikasi geometris N dibuat untuk paket ini, bukan logo resmi game. Panduan komunitas, tidak menyatakan afiliasi resmi.
+- **404:** cek URL Pages, deployment, branch dan posisi `index.html` di root.
+- **Ikon tidak muncul:** pastikan semua PNG dan `favicon.ico` berada sejajar dengan `index.html`, nama huruf besar/kecil sama.
+- **English tidak tampil:** pastikan `english-ui.js` ikut diunggah; gunakan Update setelah deployment selesai.
+- **Belum siap offline:** periksa koneksi/ruang kosong lalu reload; tunggu status Offline ready sebelum menutup tab.
+- **Menu instalasi tidak ada:** pastikan HTTPS Pages, Chrome Android terbaru, bukan incognito/browser chat, dan aplikasi belum terpasang.

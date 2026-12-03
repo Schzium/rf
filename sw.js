@@ -1,9 +1,9 @@
 /* Generated release. All URLs are scoped to this repo, never the domain root. */
 'use strict';
-const VERSION='4a3699e127262926';
+const VERSION='a103d97c086ed78c';
 const PREFIX='novus-guide:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
-const FILES=['./index.html','./app-install.js','./app-install.css','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/maskable-512.png','./icons/apple-touch-icon.png','./icons/favicon.svg'];
+const FILES=["./index.html", "./app-install.js", "./app-install.css", "./english-ui.js", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./maskable-512.png", "./apple-touch-icon.png", "./favicon.ico"];
 const url=path=>new URL(path,self.registration.scope).href;
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
