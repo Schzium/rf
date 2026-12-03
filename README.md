@@ -4,7 +4,7 @@ Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_bla
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_MOBILE_FIX.zip`.
+1. Ekstrak `RF_DB_PLAYER_JOBS.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
@@ -57,21 +57,20 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 - Atlas/legend memakai permukaan terang dengan nama gelap. Popup monster tetap gelap dengan nama terang eksplisit. Bukan lagi teks hitam di latar hitam.
 - Marker, legenda nama di kiri/level-swatch kanan, exact hit, popup lokal dan tooltip nested drop tetap dipertahankan.
 
-### Classes & Jobs — dibuat ulang untuk HP
+### Classes & Jobs — tampilan pemain yang ringkas
 
-- Urutan **tab bangsa → tab kelas dasar → tab satu job**. Tidak menampilkan seluruh job satu bangsa dalam satu halaman.
-- 60 job bernama dari sumber; record reserved tanpa nama tidak dianggap job pemain.
-- **49 job promosi memakai ikon asli** dari sprite client kirimanmu, berdasarkan `m_nIconIDX`. **11 job dasar** pada sprite aslinya hanyalah tanda tanya, jadi diberi simbol kategori yang dijelaskan sebagai simbol, bukan ikon asli yang dikarang.
-- **Semua 137 slot skill langsung pada job** memiliki ikon yang cocok dengan indeks sumber. Katalog skill umum/force menggunakan ikon client yang tersedia; record disabled/reserved yang tidak punya gambar diberi penjelasan, bukan ikon skill lain.
-- Kode job dan skill tidak lagi memenuhi judul. Tekan tombol bulat **!** di samping nama untuk membuka kode/nama asli/field teknis; tekan lagi untuk menyembunyikan.
-- Skill dibuka satu per satu untuk biaya, action delay dalam satuan sumber, dan detik efek. Kode ganda tetap memiliki semua varian sumber di balik !, bukan ditimpa diam-diam.
-- Cabang dan cross-class tetap GoMMO. Ambang level berasal dari parent untuk promosi berikutnya; angka 100 tanpa cabang bukan promosi level 100. Tidak menebak skill warisan atau kelayakan live.
-- **Teks deskripsi job/skill belum ada pada ekspor.** Tetap diberi catatan; tidak diganti cerita/statistik dari wiki. Tautan wiki dari pengguna dipakai sebagai referensi susunan visual saja.
-- Nama utama memakai English field sumber dengan casing/pemisah kata yang cocok dengan lokalisasi record yang sama.
+- Urutan **bangsa → gambar kelas dasar → satu job promosi**. Pilihan kelas menggunakan 11 gambar asli sesuai ras dari referensi wiki yang kamu tunjukkan, sudah tertanam agar tetap offline.
+- **Warrior / Ranger / Spiritualist / Specialist hanya judul bagian**. Tidak ada kartu job dasar atau simbol kategori buatan.
+- **49 job promosi memakai ikon client kirimanmu**. Semua **137 slot skill langsung pada job** tetap ditampilkan dengan ikon sumber yang cocok.
+- Tombol **!**, kode/field teknis, dan panel show/hide pada job/skill **dihapus seluruhnya**. Skill menjadi baris biasa: ikon, nama, dan biaya HP/FP/SP bila tercatat.
+- Skill disabled, unnamed, placeholder, duplikat kode dan tanpa ikon terverifikasi tidak ditampilkan pada katalog. Tersisa **120 job skills, 56 general skills, 66 force**. Skill pasif yang valid tetap ada; seluruh record sumber tetap tersimpan tanpa perubahan.
+- Bagian skill kosong tidak ditampilkan. Deskripsi tidak dikarang karena ekspor GoMMO tidak berisi prosa penjelasan; teks/statistik wiki tidak disalin sebagai data server.
+- Cabang dan level promosi tetap berasal dari GoMMO. Tidak menebak skill warisan atau kelayakan live.
+- Pencarian, daftar skill berhalaman, navigasi balik ke item/map dan semua perbaikan sebelumnya tetap ada.
 
 ### Upload dan update
 
-Upload **seluruh 18 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
+Upload **seluruh 18 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tekan **Check updates**. Bila masih belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
 
 ## Batasan & sumber
 
