@@ -40,3 +40,17 @@ body.jobs-view .section-heading,body.jobs-view .controls,body.jobs-view #chips,b
 @media(max-width:600px){.pwa-bar{flex-direction:row;align-items:center;justify-content:space-between;gap:8px}.pwa-bar .pwa-actions{flex-shrink:0;gap:6px}.pwa-bar button{min-height:35px}.filter-group select,.filter-group input,.level input{min-height:42px}}
 @media(max-width:600px){.pwa-bar{flex-wrap:wrap}.pwa-bar>span{flex:1 1 120px}.pwa-bar .pwa-actions{max-width:100%;flex-shrink:1;flex-wrap:wrap}}
 .job-detail{scroll-margin-top:96px}.rf-detail-facts>div:last-child:nth-child(odd){grid-column:1/-1}@media(max-width:600px){.job-detail{scroll-margin-top:84px}}
+
+/* Unified tooltip: the modal is the only outer card, not a card around a card. */
+.modal.item-modal .modal-top{padding:38px 24px 20px}
+.modal.item-modal #detail>.rf-item-info{padding:0;margin:0;max-width:none;border:0;outline:0;border-radius:0;background:transparent;box-shadow:none}
+.rf-item-extended>.rf-description{padding:16px 0;margin:16px 0;border:0;border-top:1px solid #625336;border-radius:0;background:none;box-shadow:none}
+.rf-core-skill .job-skill-record{display:block;padding:0;margin:0;border:0}
+.rf-core-skill .job-skill-label{min-width:0;width:100%}
+.rf-core-skill .job-skill-label h5{margin:0 0 8px;font-size:13px}
+.rf-core-skill .job-skill-description{margin:0 0 8px}
+.rf-core-skill .rf-force-provenance{margin-top:12px}
+.rf-item-extended .rf-detail-facts{border-radius:0;border:0;border-top:1px solid #51452f;border-bottom:1px solid #51452f;background:transparent;gap:0}
+.rf-item-extended .rf-detail-facts>div{background:transparent}
+.modal.item-modal{scrollbar-width:thin;scrollbar-color:#9c854f #211e17;color-scheme:dark}
+@media(max-width:600px){.modal.item-modal .modal-top{padding:36px 18px 18px}}

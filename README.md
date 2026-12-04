@@ -1,3 +1,10 @@
+## Koreksi tooltip satu panel
+
+- Satu bingkai luar; bingkai kartu item di dalam modal dihapus.
+- Force core menampilkan satu penjelasan dari skill GoMMO yang ditautkan, bukan pesan deskripsi kosong di atas penjelasan yang sudah tersedia.
+- Nama item dan nama Force tetap ditampilkan sesuai sumber walau berbeda, contoh Acuity → Celerity. Ikon item hanya sekali.
+- Biaya FP/HP/SP, delay/durasi, informasi item dan sumber drop tetap tersedia. Tampilan detail utama dan drop memakai komponen yang sama.
+
 # RF DB — Detailed data & modern dimensional UI
 
 Paket ini mempertahankan seluruh data sumber GoMMO sambil memperluas detail yang ditampilkan dan menambahkan deskripsi referensi yang dapat dicocokkan. **Tidak diklaim bahwa setiap item custom atau record internal memiliki narasi lengkap di sumber publik.** Jumlah cakupan sebenarnya tercatat di `DESCRIPTION_COVERAGE.json` dan per record di `DESCRIPTION_COVERAGE.csv`.
@@ -26,7 +33,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_DETAILED_MODERN.zip`.
+1. Ekstrak `RF_DB_UNIFIED_TOOLTIP.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.

@@ -1,6 +1,6 @@
 {
   "name": "RF DB",
-  "release": "c3951b82ebf4703c",
+  "release": "8a2a2cc8e4418b94",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
   "indexHTMLSHA256": "99647778a9b018afe6ea61b7b6e33524e3f69c4bfeab74086c8e482f5b35d059",
   "language": "en",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "c3951b82ebf4703c",
-    "browserHarness": "rf-pwa-preview/rf-detailed-modern-checks.html?demo",
-    "browserResult": "RF DB DETAILED MODERN PASS",
-    "browserHarnessSHA256": "1dcf27730bede0cafda62b0a0e4bbb9f591495cfae6276d457dbbfdf04bd3d22",
+    "release": "8a2a2cc8e4418b94",
+    "browserHarness": "rf-pwa-preview/rf-unified-tooltip-checks.html?demo",
+    "browserResult": "RF DB UNIFIED TOOLTIP PASS",
+    "harnessSHA256": "fedfa2c74e3b7a2c63fcab766cd763988feb51315f5c6f2115853e4811973dfd",
     "integrity": {
       "status": "PASS",
-      "release": "c3951b82ebf4703c",
+      "release": "8a2a2cc8e4418b94",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1676,39 +1676,22 @@
       "noServerOperations": true
     },
     "checks": [
-      "Original search/filter, raw-name/code, category/grade/PT behavior",
-      "Monster Show/Hide independent catalogue/map; exact-hit squares and same local popup",
-      "All 11 base portraits, 49 promotions and 137 directly linked skill slots; 320/390px branches",
-      "All 3952 artwork files browser decoded; authentic round Force inventory images",
-      "Main and nested-drop detail descriptions/facts identical",
-      "Item categories at320/390/768; all76 linked Force panels at320; map detail320/390/768/1100",
-      "Howl server duration120s and delay10s, not public1080; six legacy non-GoMMO Siege tips suppressed",
-      "Modern CSS dimensional shadows and rounded controls",
-      "Cached-release Update and all15 runtime resources cached",
-      "Final release: HTTP server stopped, app reloaded from service worker, Ruby searched and public-reference description rendered",
-      "Prior same-source build: server stopped, app reloaded, Class/Bellato/Commando/Howl role/prose/120s/10s shown"
+      "Full detailed-modern regression including all3952 artwork decodes, Class links, filters, map/drop behavior",
+      "All76 linked Force panels320px and category/map320–1100px responsive checks",
+      "Acuity icdhs01 single outer modal frame; inner article border/outline/shadow removed",
+      "Acuity one actual Force description, no false missing-narrative notice, one item icon",
+      "GoMMO linked Celerity identity, accuracy description, FP90 and other skill facts retained",
+      "Every Force with matched skill prose has exactly one description section",
+      "Main and nested drop information equality",
+      "Cached update and15 runtime offline assets PASS",
+      "Visual browser inspection of Acuity corrected modal"
     ],
-    "descriptionCoverage": {
-      "itemsWithPublicDescription": 5457,
-      "monstersWithPublicDescription": 0,
-      "mapsWithPublicDescription": 20,
-      "mapsWithExactPublicIdentity": 18,
-      "mapsWithSharedFamilyReference": 2,
-      "skillsWithPublicDescription": 206,
-      "sourceItemsJoined": 50664,
-      "sourceMonsterRecords": 1317,
-      "itemFactBundles": 5666,
-      "uniquePublicReferences": 5568,
-      "collectedPages": 6182
-    },
+    "scope": "Presentation-only correction; source gameplay/reference data unchanged. No new narrative-completeness claim. No live game server/PT operations.",
     "limitations": [
-      "No physical Android installation test",
-      "No GitHub deployment performed",
-      "No complete narrative claim:5457item records,206skills,49role summaries,18exactmaps+2sharedfamilies;0matchedmonsterprose",
-      "Original player payload byte-identical to ClassPath release; canonical gzip and nine GoMMO job tables unchanged",
-      "Server-stopped localhost validates cached PWA without origin server, not a device-wide network disable test"
-    ],
-    "noGameServerOrPTOperations": true
+      "No user GitHub deployment",
+      "No physical Android test",
+      "No new server-stopped test in this correction; runtime cache check passed"
+    ]
   },
   "descriptionCoverage": {
     "itemsWithPublicDescription": 5457,
@@ -1775,12 +1758,12 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 14431,
-      "sha256": "140dd0b83a0ffa275020fdaf82dfd228bfb2fac18f77d284a32b3b5241a67a3f"
+      "bytes": 14934,
+      "sha256": "df97b361e66f2db7df4ce21b9ca5e4d894b58166532af9793ce4684f62a84783"
     },
     "app-install.css": {
-      "bytes": 39458,
-      "sha256": "85863cfaf2dbb283dd88e3689fc2d8456ab4158c614aac4999c97cb6a1132033"
+      "bytes": 40581,
+      "sha256": "b7ac9db4e9ff035d5765cf295904af5970147734f374f1dc00336ed4a2cba525"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1795,8 +1778,8 @@
       "sha256": "417043e4c427f74915abab4558e31d43c26419a14a4ba11fa1d832150a650312"
     },
     "detail-ui.js": {
-      "bytes": 10549,
-      "sha256": "eb2c59b84b514dcf0252b83ec3ca4579b482d62ef25fae6dc5914357e95f57ad"
+      "bytes": 11297,
+      "sha256": "dff254322f84a14698daa5f13394f62cdaf43b0b87751c5322e942a07d5ffc80"
     },
     "english-ui.js": {
       "bytes": 14745,
@@ -1840,7 +1823,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "b1c91406e861208edd0c72b4412a864d5ffb18ef825ce5248be3963e7f6f483e"
+      "sha256": "bd869e54ddcdaf5de95e593ef47cfe48c8909d04e7d607fc2e4dfec29708ab63"
     }
   }
 }

@@ -47,8 +47,22 @@ const originalItem=gameItemInfo;gameItemInfo=function(r,main=false){const box=or
  // Six legacy Siege-kit tips were assistant-added classic guidance, not exported GoMMO prose.
  // Keep the canonical field intact for integrity, but never present it as verified server behavior.
  if(r.tip)box.querySelector('.rf-item-description')?.remove();
- const content=E('div','rf-item-extended');content.append(reference(extra.ref));const grid=facts(extra.facts);if(grid){content.append(E('p','rf-description-summary','Additional recorded details · GoMMO'),grid)}
- if(extra.force&&window.RFJobs){const skill=RFJobs.data.tables.force.rows.find(x=>x.m_strCode===extra.force&&x.m_bEnable===1);if(skill){const core=E('section','rf-core-skill');core.append(E('p','rf-description-summary','Linked Force · GoMMO'),RFJobs.skillCard(skill,'force'));content.append(core)}}
+ const content=E('div','rf-item-extended');
+ const skill=extra.force&&window.RFJobs?RFJobs.data.tables.force.rows.find(x=>x.m_strCode===extra.force&&x.m_bEnable===1):null;
+ const forceReference=skill&&(skillReference(skill)||window.RFSkillReferences?.[skill.m_strCode]);
+ // A Force core's linked skill is its useful description. Do not precede it with
+ // a contradictory "no description" panel or repeat the same prose and icon.
+ if(skill&&forceReference){
+  const core=E('section','rf-core-skill rf-description');core.dataset.descriptionSource='linked-force';
+  core.append(E('h4','','Description · linked Force'),RFJobs.skillCard(skill,'force'));
+  core.querySelector('.job-skill-record > .job-icon')?.remove();
+  core.append(E('small','rf-force-provenance','Linked Force from GoMMO. Description is a public reference; costs and recorded gameplay values remain GoMMO.'));
+  content.append(core);
+ }else{
+  content.append(reference(extra.ref));
+  if(skill){const core=E('section','rf-core-skill');core.append(E('p','rf-description-summary','Linked Force · GoMMO'),RFJobs.skillCard(skill,'force'));content.append(core)}
+ }
+ const grid=facts(extra.facts);if(grid){content.append(E('p','rf-description-summary','Additional recorded details · GoMMO'),grid)}
  // Preserve the exact same item information in both main and nested drop views.
  content.append(acquisition(r));if(target)target.before(content);else box.append(content);return box;
 };
