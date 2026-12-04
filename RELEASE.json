@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "6fd2e88e303b9f6c",
+  "release": "c3951b82ebf4703c",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "8aa9ebc113082eeaf991e7982ee81b18086a21b04a3bf41bcf5852a2390ce7d3",
+  "indexHTMLSHA256": "99647778a9b018afe6ea61b7b6e33524e3f69c4bfeab74086c8e482f5b35d059",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -1655,59 +1655,112 @@
   },
   "jobDescriptionsAvailable": true,
   "jobDescriptionsSource": "User-authorized public reference summaries; GoMMO source tables unchanged",
-  "offlinePrecacheAssets": 13,
+  "offlinePrecacheAssets": 15,
   "tests": {
-    "release": "6fd2e88e303b9f6c",
     "status": "PASS",
-    "browserHarness": "rf-pwa-preview/rf-class-path-checks.html",
-    "browserResult": "RF DB CLASS PATH PASS",
-    "allOriginalGameplayFieldsExactToOriginalRFDB": true,
-    "nineGoMMOJobTablesUnchanged": true,
-    "canonicalPlayerGzipSHA256": "1144382fecff73fc05b1b962dd0af37d3d99a2ee40f90fd28c7f91e366853034",
-    "totals": {
-      "originalItems": 50664,
-      "visibleItems": 50317,
-      "hiddenMAUTemporary": 329,
-      "hiddenForceNotAvailable": 18,
-      "visibleMAU": 163,
-      "visibleMAUMissingArt": 19,
-      "roundForceCoreItems": 76,
-      "decodedImageFiles": 3952,
-      "visibleMissingArt": 125,
-      "namedJobs": 60,
-      "startingClasses": 11,
-      "promotionClasses": 49,
-      "directSkillSlots": 137,
-      "uniqueSkillDescriptions": 120
+    "release": "c3951b82ebf4703c",
+    "browserHarness": "rf-pwa-preview/rf-detailed-modern-checks.html?demo",
+    "browserResult": "RF DB DETAILED MODERN PASS",
+    "browserHarnessSHA256": "1dcf27730bede0cafda62b0a0e4bbb9f591495cfae6276d457dbbfdf04bd3d22",
+    "integrity": {
+      "status": "PASS",
+      "release": "c3951b82ebf4703c",
+      "playerPayloadByteIdenticalToDeliveredClassPath": true,
+      "nineGoMMOTablesExact": true,
+      "itemSourceJoins": 50664,
+      "monsterVariantSourceJoins": 1317,
+      "coverageCSVRows": 52303,
+      "allPublicReferenceURLsValidHTTPS": true,
+      "mapIdentity": "18 exact / 2 explicitly shared families / ambiguous Cora rejected",
+      "canonicalGzipUnchanged": true,
+      "noServerOperations": true
     },
-    "browserTests": [
-      "All races, all 11 original portraits, all 49 promotions, all 137 directly linked skill slots",
-      "Exact GoMMO branch linkage: Lv30 separate from Lv40, shared promotions allowed",
-      "No automatically selected promotion, no separate skill navigation, no ! or raw panels",
-      "Every selected job shows only its linked skills with actual reference descriptions",
-      "GoMMO costs retained; Laboring Breath correctly described, no Magnetic Net substitution",
-      "50317 item catalogue; 347 only named placeholders hidden; all 50664 source rows retained",
-      "76 Force core exact-code round inventory icons; 3952 retained image files decode",
-      "Drop item image pointers synchronized to catalogue record",
-      "Existing English categories/search/combined grade-race-level filters/armor PT/stat/map/drop regressions",
-      "Exact map marker popup, 648 possibilities/14 loot pools, nested drops, visible name colors",
-      "320/360/390/768/1100 width overflow checks",
-      "Cached previous release updated via Update; exact new release cache verified, 13 runtime files",
-      "Local web server stopped: reloaded app, opened Class/Bellato/Commando and read Howl description offline; server restarted"
+    "checks": [
+      "Original search/filter, raw-name/code, category/grade/PT behavior",
+      "Monster Show/Hide independent catalogue/map; exact-hit squares and same local popup",
+      "All 11 base portraits, 49 promotions and 137 directly linked skill slots; 320/390px branches",
+      "All 3952 artwork files browser decoded; authentic round Force inventory images",
+      "Main and nested-drop detail descriptions/facts identical",
+      "Item categories at320/390/768; all76 linked Force panels at320; map detail320/390/768/1100",
+      "Howl server duration120s and delay10s, not public1080; six legacy non-GoMMO Siege tips suppressed",
+      "Modern CSS dimensional shadows and rounded controls",
+      "Cached-release Update and all15 runtime resources cached",
+      "Final release: HTTP server stopped, app reloaded from service worker, Ruby searched and public-reference description rendered",
+      "Prior same-source build: server stopped, app reloaded, Class/Bellato/Commando/Howl role/prose/120s/10s shown"
     ],
+    "descriptionCoverage": {
+      "itemsWithPublicDescription": 5457,
+      "monstersWithPublicDescription": 0,
+      "mapsWithPublicDescription": 20,
+      "mapsWithExactPublicIdentity": 18,
+      "mapsWithSharedFamilyReference": 2,
+      "skillsWithPublicDescription": 206,
+      "sourceItemsJoined": 50664,
+      "sourceMonsterRecords": 1317,
+      "itemFactBundles": 5666,
+      "uniquePublicReferences": 5568,
+      "collectedPages": 6182
+    },
     "limitations": [
-      "125 visible item rows still lack verified artwork, including 19 named MAU components",
-      "Web skill descriptions are explicitly identified reference summaries, not verified GoMMO numeric effects",
-      "No physical Android installation or user GitHub deployment claimed",
-      "Image decoding/code audits do not certify every historical item variant visually"
+      "No physical Android installation test",
+      "No GitHub deployment performed",
+      "No complete narrative claim:5457item records,206skills,49role summaries,18exactmaps+2sharedfamilies;0matchedmonsterprose",
+      "Original player payload byte-identical to ClassPath release; canonical gzip and nine GoMMO job tables unchanged",
+      "Server-stopped localhost validates cached PWA without origin server, not a device-wide network disable test"
     ],
-    "noGuessedArt": true,
-    "hidingScope": "Player catalogue only. Canonical rows and actual referenced drop data retained. No server changes."
+    "noGameServerOrPTOperations": true
   },
+  "descriptionCoverage": {
+    "itemsWithPublicDescription": 5457,
+    "monstersWithPublicDescription": 0,
+    "mapsWithPublicDescription": 20,
+    "mapsWithExactPublicIdentity": 18,
+    "mapsWithSharedFamilyReference": 2,
+    "skillsWithPublicDescription": 206,
+    "sourceItemsJoined": 50664,
+    "sourceMonsterRecords": 1317,
+    "itemFactBundles": 5666,
+    "uniquePublicReferences": 5568,
+    "collectedPages": 6182
+  },
+  "descriptionCoverageAudit": {
+    "catalogueRecordsAudited": 52012,
+    "auditCSVRows": 52303,
+    "statuses": {
+      "No verified narrative": 46563,
+      "Public reference description": 5683,
+      "Brief public summary": 8,
+      "Paraphrased public class role": 49
+    },
+    "classRoles": 49,
+    "supplement": {
+      "itemsWithPublicDescription": 5457,
+      "monstersWithPublicDescription": 0,
+      "mapsWithPublicDescription": 20,
+      "mapsWithExactPublicIdentity": 18,
+      "mapsWithSharedFamilyReference": 2,
+      "skillsWithPublicDescription": 206,
+      "sourceItemsJoined": 50664,
+      "sourceMonsterRecords": 1317,
+      "itemFactBundles": 5666,
+      "uniquePublicReferences": 5568,
+      "collectedPages": 6182
+    },
+    "policy": "Coverage is not a completeness claim. Some sources contain only brief text; no unverified descriptions are generated. Numeric gameplay and actual drops remain GoMMO. Internal map records and custom item/monster variants may have no public narrative."
+  },
+  "design": "Modern dimensional white, gold and carbon CSS; original item grade and map marker colors unchanged",
   "files": {
     ".nojekyll": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "DESCRIPTION_COVERAGE.csv": {
+      "bytes": 5028457,
+      "sha256": "54bcad524721c23c3c7fe22a877ef8062ad417dc26fddc7c6ff1eceb5eceacce"
+    },
+    "DESCRIPTION_COVERAGE.json": {
+      "bytes": 936,
+      "sha256": "4199741a87d7de5656874b7f397eaf1769e6668532330fe12ef3b86cf706c810"
     },
     "ITEM_AUDIT.csv": {
       "bytes": 488,
@@ -1722,20 +1775,28 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 10596,
-      "sha256": "c10b78345d7bebac83bd0b2ae53c50675cb39912306a1764a0c7043613747888"
+      "bytes": 14431,
+      "sha256": "140dd0b83a0ffa275020fdaf82dfd228bfb2fac18f77d284a32b3b5241a67a3f"
     },
     "app-install.css": {
-      "bytes": 18222,
-      "sha256": "ce3361ccdc3d0d177d067cbe3468ae78249372c15007fa4f983b0c2e1d094e6e"
+      "bytes": 39458,
+      "sha256": "85863cfaf2dbb283dd88e3689fc2d8456ab4158c614aac4999c97cb6a1132033"
     },
     "app-install.js": {
-      "bytes": 3730,
-      "sha256": "693039e878c7363ef6a1a5c20dcb1f43e5a3584f4c4973405394def14a24ae42"
+      "bytes": 3738,
+      "sha256": "189b62f66cfd6b8125002b99b61bc0ad079547f010668865ebace9d6bbd14f72"
     },
     "apple-touch-icon.png": {
       "bytes": 10612,
       "sha256": "d0a81c91b996d35397bd707a6ef5ff51193f1b20830b4bc01832453b9442fd74"
+    },
+    "detail-data.js": {
+      "bytes": 1967597,
+      "sha256": "417043e4c427f74915abab4558e31d43c26419a14a4ba11fa1d832150a650312"
+    },
+    "detail-ui.js": {
+      "bytes": 10549,
+      "sha256": "eb2c59b84b514dcf0252b83ec3ca4579b482d62ef25fae6dc5914357e95f57ad"
     },
     "english-ui.js": {
       "bytes": 14745,
@@ -1754,8 +1815,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14706213,
-      "sha256": "8aa9ebc113082eeaf991e7982ee81b18086a21b04a3bf41bcf5852a2390ce7d3"
+      "bytes": 14706977,
+      "sha256": "99647778a9b018afe6ea61b7b6e33524e3f69c4bfeab74086c8e482f5b35d059"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -1766,8 +1827,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 33532,
-      "sha256": "107256996de7ed8829dcd1804a8c353e9cec4c847078660caab3eb849684eb30"
+      "bytes": 33746,
+      "sha256": "456cb1be19413c0041e976d9e2156895c1bf77aafe221375fb8318a9a7366d54"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1778,8 +1839,8 @@
       "sha256": "305813f60d02cde2ba2163bf09cb6211915157930e6167b6df008beb0cfb9dcf"
     },
     "sw.js": {
-      "bytes": 2125,
-      "sha256": "4c3908fc87331fc677f6870186a752a26d7403df0feaa377d96cf62a62fe9640"
+      "bytes": 2163,
+      "sha256": "b1c91406e861208edd0c72b4412a864d5ffb18ef825ce5248be3963e7f6f483e"
     }
   }
 }

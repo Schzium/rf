@@ -1,10 +1,32 @@
-# RF DB — siap unggah ke GitHub Pages
+# RF DB — Detailed data & modern dimensional UI
 
-Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_black.ico` yang kamu berikan. Menu langsung **Items · Monsters · Maps · Class**, tanpa banner sambutan. Bisa dipasang dari Chrome Android dan dipakai offline setelah unduhan pertama selesai.
+Paket ini mempertahankan seluruh data sumber GoMMO sambil memperluas detail yang ditampilkan dan menambahkan deskripsi referensi yang dapat dicocokkan. **Tidak diklaim bahwa setiap item custom atau record internal memiliki narasi lengkap di sumber publik.** Jumlah cakupan sebenarnya tercatat di `DESCRIPTION_COVERAGE.json` dan per record di `DESCRIPTION_COVERAGE.csv`.
+
+## Yang berubah di revisi ini
+
+- CSS baru: panel putih, emas champagne, dan hitam karbon, kartu berlapis, bayangan lembut, tombol timbul/tekan, serta detail yang lebih rapi. Tidak ada font/CDN wajib atau model 3D berat; tampilan tetap offline dan mendukung reduced motion.
+- Detail tambahan diterapkan pada **semua kategori item, monster, map, dan Class**; bukan hanya halaman Class. Tidak ada statistik publik yang disalin ke nilai GoMMO.
+- Deskripsi item dicocokkan dengan nama Inggris/localization sumber yang tepat. Sumber dan statusnya terlihat; kutipan panjang dipotong sebagai excerpt dengan tautan ke referensi aslinya. Deskripsi pendek dari sumber tidak dipanjangkan dengan filler.
+- Sumber drop item ditampilkan balik di dalam detail item, memakai hubungan loot GoMMO yang sama. Jika definisi drop tidak unik, link dibedakan sebagai link kode, bukan klaim varian equipment tertentu. Sumber drop dapat disaring dan dipaginasi tanpa keluar dari detail.
+- **76 Force core** tetap memakai ikon inventory bulat asli, sekarang juga membuka **Force yang ditautkan oleh data GoMMO**, lengkap dengan penjelasan dan data skill yang tersedia.
+- Komponen MAU memiliki detail tambahan pertahanan/serangan/mastery jika nilainya memang ada pada record. Placeholder tetap tersembunyi hanya pada katalog; komponen bernama yang tidak punya ikon tetap tersedia.
+- Monster mendapat detail tambahan interval serangan, kecepatan gerak, pemulihan HP, serta child monster jika tercatat. Tidak ada tebakan aggressive/race/dodge dari indeks yang belum terpetakan. Info yang sama tetap ada pada katalog, legenda dan popup lokal peta.
+- Map memperoleh deskripsi referensi jika **kode file map dan identitasnya cocok**. Dungeon03/04 dipisahkan sebagai referensi keluarga file yang dipakai beberapa instance; tidak dipilih satu boss/varian sembarangan. Kode Cora yang dipakai untuk beberapa lokasi publik tidak diberi narasi tertentu. Panel juga memuat jumlah tipe monster, jumlah titik spawn dan rentang level yang tercatat di GoMMO. Rentang level yang tercatat bukan rekomendasi level/izin masuk dari situs publik. Map internal tanpa cerita yang cocok ditandai apa adanya.
+- **49 kelas promosi** memperoleh uraian peran dari referensi wiki. Biaya HP/FP/SP, cast delay, dan durasi skill per level (bila efek aktif memiliki data durasi) ditampilkan dari GoMMO. Contoh: Howl tetap memakai durasi server 120 detik, bukan 1.080 detik dari versi publik.
+- Skill tetap di dalam kelas yang diklik; tidak mengembalikan menu kategori/library skill terpisah. Tidak ada auto-select job, panel raw, tombol !, atau angka efek yang ditebak.
+- Enam catatan Siege kit lama yang berisi asumsi aturan klasik tidak lagi ditampilkan sebagai aturan server. Record sumber tidak diedit; penjelasan pengganti hanya dipakai jika ada referensi yang cocok.
+
+## Batas kelengkapan yang sengaja diperlihatkan
+
+Export yang tersedia menyimpan nama, kode, nilai, flag dan hubungan data, tetapi bukan kumpulan seluruh teks tooltip client. Situs publik juga tidak memiliki setiap varian custom GoMMO. Karena itu panel yang tidak punya narasi cocok akan menyatakan kekurangannya—bukan diberi paragraf generik atau efek karangan. Beberapa efek numerik yang makna indeksnya belum terverifikasi tetap ditandai belum diterjemahkan. **Cakupan record dan detail terstruktur tidak sama dengan narasi 100% lengkap.**
+
+Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status tiap record, referensi dan cara pencocokan. Kedua file audit tidak menjadi menu developer di aplikasi.
+
+---
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_CLASS_PATH.zip`.
+1. Ekstrak `RF_DB_DETAILED_MODERN.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
@@ -26,7 +48,7 @@ Jika sebelumnya sudah mengunggah paket Novus Guide, unggah paket ini ke **reposi
 ## Pasang di Chrome Android
 
 1. Buka URL **HTTPS Pages** lewat Chrome Android terbaru, bukan browser di dalam aplikasi chat dan bukan mode incognito.
-2. Tunggu tulisan **Offline ready**. Unduhan awal sekitar 18 MB; penggunaan penyimpanan browser bisa lebih besar saat decoding atau pembaruan.
+2. Tunggu tulisan **Offline ready**. Kunjungan awal mengunduh data dan artwork offline; penggunaan penyimpanan browser bisa lebih besar saat decoding atau pembaruan.
 3. Ketuk **Install app** bila tersedia. Alternatif: menu Chrome **⋮ → Instal aplikasi / Install app**, atau **Tambahkan ke layar utama → Instal**, tergantung versi Chrome.
 4. Ikuti konfirmasi. Aplikasi bernama **RF DB** akan memakai ikon RF Online dari file milikmu.
 5. Setelah siap offline, coba buka dari ikon saat mode pesawat. Pencarian, detail item/drop, dan peta memakai data yang sudah tertanam.
@@ -74,7 +96,7 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 - Urutan **bangsa → gambar kelas awal → promosi Lv.30 → promosi Lv.40**. Dua tahap promosi memiliki kolom dan label terpisah, dengan panah per cabang berdasarkan tautan GoMMO.
 - Job yang memiliki dua jalur masuk muncul pada kedua cabang; bukan koneksi yang ditebak dari wiki. Nama kelas tetap mengikuti sumber GoMMO.
 - **Klik kelas promosi untuk membuka skill kelas itu di bawah pohon**, lalu tampilan bergeser ke bagian skill. Tidak otomatis memenuhi halaman dengan skill sebelum dipilih.
-- **137 slot skill langsung / 120 skill unik** memiliki deskripsi ringkas yang diadaptasi dari web sesuai permintaanmu. Deskripsi ditandai sebagai **referensi publik**, tidak diklaim identik dengan efek GoMMO.
+- **137 slot skill langsung / 120 skill unik** tetap memiliki penjelasan. Rilis ini memakai deskripsi halaman skill yang lebih lengkap ketika cocok; ringkasan yang sudah direview tetap menjadi fallback untuk nama/versi yang tidak cocok. Deskripsi ditandai sebagai **referensi publik**, tidak diklaim identik dengan efek GoMMO.
 - Rujukan: RF Online Wiki untuk Accretia/Bellato/Cora. Laboring Breath menggunakan referensi nama yang tepat karena wiki menampilkan Magnetic Net sebagai penggantinya; tidak disamakan.
 - Angka biaya HP/FP/SP berasal dari GoMMO; persentase, cooldown, dan angka efek wiki tidak dimasukkan sebagai angka server.
 - Skill pasif tetap muncul dan ditandai Passive. Tombol !, panel raw/teknis, expander kosong, serta ikon kategori buatan tetap tidak ada.
@@ -82,7 +104,7 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 
 ### Upload dan update
 
-Upload **seluruh 20 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tekan **Check updates**. Bila masih belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
+Upload **seluruh 24 file flat**, termasuk `detail-data.js`, `detail-ui.js`, `jobs-data.js`, `jobs-art.js`, `jobs.js`, CSS dan `sw.js`. Jangan unggah ZIP langsung atau mengganti index saja. Setelah deployment Pages berhasil, buka aplikasi HP saat online → **Update** → tunggu **Offline ready**. Menaruh ZIP di Drive belum mengubah situs GitHub/HP. Jika Update belum muncul, tekan **Check updates**. Bila masih belum muncul, tutup aplikasi dan semua tab situs yang sama, lalu buka lagi saat online. Tidak perlu menghapus aplikasi atau data browser terlebih dahulu.
 
 ## Batasan & sumber
 
