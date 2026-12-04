@@ -1,13 +1,13 @@
-# Class — PT guide for the selected class
+# Class PT — one table, Prev / Next
 
-- Click a promotion class (for example Striker) and its own PT guide appears inside that class detail, directly after the class route and before the skills. Selecting another class immediately changes the guide. No added Show/Hide/View/Select action buttons on the cards.
-- First: all five standard PT ceilings together, with selected class and character level in the heading. Striker ARS1 resolves through m_nClass1 to the Ranger table: Shield60 at character Lv66, NOT99. The actual same-family route is Ranger -> Gunner -> Striker. Where the source permits two Lv30 parents, a route selector names the selected parent.
-- Second: choose a level-up step, starting at Base Lv1 -> Base Lv2. All five PT types show cap BEFORE -> AFTER (+n) and training EXP to fill newly opened PT, assuming the previous cap was full. These are not free points; promotion reward EXP is excluded.
-- Third: choose the PT to train. The table lists each PT n -> n+1 and its EXP cost, stopping at the selected class ceiling. For Striker Shield this ends59->60; it never advertises61–99 as usable.
-- Starting-class guide stops before its source first-promotion level (normally29); select a promoted class to see the full standard path through66. This is a guide boundary, not a claim that a player is forced to promote or cannot stay in the base class.
-- IMPORTANT: source cap tables are family-level, not separate bespoke caps per promotion. The selected class uses its verified family table. PT release, cross-class paths, server overrides and current character state are not inferred. Generic unrelated Skill/Force/crafting curves were removed from this player guide; all audited numeric curves remain in source data.
-- Sources: original nine GoMMO job tables, retained uploads/rf2232-pt-cap-reference.json in archive/workspace-evidence.tar.xz, and checked numeric routines. No gameplay data or game server/PT operations changed. pt-math-audit.json remains7681checks PASS.
-- Implementation: jobs.js passes the selected class record into pt-progression.js; build_rf_db.py bundles it in cached jobs.js. Source mapping audit class-pt-guide-audit.json; browser harness rf-pwa-preview/rf-class-pt-guide-checks.html?demo.
+- Select a class using the original clickable Class portrait or promotion card. Its PT table appears with that selected class name.
+- One table only: PT | Cap before -> after (+n) | Points. Cap and training points are directly adjacent, with all five PT types together.
+- Navigate character level-up steps only with Prev / Next, from Lv1->2 through65->66. Both base and promoted classes can view all source levels. Warrior29->30 is included; choosing a promotion is not required to continue the table.
+- Switching classes preserves the currently compared level step. Prev is disabled at1->2 and Next at65->66. No dropdowns, extra cap-maximum tables, separate EXP tables or route selectors.
+- Points means training EXP to fill only the newly opened cap, assuming the old cap was full. It is not free level-up PT or promotion reward EXP. If cap is unchanged, points are0.
+- Standard source-family limits only: each selected class is mapped using its original m_nClass. PT release/cross-class/server overrides are not inferred. Source numeric curves and all four66-level tables are unchanged.
+- Example Warrior29->30: CloseRange33->35(+2),78656trainingEXP. Striker65->66Shield60->60(+0),0trainingEXP; not99.
+- Sources: jobs.js, pt-progression.js, build_pt_progression.py and pt_math.py. Original job tables/gameplay data unchanged. No game-server/PT operations. Harness rf-pwa-preview/rf-pt-next-prev-checks.html?demo. Builder uses pt-next-prev-test-report.json.
 
 # RF DB — Simple ammo, compact titles, original Map/Monster/Class interactions
 
@@ -75,7 +75,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_CLASS_PT_GUIDE.zip`.
+1. Ekstrak `RF_DB_PT_NEXT_PREV.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.

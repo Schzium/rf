@@ -117,27 +117,18 @@ summary[data-button-only]>.rf-disclosure-button{margin-left:10px}
 .rf-reference-link,.job-extra-reference,.job-reference-note>a{display:inline-block;padding:4px 8px;border:1px solid #6c7390;border-radius:4px;text-decoration:none}
 @media(max-width:600px){.rf-item-info.rf-client-item .rf-client-header .rf-item-name{font-size:16px!important}.rf-client-header{gap:10px}.rf-client-header>.portrait{width:42px;height:42px;min-width:42px;flex-basis:42px}}
 
-/* Compact PT reference, independent from directly clickable class paths. */
-.pt-progression{margin:32px 0 12px;padding-top:24px;border-top:1px solid #dacba8;color:#45371c;min-width:0}
-.pt-heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:9px}.pt-heading h3{font:600 20px/1.3 Arial,sans-serif;margin:0}.pt-heading p{margin:0;color:#917b4e;font-size:11px}
-.pt-note,.pt-source-note{font:400 11px/1.7 Arial,sans-serif;color:#85744f;margin:9px 0 14px}.pt-source-note{padding:12px;background:#f6f1e6;border:1px solid #e4d9c0;border-radius:7px}
-.pt-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.pt-block{min-width:0}.pt-block h4{font:600 13px/1.4 Arial,sans-serif;margin:8px 0 12px}
-.pt-filter{display:flex;flex-direction:column;gap:6px;font:600 10px/1.4 Arial,sans-serif;color:#8a7546;margin-bottom:12px}.pt-filter select{width:100%;max-width:none;min-width:0;min-height:38px;border:1px solid #d8c89f;border-radius:6px;background:#fffdf7;color:#45371c;padding:7px 10px;font:400 12px Arial,sans-serif}
-.pt-table-scroll{max-height:352px;overflow:auto;border:1px solid #e1d6bc;border-radius:7px;background:#fffdf9;scrollbar-width:thin;scrollbar-color:#c4ae7d #f4eddf}
-.pt-table-scroll:focus-visible{outline:2px solid #a88843;outline-offset:2px}.pt-table-scroll table{width:100%;border-collapse:collapse;table-layout:fixed;font:400 11px/1.55 Arial,sans-serif;font-variant-numeric:tabular-nums;color:#4c4028;text-align:right}
-.pt-table-scroll th{position:sticky;top:0;background:#efe4cb;color:#6e5827;font-weight:600;z-index:1}.pt-table-scroll td,.pt-table-scroll th{padding:9px 7px;border-bottom:1px solid #eee6d5;overflow-wrap:anywhere}.pt-table-scroll th:first-child,.pt-table-scroll td:first-child{text-align:left}.pt-table-scroll tbody tr:nth-child(even){background:#f7f2e7}
-.pt-cap-table th:nth-child(1){width:18%}.pt-cap-table th:nth-child(2){width:22%}.pt-cap-table th:nth-child(3){width:19%}.pt-cap-table th:nth-child(4){width:41%}
-@media(max-width:760px){.pt-grid{grid-template-columns:minmax(0,1fr);gap:12px}.pt-progression{margin-top:24px}.pt-table-scroll td,.pt-table-scroll th{padding:8px 6px}.pt-table-scroll table{font-size:11px}}
-
-.pt-progression{scroll-margin-top:85px}
-
-/* Selected-class guide: small, contextual steps instead of unrelated mastery curves. */
-.pt-progression{padding:18px;border:1px solid #ddcca6;border-radius:9px;background:#fffdf7;margin:18px 0 28px;min-width:0}
-.pt-heading{display:block}.pt-heading h3{font-size:19px;margin-bottom:7px}.pt-heading .pt-route{font-size:12px;line-height:1.6;color:#715a2c}
-.pt-scope{font-size:11px;line-height:1.7;margin:5px 0 18px;color:#8a7548}.pt-section-title{font:600 13px/1.6 Arial,sans-serif;margin:22px 0 10px;color:#51401f}
+/* One compact class-bound PT table. Cap and points are adjacent. */
+.pt-progression{padding:18px;border:1px solid #ddcca6;border-radius:9px;background:#fffdf7;color:#45371c;margin:18px 0 26px;min-width:0;scroll-margin-top:85px}
+.pt-title{font:600 18px/1.4 Arial,sans-serif;margin:0 0 14px;color:#51401f}
+.pt-level-nav{display:grid;grid-template-columns:80px minmax(0,1fr) 80px;gap:8px;align-items:center;margin-bottom:14px}
+.pt-level-label{text-align:center;font:600 14px/1.4 Arial,sans-serif;color:#604a20;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pt-nav-button{min-width:0;min-height:38px;border:1px solid #cdb982;border-radius:6px;background:#f3e8cd;color:#6e5525;padding:7px;font:600 12px/1.3 Arial,sans-serif;cursor:pointer}
+.pt-nav-button:hover:not(:disabled){background:#ead6a5;border-color:#a88437}.pt-nav-button:disabled{opacity:.4;cursor:default}
 .pt-table-wrap{width:100%;min-width:0;border:1px solid #e1d6bc;border-radius:6px;overflow:hidden}
-.pt-table-wrap table{width:100%;table-layout:fixed;border-collapse:collapse;color:#4c4028;font:400 12px/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums;text-align:right}
-.pt-table-wrap th,.pt-table-wrap td{padding:10px 9px;border-bottom:1px solid #eee6d5;overflow-wrap:anywhere}.pt-table-wrap th{background:#efe4cb;color:#6e5827;font-weight:600}.pt-table-wrap tbody tr:nth-child(even){background:#f7f2e7}.pt-table-wrap tr:last-child td{border-bottom:0}.pt-table-wrap th:first-child,.pt-table-wrap td:first-child{text-align:left}
-.pt-class-caps th:first-child{width:60%}.pt-level-changes th:first-child{width:28%}.pt-level-changes th:nth-child(2){width:41%}.pt-level-changes th:last-child{width:31%}
-.pt-stop{font:600 12px/1.7 Arial,sans-serif;margin:10px 0;color:#765827}.pt-progression .pt-table-scroll{max-height:285px;overflow:auto}.pt-progression .pt-source-note{margin-bottom:0}
-@media(max-width:600px){.pt-progression{padding:12px;margin:15px 0 23px}.pt-table-wrap table{font-size:11px}.pt-table-wrap th,.pt-table-wrap td{padding:8px 6px}.pt-section-title{font-size:12px}.pt-heading h3{font-size:18px}.pt-level-changes th:first-child{width:25%}.pt-level-changes th:nth-child(2){width:42%}.pt-level-changes th:last-child{width:33%}}
+.pt-level-changes{width:100%;table-layout:fixed;border-collapse:collapse;color:#4c4028;font:400 12px/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.pt-level-changes th,.pt-level-changes td{padding:10px 9px;border-bottom:1px solid #eee6d5;overflow-wrap:anywhere}
+.pt-level-changes thead th{background:#efe4cb;color:#6e5827;font-weight:600}.pt-level-changes tbody th{font-weight:400;background:transparent}
+.pt-level-changes tbody tr:nth-child(even){background:#f7f2e7}.pt-level-changes tr:last-child td,.pt-level-changes tr:last-child th{border-bottom:0}
+.pt-level-changes th:first-child{width:26%;text-align:left}.pt-level-changes thead th:nth-child(2){width:43%}.pt-level-changes thead th:last-child{width:31%}
+.pt-cap-value{white-space:nowrap}.pt-note{font:400 11px/1.6 Arial,sans-serif;color:#85744f;margin:10px 0 6px}.pt-scope{font:400 10px/1.6 Arial,sans-serif;color:#9a8964;margin:0}
+@media(max-width:600px){.pt-progression{padding:12px;margin:15px 0 22px}.pt-title{font-size:17px}.pt-level-nav{grid-template-columns:65px minmax(0,1fr) 65px;gap:5px}.pt-level-label{font-size:12px}.pt-nav-button{font-size:11px}.pt-level-changes{font-size:11px}.pt-level-changes th,.pt-level-changes td{padding:9px 5px}}
