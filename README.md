@@ -1,10 +1,10 @@
-# RF DB — Simple ammo, normal titles, explicit action buttons
+# RF DB — Simple ammo, compact titles, original Map/Monster/Class interactions
 
 - Ammo is one short family label, e.g. Bow, Beam Bow, Launcher, Faust Launcher. Special Ammo is simply Purse Charger. No ammunition lists, counts or expanders.
 - ItemInfo titles use a normal 16px font and at most two lines, not the previous oversized heading. The full displayed name remains accessible via title/aria-label.
 - 3,954 redundant Type-C weapon level suffixes, e.g. Cannon(25), are removed from displayed names in catalogue and ItemInfo. This suffix equals Required Level25 in the source, which remains in the Required Level row. Original raw names/codes are unchanged and available with the Source Show button. Accessory and Leon variant numbers are not stripped.
-- Item and map cards are noninteractive articles: only their View button opens details. Monster cards, map legend rows, drop items and disclosures use explicit Show/Hide/View buttons; names, pictures and whole rows do not toggle them.
-- Class portraits use Select buttons and promotion cards use View buttons. Race tabs, filters, map toolbar and exact square map marker buttons remain proper controls. Blank map/backdrop clicks no longer close or reset anything; use Close or toolbar buttons. Keyboard Escape is retained.
+- Only catalogue Item cards use a separate View button; their name/image/card remains inert. Maps and Monsters use their original clickable cards/rows, including map legend and nested loot entries: no added Show/Hide/View buttons. Item source/acquisition/condition disclosures retain their explicit controls.
+- Class portraits and promotion cards are directly clickable as before; no added Select/View buttons. Race tabs, filters, map toolbar, exact square map markers, map blank-click close and double-click reset retain original interactions. Item-dialog blank backdrops remain inert. Keyboard Escape is retained.
 - One shared aligned ItemInfo table, all source stats/effects/PT/drops, complete linked Force data, real artwork, and the offline/update mechanism are preserved.
 
 # RF DB — Reference ItemInfo layout
@@ -64,7 +64,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_SIMPLE_BUTTONS.zip`.
+1. Ekstrak `RF_DB_RESTORED_NAVIGATION.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.

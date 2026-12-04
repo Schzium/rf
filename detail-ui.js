@@ -86,15 +86,15 @@ const originalDetail=showDetail;showDetail=function(r,mode,context=null){const v
 function classOverview(r){const role=window.RFClassRoles?.[r.m_strCode];if(!role)return null;const box=E('div','rf-job-overview'),desc=E('section','rf-description');desc.append(E('h4','','Class role'),E('p','',role));const note=E('small');note.append('Adapted from ');const a=E('a','','RF Online Wiki');a.href='https://wiki.rfdatabase.net/'+['bellato','cora','accretia'][r.m_nRaceCode];a.target='_blank';a.rel='noopener noreferrer';note.append(a,'.');desc.append(note);box.append(desc);const abilities=[['m_bUnitUsable','MAU operation'],['m_bAnimusUsable','Animus operation'],['m_bLauncherUsable','Launcher use']].filter(([k])=>r[k]===1).map(([,label])=>label);if(abilities.length){const grid=facts([['Class abilities',abilities.join(' · ')]]);if(grid)box.append(grid)}return box}
 function buttonOnlySummaries(root){
  const summaries=[...(root.matches?.('summary')?[root]:[]),...(root.querySelectorAll?.('summary')||[])];
- for(const summary of summaries){if(summary.dataset.buttonOnly)continue;const parent=summary.parentElement;if(parent?.tagName!=='DETAILS')continue;summary.dataset.buttonOnly='true';summary.tabIndex=-1;summary.setAttribute('role','presentation');
+ for(const summary of summaries){if(summary.dataset.buttonOnly)continue;const parent=summary.parentElement;if(parent?.tagName!=='DETAILS'||!parent.matches('.rf-original-name,.rf-item-acquisition,.rf-item-conditions'))continue;summary.dataset.buttonOnly='true';summary.tabIndex=-1;summary.setAttribute('role','presentation');
   const control=E('button','rf-disclosure-button');control.type='button';
   const old=summary.querySelector('.monster-toggle-label');if(old)old.replaceWith(control);else (summary.querySelector('.card-foot')||summary.querySelector('.mob-drop-name')||summary).append(control);
   const item=parent.classList.contains('item-spoiler');const paint=()=>{control.textContent=parent.open?'Hide':item?'View →':'Show';control.setAttribute('aria-expanded',String(parent.open));control.setAttribute('aria-label',(parent.open?'Hide ':'Show ')+(item?'item details':parent.classList.contains('monster-spoiler')?'monster details':summary.firstChild?.textContent?.trim()||'details'))};
   control.onclick=event=>{event.preventDefault();event.stopPropagation();parent.open=!parent.open;paint()};parent.addEventListener('toggle',paint);paint();
  }
 }
-document.addEventListener('click',event=>{const summary=event.target.closest?.('summary');if(summary&&!event.target.closest('button,a,input,select')){event.preventDefault();event.stopPropagation()}},true);
-document.addEventListener('keydown',event=>{if(event.target.tagName==='SUMMARY'&&['Enter',' '].includes(event.key))event.preventDefault()},true);
+document.addEventListener('click',event=>{const summary=event.target.closest?.('summary');if(summary?.dataset.buttonOnly&&!event.target.closest('button,a,input,select')){event.preventDefault();event.stopPropagation()}},true);
+document.addEventListener('keydown',event=>{if(event.target.tagName==='SUMMARY'&&event.target.dataset.buttonOnly&&['Enter',' '].includes(event.key))event.preventDefault()},true);
 const buttonObserver=new MutationObserver(records=>{for(const record of records)for(const node of record.addedNodes)if(node.nodeType===1)buttonOnlySummaries(node)});buttonOnlySummaries(document);buttonObserver.observe(document.body,{childList:true,subtree:true});
 window.RFDetailUI={unknownUse,reference,sourceRef,itemExtra,monsterExtra,skillReference,skillExtras,classOverview,coverage:data.coverage};
 })();

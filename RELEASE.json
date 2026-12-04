@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "91e06f71e18734dd",
+  "release": "08b169d1d8acd447",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "24bb7984ef7d75aab4eb295dc3ec317f50148a6150239a9cddc4e78787d43cb0",
+  "indexHTMLSHA256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "91e06f71e18734dd",
-    "browserHarness": "rf-pwa-preview/rf-simple-buttons-checks.html?demo",
-    "browserResult": "RF DB SIMPLE BUTTONS PASS · 25922 checks",
-    "harnessSHA256": "17494642d1cf77ff13d025caa4605b219ac364101b840d04a095bd00c8d7dc83",
+    "release": "08b169d1d8acd447",
+    "browserHarness": "rf-pwa-preview/rf-restored-navigation-checks.html?demo",
+    "browserResult": "RF DB RESTORED NAVIGATION PASS · 25924 checks",
+    "harnessSHA256": "5b4b49e11b7b77c09d00f6080b7f534fca64d04c135781ff6a3788d27a715dfb",
     "integrity": {
       "status": "PASS",
-      "release": "91e06f71e18734dd",
+      "release": "08b169d1d8acd447",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,67 +1675,22 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
-    "displayAudit": {
-      "displayOnly": true,
-      "redundantLevelSuffixes": 3954,
-      "rule": "Only weapon category, grade3, terminal numeric suffix exactly equal to recorded Required Level. No accessory/Leon variant-number stripping.",
-      "example": {
-        "sourceName": "Advanced Strength Intense Cannon(25)",
-        "displayName": "Advanced Strength Intense Cannon",
-        "requiredLevel": 25,
-        "code": "iwuzh30"
-      },
-      "canonicalSHA256": "1144382fecff73fc05b1b962dd0af37d3d99a2ee40f90fd28c7f91e366853034",
-      "ammoLabels": {
-        "m_strBulletType:A": "Bow",
-        "m_strBulletType:B": "Crossbow",
-        "m_strBulletType:C": "Beam Bow",
-        "m_strBulletType:D": "Beam Crossbow",
-        "m_strBulletType:E": "Handgun",
-        "m_strBulletType:F": "Shotgun",
-        "m_strBulletType:G": "Gatling Gun",
-        "m_strBulletType:H": "Energy Gun",
-        "m_strBulletType:I": "Launcher",
-        "m_strBulletType:J": "Flamethrower",
-        "m_strBulletType:K": "Faust Launcher",
-        "m_strBulletType:ABCD": "Bow",
-        "m_strBulletType:EFGH": "Firearm",
-        "m_strBulletType:L": "Grenade Launcher",
-        "m_strBulletType:M": "Grenade Launcher",
-        "m_strBulletType:N": "Grenade Launcher",
-        "m_strBulletType:O": "Grenade Launcher",
-        "m_strEffBulletType:D": "Purse Charger"
-      },
-      "interactionScope": [
-        "Items",
-        "Monsters",
-        "Maps",
-        "Map legend",
-        "Nested monster drops",
-        "Original source and acquisition disclosures",
-        "Class portraits",
-        "Class promotion cards"
-      ],
-      "keyboard": "Explicit buttons remain keyboard accessible. Escape closes dialogs/popups. Select/input controls work normally; SVG square markers retain role=button."
-    },
+    "scopeCorrection": "Separate action buttons apply to Item catalogue cards only. Restore original Map/Monster/Class interactions.",
     "checks": [
-      "Ammo/SpecialAmmo contain only short family labels. Cannon AmmoLauncher; SpecialAmmoPurseCharger. No list/count/expander. Bow/BeamBow/Launcher/FaustLauncher specific source examples verified.",
-      "16px max2line ItemInfo heading, same clean catalogue name; AdvancedStrengthIntenseCannon full text fits2lines320–1100px.",
-      "3954only-TypeC-levelsuffixes cleaned; raw names/code/levels unchanged; accessory and Leon variant suffixes untouched.",
-      "Item/map cards are noninteractive ARTICLE elements; clicking heading/image/card does nothing; only View opens exact record.",
-      "Monster card name/image/header inert; explicit Show/Hide opens complete information.",
-      "Map legend name/row inert, Show button opens; exact square marker still explicit role=button; blank map clicks do not close popup; Close works.",
-      "Drop name/row inert; View opens identical shared ItemInfo; raw source disclosure text inert and Show reveals exact raw name.",
-      "Class photo/card inert, Select works; promotion name/icon/card inert, View opens exact linked skills.",
-      "Backdrop has no close handler; Close and Escape retained. Keyboard-accessible real buttons, normal selects/inputs retained.",
-      "All responsive main/nested ItemInfo label/value geometry preserved320/360/390/500/768/1100, class and View buttons fit.",
-      "Prior all-equipment98,050effect entries, allgrades0–9/46,832equipment, Force76/AcuityCelerity/PT/art3952/maps/drops/classes/source-name searches regression retained.",
-      "Update flow from reference43c06f applied;15offline runtime assets cached."
+      "Monster native summary toggles inline stats/spawns/drops; no added Show/Hide button.",
+      "Map original card/title opens map; no added View button; original clickable legend summary opens/closes monster information.",
+      "Map square opens same local popup; original drop summary opens shared ItemInfo; no added drop View button.",
+      "Original blank map click closes popup and double-click resets map view.",
+      "Class original clickable portraits and promotion cards restored, no Select/View child buttons; all11portraits/all49promotions and linked skills regression retained.",
+      "Item catalogue card remains inert except explicit View button.",
+      "SimpleAmmo families retained including BeamBow/Launcher/FaustLauncher/Bow; no variants/counts/lists.",
+      "Item title16px/max2lines and requiredlevel-suffix cleanup retained; raw source-name disclosure retained.",
+      "Single physical table shared gutter/actualeffects/PT/art/Force/drops/maps/classes regression checked320/360/390/500/768/1100px.",
+      "Offline worker active and15runtimeassets precached; browser update applied; manifests/icons validated."
     ],
     "notes": [
-      "One test assertion initially assumed returning to Class had no prior selection. Corrected it to verify clicking a passive portrait preserves the existing state; source interaction implementation did not change. Fresh full rerun using actual navigation buttons passed25922checks.",
-      "No physicalAndroid/deployment/newserver-stopped claim. No game server/PT operations.",
-      "Set-tier definitions absent from export and still explicitly not invented."
+      "First run had one overly broad absence assertion matching ItemInfo source/acquisition buttons inside a nested drop. Narrowed assertion to actual map/monster/drop outer summary controls (the user scope), then reran all25924checks PASS.",
+      "No game-server/PT operations, deployment or physicalAndroid test claimed."
     ]
   },
   "descriptionCoverage": {
@@ -1809,12 +1764,12 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 19364,
-      "sha256": "974038644680eb04e96e69987c552fa455f3f920366f6df20ee187f415c10514"
+      "bytes": 19480,
+      "sha256": "11ecd1d6518b1edf60330b7843024d21c6a9628c6624c80060bf06c53119328b"
     },
     "app-install.css": {
-      "bytes": 49762,
-      "sha256": "01a81be25ddec36025c17e215b6c87f1f796a6cc33caf0c1f66689c25297b0d8"
+      "bytes": 48550,
+      "sha256": "a937b25769b70d47a00b8bc4c0f967ad09f75f50151856cd6675bdba0bfa8574"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1829,12 +1784,12 @@
       "sha256": "c8c3a4c88416ff66d0e698c330610f1840970350be5d690329f59ebf23beede5"
     },
     "detail-ui.js": {
-      "bytes": 23832,
-      "sha256": "51a3b83a8eae82fcef124939396faeeb6abd9df766e0ccdd99fa9dc07f198e17"
+      "bytes": 23964,
+      "sha256": "8847fbd7015900a3946b5a598e8afe32a2bd1268d68d5338e368f4172dbea0b2"
     },
     "english-ui.js": {
-      "bytes": 14539,
-      "sha256": "f69958e759dc71f3cfd6e0865eeb12eee1811d70593a57cf926514681a1a64e5"
+      "bytes": 14536,
+      "sha256": "50df5c2065bee8e29af4876d86307414b1a00aa46b2a4896457c7c4a080f3af4"
     },
     "favicon.ico": {
       "bytes": 36666,
@@ -1849,8 +1804,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14707867,
-      "sha256": "24bb7984ef7d75aab4eb295dc3ec317f50148a6150239a9cddc4e78787d43cb0"
+      "bytes": 14708169,
+      "sha256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -1861,8 +1816,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 33927,
-      "sha256": "5216af076ac47dc34b0a5e09772746639f5a5792144856678ceb119e89db3318"
+      "bytes": 33777,
+      "sha256": "be8f9f59d8e5b99fab9b20a391b8fa661338a5f84c1946b7fec4fb2f26030356"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1874,7 +1829,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "222e8a1f88e8a9babfa93c7b7c98b998c4540d6a9c8520f274926409a737d987"
+      "sha256": "290528756039c7566109a1f4449485374a83bdc1fe90268a1fd9ff297393b282"
     }
   }
 }
