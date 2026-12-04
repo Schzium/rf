@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "8a2a2cc8e4418b94",
+  "release": "42b5660554a9c11e",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "99647778a9b018afe6ea61b7b6e33524e3f69c4bfeab74086c8e482f5b35d059",
+  "indexHTMLSHA256": "d77dfd548b6569a20f6b0a36cc72a4d960816c86b4904f0225d6710419357fd2",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "8a2a2cc8e4418b94",
-    "browserHarness": "rf-pwa-preview/rf-unified-tooltip-checks.html?demo",
-    "browserResult": "RF DB UNIFIED TOOLTIP PASS",
-    "harnessSHA256": "fedfa2c74e3b7a2c63fcab766cd763988feb51315f5c6f2115853e4811973dfd",
+    "release": "42b5660554a9c11e",
+    "browserHarness": "rf-pwa-preview/rf-player-detail-checks.html?demo",
+    "browserResult": "RF DB PLAYER DETAIL PASS",
+    "harnessSHA256": "61f4d3b913190c832d91f00086686b1749d9e1180ff5fa5c42711c07d8fb9e3e",
     "integrity": {
       "status": "PASS",
-      "release": "8a2a2cc8e4418b94",
+      "release": "42b5660554a9c11e",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,22 +1675,33 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
+    "purposeCoverage": {
+      "visible": 50317,
+      "useUnconfirmed": 3236,
+      "fieldBasedSummaryOnly": 41557,
+      "publicReference": 5456,
+      "linkedForce": 68
+    },
     "checks": [
-      "Full detailed-modern regression including all3952 artwork decodes, Class links, filters, map/drop behavior",
-      "All76 linked Force panels320px and category/map320–1100px responsive checks",
-      "Acuity icdhs01 single outer modal frame; inner article border/outline/shadow removed",
-      "Acuity one actual Force description, no false missing-narrative notice, one item icon",
-      "GoMMO linked Celerity identity, accuracy description, FP90 and other skill facts retained",
-      "Every Force with matched skill prose has exactly one description section",
-      "Main and nested drop information equality",
-      "Cached update and15 runtime offline assets PASS",
-      "Visual browser inspection of Acuity corrected modal"
+      "All original search/name/code/PT/grade filters and exact map/drop/monster controls",
+      "Single outer item shell and one Force description; all76 round core icons preserved",
+      "49promotion branches/137skill slots and all3952 browser image decodes",
+      "All76 linked Force panels320px; category/map detail320–1100px",
+      "Main and nested-drop detail parity",
+      "Purpose explanation before stats/requirements; actual equipment/resistance/destination summaries",
+      "No repeated GoMMO/export/audit labels in main item copy; raw-name optional disclosure retained",
+      "Unknown potion effects never invented from name; missing effect/box/recipe note one short line",
+      "Known accessory resistance shown while additional unknown bonuses explicitly flagged",
+      "Disjoint summary coverage across50317 visible records matches independent Python audit",
+      "Cached Update and15 runtime resources cached"
     ],
-    "scope": "Presentation-only correction; source gameplay/reference data unchanged. No new narrative-completeness claim. No live game server/PT operations.",
     "limitations": [
-      "No user GitHub deployment",
-      "No physical Android test",
-      "No new server-stopped test in this correction; runtime cache check passed"
+      "Presentation and source-field explanation improvement, not complete new gameplay descriptions",
+      "3236visible records still lack a useful verified purpose;41557field-based summaries are NOT full custom effect documentation",
+      "Public narrative coverage unchanged",
+      "Some additional item bonuses still unidentified",
+      "No GitHub deployment/physicalAndroid or new server-stopped test",
+      "No game server/PT operations"
     ]
   },
   "descriptionCoverage": {
@@ -1702,7 +1713,7 @@
     "skillsWithPublicDescription": 206,
     "sourceItemsJoined": 50664,
     "sourceMonsterRecords": 1317,
-    "itemFactBundles": 5666,
+    "itemFactBundles": 5754,
     "uniquePublicReferences": 5568,
     "collectedPages": 6182
   },
@@ -1725,7 +1736,7 @@
       "skillsWithPublicDescription": 206,
       "sourceItemsJoined": 50664,
       "sourceMonsterRecords": 1317,
-      "itemFactBundles": 5666,
+      "itemFactBundles": 5754,
       "uniquePublicReferences": 5568,
       "collectedPages": 6182
     },
@@ -1743,7 +1754,7 @@
     },
     "DESCRIPTION_COVERAGE.json": {
       "bytes": 936,
-      "sha256": "4199741a87d7de5656874b7f397eaf1769e6668532330fe12ef3b86cf706c810"
+      "sha256": "b394caf46aefbea85d1dc6d62aa64cee55617b78ba94200899723867706aa992"
     },
     "ITEM_AUDIT.csv": {
       "bytes": 488,
@@ -1758,12 +1769,12 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 14934,
-      "sha256": "df97b361e66f2db7df4ce21b9ca5e4d894b58166532af9793ce4684f62a84783"
+      "bytes": 15514,
+      "sha256": "bc36c70299dc128f74e07395c7e2a3f64065882b9a3e0fe85a4b883e4e16221d"
     },
     "app-install.css": {
-      "bytes": 40581,
-      "sha256": "b7ac9db4e9ff035d5765cf295904af5970147734f374f1dc00336ed4a2cba525"
+      "bytes": 41206,
+      "sha256": "47eab622e89ef71bab6bfd93c08ead225cc93b3e138835fd6ccf080309a06c94"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1774,16 +1785,16 @@
       "sha256": "d0a81c91b996d35397bd707a6ef5ff51193f1b20830b4bc01832453b9442fd74"
     },
     "detail-data.js": {
-      "bytes": 1967597,
-      "sha256": "417043e4c427f74915abab4558e31d43c26419a14a4ba11fa1d832150a650312"
+      "bytes": 2213887,
+      "sha256": "cfe57da6856fbf91104f6821f25b9c54160d0abcd50e645dd5af3a11e360b105"
     },
     "detail-ui.js": {
-      "bytes": 11297,
-      "sha256": "dff254322f84a14698daa5f13394f62cdaf43b0b87751c5322e942a07d5ffc80"
+      "bytes": 13730,
+      "sha256": "a029d66d504bbf76771e47922b6d0cc627998b50d365481c9905256ec954bfd6"
     },
     "english-ui.js": {
-      "bytes": 14745,
-      "sha256": "7a63fab9b7f0a2fced3d2659c8ccd7ca176279642fe18da6110be9cce0b50523"
+      "bytes": 14530,
+      "sha256": "63efb2791ff98741451aa85c5b1912594207341140302804315c99670734f2eb"
     },
     "favicon.ico": {
       "bytes": 36666,
@@ -1798,8 +1809,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14706977,
-      "sha256": "99647778a9b018afe6ea61b7b6e33524e3f69c4bfeab74086c8e482f5b35d059"
+      "bytes": 14707455,
+      "sha256": "d77dfd548b6569a20f6b0a36cc72a4d960816c86b4904f0225d6710419357fd2"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -1810,8 +1821,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 33746,
-      "sha256": "456cb1be19413c0041e976d9e2156895c1bf77aafe221375fb8318a9a7366d54"
+      "bytes": 33679,
+      "sha256": "47ad460e2594e43bd05763d1c8ac401081aec55d0b7e6aa669719182b8abd6bc"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1823,7 +1834,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "bd869e54ddcdaf5de95e593ef47cfe48c8909d04e7d607fc2e4dfec29708ab63"
+      "sha256": "020463a85e87d96aa85903a66690c5002b9fb64c7365e53e437bed17fe6eb557"
     }
   }
 }
