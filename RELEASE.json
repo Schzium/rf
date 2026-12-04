@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "42b5660554a9c11e",
+  "release": "941a6a26363cabdc",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "d77dfd548b6569a20f6b0a36cc72a4d960816c86b4904f0225d6710419357fd2",
+  "indexHTMLSHA256": "fea04d48adb216bf645b15e44359796a46abdec76b4d25fb9e99234030b88776",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "42b5660554a9c11e",
-    "browserHarness": "rf-pwa-preview/rf-player-detail-checks.html?demo",
-    "browserResult": "RF DB PLAYER DETAIL PASS",
-    "harnessSHA256": "61f4d3b913190c832d91f00086686b1749d9e1180ff5fa5c42711c07d8fb9e3e",
+    "release": "941a6a26363cabdc",
+    "browserHarness": "rf-pwa-preview/rf-iteminfo-checks.html?demo",
+    "browserResult": "RF DB ITEMINFO PASS · 7273 checks",
+    "harnessSHA256": "85184cb9b51ea79068c29ef32899d35e96da832eceda217495a55831257194db",
     "integrity": {
       "status": "PASS",
-      "release": "42b5660554a9c11e",
+      "release": "941a6a26363cabdc",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,33 +1675,22 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
-    "purposeCoverage": {
-      "visible": 50317,
-      "useUnconfirmed": 3236,
-      "fieldBasedSummaryOnly": 41557,
-      "publicReference": 5456,
-      "linkedForce": 68
-    },
     "checks": [
-      "All original search/name/code/PT/grade filters and exact map/drop/monster controls",
-      "Single outer item shell and one Force description; all76 round core icons preserved",
-      "49promotion branches/137skill slots and all3952 browser image decodes",
-      "All76 linked Force panels320px; category/map detail320–1100px",
-      "Main and nested-drop detail parity",
-      "Purpose explanation before stats/requirements; actual equipment/resistance/destination summaries",
-      "No repeated GoMMO/export/audit labels in main item copy; raw-name optional disclosure retained",
-      "Unknown potion effects never invented from name; missing effect/box/recipe note one short line",
-      "Known accessory resistance shown while additional unknown bonuses explicitly flagged",
-      "Disjoint summary coverage across50317 visible records matches independent Python audit",
-      "Cached Update and15 runtime resources cached"
+      "No At a glance renderer, stat-summary paragraphs, itemPurpose function or generated summary DOM",
+      "Only actual matched public item prose or linked Force prose appears as Description",
+      "Original reference description preserved verbatim",
+      "Two actual columns in every base item row: right-aligned label, left-aligned value,10px gutter, overlapping vertical position",
+      "Required Level |40 exact example in main and nested-drop views",
+      "Base and supplemental item rows verified320/360/390/768/1100px; same content main/drop",
+      "All original detailed-modern/unified regression: filters/name/code/grades/PT, exact map/drop/monster behavior,49class links/137skill slots,3952image decodes",
+      "All76Forcecore panels320px, main/category/maps responsive320–1100",
+      "Cache Update and15 runtime offline assets",
+      "Browser visual inspection390px Required Level40 item"
     ],
-    "limitations": [
-      "Presentation and source-field explanation improvement, not complete new gameplay descriptions",
-      "3236visible records still lack a useful verified purpose;41557field-based summaries are NOT full custom effect documentation",
-      "Public narrative coverage unchanged",
-      "Some additional item bonuses still unidentified",
-      "No GitHub deployment/physicalAndroid or new server-stopped test",
-      "No game server/PT operations"
+    "notes": [
+      "First harness attempt crashed a browser tab; optimized test logging and cleared transient decoded test-image sources. Fresh full browser run passed7273checks; no app runtime workaround introduced.",
+      "Known item-description gaps unchanged. No generated summaries substituted for descriptions. Exact destination data retained as Destination row.",
+      "No physicalAndroid or deployment claim; no new server-stopped test; no game server/PT operations"
     ]
   },
   "descriptionCoverage": {
@@ -1769,12 +1758,12 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 15514,
-      "sha256": "bc36c70299dc128f74e07395c7e2a3f64065882b9a3e0fe85a4b883e4e16221d"
+      "bytes": 15440,
+      "sha256": "c82af44cbffc01fc110a1535db2183b1dfc81365db9e882773b694027277f49b"
     },
     "app-install.css": {
-      "bytes": 41206,
-      "sha256": "47eab622e89ef71bab6bfd93c08ead225cc93b3e138835fd6ccf080309a06c94"
+      "bytes": 42160,
+      "sha256": "79426ec790335ef041ee80ea2164756990cdb9702386b170e8606d8e38e59952"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1789,8 +1778,8 @@
       "sha256": "cfe57da6856fbf91104f6821f25b9c54160d0abcd50e645dd5af3a11e360b105"
     },
     "detail-ui.js": {
-      "bytes": 13730,
-      "sha256": "a029d66d504bbf76771e47922b6d0cc627998b50d365481c9905256ec954bfd6"
+      "bytes": 11429,
+      "sha256": "1bd6ddf37dfd3a1db423c2146d2517b139c58837336883b6f6b4987ec552a8ce"
     },
     "english-ui.js": {
       "bytes": 14530,
@@ -1809,8 +1798,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14707455,
-      "sha256": "d77dfd548b6569a20f6b0a36cc72a4d960816c86b4904f0225d6710419357fd2"
+      "bytes": 14707399,
+      "sha256": "fea04d48adb216bf645b15e44359796a46abdec76b4d25fb9e99234030b88776"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -1834,7 +1823,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "020463a85e87d96aa85903a66690c5002b9fb64c7365e53e437bed17fe6eb557"
+      "sha256": "5cdefd8b0e3c62320eae829af88566306fdac0c7f286f28eb7dab9bca94cfa6b"
     }
   }
 }

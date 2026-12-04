@@ -60,3 +60,13 @@ body.jobs-view .section-heading,body.jobs-view .controls,body.jobs-view #chips,b
 .rf-item-values{padding-top:14px;margin-top:16px;border-top:1px solid #51452f}.rf-section-heading{color:#d4bc80;font-size:10px;letter-spacing:1px;text-transform:uppercase;margin:0 0 10px}.rf-item-values .rf-item-body{margin-top:0}
 
 .rf-bonus-unconfirmed{font-size:10px;color:#b9ab89;line-height:1.7;margin:10px 0}
+
+/* RF ItemInfo rows: two real columns, label toward the gutter, value away from it.
+   Keep the same layout in the main tooltip and inline monster-drop item info. */
+.rf-item-info .rf-info-row,.rf-item-info .rf-item-primary .rf-info-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;row-gap:0;align-items:baseline;padding:4px 0}
+.rf-item-info .rf-info-row>.rf-info-label{text-align:right;white-space:normal;min-width:0}
+.rf-item-info .rf-info-row>.rf-info-value{text-align:left;min-width:0;overflow-wrap:anywhere}
+.rf-player-item .rf-detail-facts{display:grid;grid-template-columns:minmax(0,1fr)}
+.rf-player-item .rf-detail-facts>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;align-items:baseline;padding:5px 0;grid-column:auto}
+.rf-player-item .rf-detail-facts>div>small{text-align:right;margin:0;line-height:1.7}
+.rf-player-item .rf-detail-facts>div>b{text-align:left;min-width:0}

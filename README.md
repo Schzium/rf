@@ -1,6 +1,8 @@
-## Detail untuk player
+# RF DB — ItemInfo rows and descriptions
 
-Kegunaan/penjelasan ringkas tampil sebelum angka. Ringkasan equipment hanya memakai serangan, defense, resistansi dan bonus yang sudah diketahui; tujuan scroll/tiket memakai hubungan map yang tepat. Ini BUKAN narasi lengkap baru untuk semua item. Efek potion, isi box, resep material dan bonus custom yang belum terverifikasi tidak ditebak. Label audit/GoMMO/ekspor tidak diulang pada tooltip; kebijakan sumber tetap di Help. Bonus tambahan yang belum terkonfirmasi tetap diberi catatan pendek agar ringkasan tidak disalahartikan sebagai seluruh efek item.
+- Tidak ada At a glance atau paragraf buatan yang menulis ulang statistik. Deskripsi item hanya memakai teks referensi yang cocok atau deskripsi skill Force yang ditautkan.
+- Statistik tetap berupa baris dua kolom: label rata kanan, nilai rata kiri, termasuk dalam detail item dari drop monster. Tujuan scroll/tiket tetap pada baris Destination.
+- Jika deskripsi belum diketahui, hanya catatan singkat; tidak diklaim bahwa semua item sudah memiliki deskripsi lengkap.
 
 ## Koreksi tooltip satu panel
 
@@ -37,7 +39,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_PLAYER_DETAIL.zip`.
+1. Ekstrak `RF_DB_ITEMINFO.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
