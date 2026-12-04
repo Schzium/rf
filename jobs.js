@@ -38,13 +38,13 @@ function draw(){drawNav();content.replaceChildren();detail.replaceChildren();
  for(const parent of first){const branch=E('div','job-branch'),left=E('div','job-first-step'),right=E('div','job-next-steps');left.append(jobChoice(parent));for(const c of children(parent)){const child=byCode.get(c);if(child.m_nClass===category)right.append(jobChoice(child))}branch.append(left,right);tree.append(branch)}
  content.append(tree,E('p','job-select-hint','Select a class above to see its skills.'));
  if(selected)showJob(byCode.get(selected));
- window.RFPTUI?.show(race,category);
+ if(!selected)window.RFPTUI?.show(race,category);
 }
 function jump(c){const r=byCode.get(c);if(!r)return;race=r.m_nRaceCode;category=r.m_nClass;selected=r.m_nGrade===0?null:c;draw()}
 function pathButton(c){return button(name(byCode.get(c)),()=>jump(c),'job-path-link')}
 function showJob(r){if(!r||r.m_nGrade===0)return;detail.replaceChildren();detail.dataset.code=r.m_strCode;
  const top=E('div','job-detail-title'),text=E('div','job-title-text');text.append(E('small','',races[r.m_nRaceCode]+' · '+types[r.m_nClass]),E('h3','',name(r)),E('span','job-stage',r.m_nGrade===1?'Lv. 30 promotion':'Lv. 40 promotion'));top.append(icon(r),text);detail.append(top);
- const parents=named.filter(p=>children(p).includes(r.m_strCode)&&p.m_nClass===r.m_nClass),next=children(r).filter(c=>byCode.get(c).m_nClass===r.m_nClass),route=E('div','job-route');route.append(E('span','job-parent-name',types[category]));route.append(E('span','','→'));if(r.m_nGrade===2){parents.filter(p=>p.m_nGrade===1).forEach(p=>route.append(pathButton(p.m_strCode)));route.append(E('span','job-level','Lv. 30'),E('span','','→'))}route.append(E('b','',name(r)),E('span','job-level',r.m_nGrade===1?'Lv. 30':'Lv. 40'));detail.append(route);
+ const parents=named.filter(p=>children(p).includes(r.m_strCode)&&p.m_nClass===r.m_nClass),next=children(r).filter(c=>byCode.get(c).m_nClass===r.m_nClass),route=E('div','job-route');route.append(E('span','job-parent-name',types[category]));route.append(E('span','','→'));if(r.m_nGrade===2){parents.filter(p=>p.m_nGrade===1).forEach(p=>route.append(pathButton(p.m_strCode)));route.append(E('span','job-level','Lv. 30'),E('span','','→'))}route.append(E('b','',name(r)),E('span','job-level',r.m_nGrade===1?'Lv. 30':'Lv. 40'));detail.append(route);window.RFPTUI?.show(r.m_nRaceCode,r.m_nClass,r);
  const overview=window.RFDetailUI?.classOverview(r);if(overview)detail.append(overview);const skills=jobSkills(r);if(skills.length){const head=E('div','job-skills-title');head.append(E('h4','','Skills'));const note=E('p','job-reference-note');note.append('Reference descriptions · ');const a=E('a','','RF Online Wiki');a.href='https://wiki.rfdatabase.net/'+['bellato','cora','accretia'][race];a.target='_blank';a.rel='noopener noreferrer';note.append(a,'.');head.append(note);detail.append(head);for(const skill of skills)detail.append(skillCard(skill,'classskill'))}else detail.append(E('p','job-empty-skills','No class-specific skills are linked to this class.'));
  if(next.length){const footer=E('div','job-next-promotion');footer.append(E('small','','NEXT · LV. '+r.m_nUpGradeLv));next.forEach(c=>footer.append(pathButton(c)));detail.append(footer)}
 }
@@ -53,24 +53,38 @@ function skillCard(r,t){const outer=E('article','job-skill-record');outer.datase
 window.RFJobs={data,named,byCode,children,links,skillMap,open:openJobs,showJob,skillCard,jump,name,jobSkills,playerSkills,usefulSkill};
 })();
 
-// Additional static reference, isolated from the original class-path interactions.
+// A class-bound, same-family leveling guide. Never treats source caps as free PT grants.
 (()=>{'use strict';
 const data=window.RFPTData;if(!data)return;
 const E=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n},fmt=n=>n.toLocaleString('en-US');
-let line='melee',curve='combat',context={race:2,category:0};
-const panel=E('section','pt-progression');panel.id='pt-progression';panel.setAttribute('aria-label','PT progression');document.getElementById('job-detail').after(panel);
-function table(headers,rows,cls){const scroller=E('div','pt-table-scroll');scroller.tabIndex=0;scroller.setAttribute('role','region');scroller.setAttribute('aria-label',cls==='pt-cap-table'?'Base PT cap by character level':'PT EXP point thresholds');const t=E('table',cls),head=E('thead'),tr=E('tr');for(const x of headers){const th=E('th','',x);th.scope='col';tr.append(th)}head.append(tr);t.append(head);const body=E('tbody');for(const row of rows){const tr=E('tr');for(const x of row)tr.append(E('td','',x));body.append(tr)}t.append(body);scroller.append(t);return scroller}
-function select(label,entries,value,fn,id){const wrap=E('label','pt-filter'),s=E('select');s.id=id;wrap.append(E('span','',label));for(const [v,t]of entries){const o=E('option','',t);o.value=v;s.append(o)}s.value=value;s.onchange=()=>fn(s.value);wrap.append(s);return wrap}
-function render(){
- const {race,category}=context,info=data.lines.find(x=>x.id===line),types=['Warrior','Ranger','Spiritualist','Specialist'],races=['Bellato','Cora','Accretia'];panel.replaceChildren();panel.dataset.category=category;panel.dataset.line=line;panel.dataset.curve=curve;
- const title=E('div','pt-heading');title.append(E('h3','','PT progression'),E('p','',races[race]+' · '+types[category]));panel.append(title,E('p','pt-note','Character level raises the PT limit; it does not award free PT. Cap change is the difference from the previous character level.'));
- const grid=E('div','pt-grid'),cap=E('section','pt-block'),exp=E('section','pt-block');cap.append(E('h4','','Cap by character level'),select('PT type',data.lines.map(x=>[x.id,x.label]),line,v=>{line=v;curve=v==='special'&&race!==2?'specialOther':data.lines.find(x=>x.id===v).curve;render()},'pt-type'));
- const capCurve=line==='special'&&race!==2?'specialOther':info.curve,rs=data.caps[category],idx=data.lines.indexOf(info)+1;cap.append(table(['Char. Lv.','PT cap','Change','Total points'],rs.map((r,i)=>[r[0],r[idx]===99?'99 (GM)':r[idx],i?(r[idx]-rs[i-1][idx]>=0?'+':'')+(r[idx]-rs[i-1][idx]):'—',fmt(data.curves[capCurve][r[idx]-1])]),'pt-cap-table'));
- cap.append(E('p','pt-note','Base table · Lv. 1–66. Total points is the cumulative threshold for that cap, not a level-up reward. Special PT is the stored Special line, not an Animus level or MAU part-level table; race-specific access is not implied.'));
- exp.append(E('h4','','EXP points per PT'),select('EXP curve',Object.entries(data.curveLabels),curve,v=>{curve=v;render()},'pt-exp-type'));
- const ts=data.curves[curve];exp.append(table(['PT reached','Total points','To next PT'],ts.map((n,i)=>[i===98?'99 (GM)':i+1,fmt(n),i===98?'—':fmt(ts[i+1]-n)]),'pt-exp-table'));
- exp.append(E('p','pt-note','Total points = minimum cumulative EXP to reach that PT. To next PT = additional points from its threshold. Skill, Force and crafting curves are EXP references only here, not their cap or unlock tables. Rates and EXP earned per hit/cast are not included.'));
- grid.append(cap,exp);panel.append(grid,E('p','pt-source-note','Static source reference, not your live character: promotion, PT release, cross-class history and race restrictions can change the usable cap. Cap tables: '+data.source.name+'. EXP thresholds: archived server numeric routines, checked at every PT boundary.'));
+let context=null,line='shield',step=1;const routes=new Map();
+const panel=E('section','pt-progression');panel.id='pt-progression';panel.setAttribute('aria-label','Class PT guide');
+function select(label,entries,value,fn,id){const wrap=E('label','pt-filter'),s=E('select');s.id=id;wrap.append(E('span','',label));for(const [v,t]of entries){const o=E('option','',t);o.value=v;s.append(o)}s.value=String(value);s.onchange=()=>fn(s.value);wrap.append(s);return wrap}
+function table(headers,rows,cls){const wrap=E('div','pt-table-wrap'),t=E('table',cls),head=E('thead'),tr=E('tr');for(const x of headers){const th=E('th','',x);th.scope='col';tr.append(th)}head.append(tr);t.append(head);const body=E('tbody');for(const [i,row]of rows.entries()){const tr=E('tr');tr.dataset.row=i;for(const x of row)tr.append(E('td','',x));body.append(tr)}t.append(body);wrap.append(t);return wrap}
+function model(race,category,selected=null){
+ const J=window.RFJobs,root=J.named.find(r=>r.m_nRaceCode===race&&r.m_nClass===category&&r.m_nGrade===0),r=selected||root;
+ const parents=r.m_nGrade===2?J.named.filter(p=>p.m_nGrade===1&&p.m_nRaceCode===race&&p.m_nClass===category&&J.children(p).includes(r.m_strCode)):[];
+ const first=r.m_nGrade===1?r:parents.find(p=>p.m_strCode===routes.get(r.m_strCode))||parents[0]||null;
+ const promoteAt=root.m_nUpGradeLv,secondAt=first?.m_nUpGradeLv,maxLevel=r.m_nGrade===0?Math.min(66,promoteAt-1):66;
+ const stage=level=>r.m_nGrade===0||level<promoteAt?root:r.m_nGrade===1||!secondAt||level<secondAt?first:r;
+ return {race,category,r,root,first,parents,maxLevel,stage,name:J.name,path:[root,...(first?[first]:[]),...(r.m_nGrade===2?[r]:[])]};
 }
-window.RFPTUI={data,show(race,category){if(line==='special')curve=race===2?'combat':'specialOther';context={race,category};render()},render};
+function curve(info){return info.id==='special'&&context.race!==2?'specialOther':info.curve}
+function render(){
+ if(!context)return;const c=context,info=data.lines.find(x=>x.id===line),rows=data.caps[c.category],ceil=rows[c.maxLevel-1],selectedName=c.name(c.r),family=c.name(c.root),route=c.path.map(c.name).join(' → ');step=Math.max(1,Math.min(c.maxLevel-1,step));
+ panel.replaceChildren();Object.assign(panel.dataset,{category:String(c.category),race:String(c.race),code:c.r.m_strCode,line,step:String(step),maxLevel:String(c.maxLevel)});
+ const title=E('div','pt-heading');title.append(E('h3','','PT · '+selectedName),E('p','pt-route',route));panel.append(title,E('p','pt-scope','Standard '+family+' route · no PT release / cross-class overrides.'));
+ if(c.parents.length>1)panel.append(select('Lv. 30 route',c.parents.map(p=>[p.m_strCode,c.name(p)]),c.first.m_strCode,v=>{routes.set(c.r.m_strCode,v);context=model(c.race,c.category,c.r);render()},'pt-route'));
+ panel.append(E('h4','pt-section-title','1. Maximum PT · '+selectedName+' · Lv. '+c.maxLevel));
+ const maxima=table(['PT type','Standard cap'],data.lines.map((x,j)=>[x.label,ceil[j+1]===99?'99 (GM)':ceil[j+1]]),'pt-class-caps');data.lines.forEach((x,i)=>maxima.querySelectorAll('tbody tr')[i].dataset.line=x.id);panel.append(maxima);
+ if(c.r.m_nGrade===0)panel.append(E('p','pt-note','This is the starting class, through Lv. '+c.maxLevel+'. Choose a Lv. '+c.root.m_nUpGradeLv+' or Lv. 40 class above to see its later caps.'));
+ else panel.append(E('p','pt-note','These are '+selectedName+' caps from the '+family+' limit table. Different PT types do not all reach 99.'));
+ const options=Array.from({length:c.maxLevel-1},(_,i)=>{const n=i+1,a=c.stage(n),b=c.stage(n+1);return [n,'Lv. '+n+' → '+(n+1)+' · '+c.name(a)+(a!==b?' → '+c.name(b):'')]}),a=rows[step-1],b=rows[step];
+ panel.append(E('h4','pt-section-title','2. Level up · '+c.name(c.stage(step))+' Lv. '+step+' → '+c.name(c.stage(step+1))+' Lv. '+(step+1)),select('Choose a level-up step',options,step,v=>{step=Number(v);render()},'pt-level-step'));
+ const steps=table(['PT type','Cap before → after','Train points'],data.lines.map((x,j)=>{const old=a[j+1],next=b[j+1],points=data.curves[curve(x)];return [x.label,old+' → '+next+' (+'+(next-old)+')',fmt(points[next-1]-points[old-1])]}),'pt-level-changes');data.lines.forEach((x,i)=>steps.querySelectorAll('tbody tr')[i].dataset.line=x.id);panel.append(steps,E('p','pt-note','Train points = EXP needed to fill the newly opened PT, assuming the old cap was already full. Leveling up only raises the limit; it does not give these points. Promotion rewards are separate and not included.'));
+ panel.append(E('h4','pt-section-title','3. Train '+info.label+' · '+selectedName),select('PT to train',data.lines.map(x=>[x.id,x.label]),line,v=>{line=v;render()},'pt-type'));
+ const maxPT=ceil[data.lines.indexOf(info)+1],points=data.curves[curve(info)],training=table(['PT step','EXP points needed'],Array.from({length:Math.max(0,maxPT-1)},(_,i)=>[(i+1)+' → '+(i+2),fmt(points[i+1]-points[i])]),'pt-training-steps');training.classList.add('pt-table-scroll');training.tabIndex=0;training.setAttribute('role','region');training.setAttribute('aria-label',info.label+' EXP steps for '+selectedName);panel.append(training,E('p','pt-stop','Stops at '+info.label+' '+maxPT+' for '+selectedName+' at Lv. '+c.maxLevel+'.'+(maxPT<99?' PT '+(maxPT+1)+'–99 is outside this standard cap.':'')));
+ panel.append(E('p','pt-source-note','Static source: '+data.source.name+' · cap family: '+family+'. PT release, a cross-class route or server overrides can change the effective limit. This guide does not read a live character. Special PT is a stored mastery line, not Animus or MAU part levels.'));
+}
+window.RFPTUI={data,model,get context(){return context},show(race,category,selected=null){const next=model(race,category,selected),changed=context?.r.m_strCode!==next.r.m_strCode;context=next;if(changed)step=1;const detail=document.getElementById('job-detail'),mount=selected?detail.querySelector('.job-route'):document.querySelector('.jobs-content');mount.after(panel);render()},render};
 })();

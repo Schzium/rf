@@ -1,6 +1,6 @@
 {
   "name": "RF DB",
-  "release": "74384dccfacda6f3",
+  "release": "f7c05cf718b4daa0",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
   "indexHTMLSHA256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763",
   "language": "en",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "74384dccfacda6f3",
-    "browserHarness": "rf-pwa-preview/rf-pt-progression-checks.html?demo",
-    "browserResult": "RF DB PT PROGRESSION PASS · 32123 checks",
-    "harnessSHA256": "861efb2c6ec67f723a708172a2b65b17c046f215e2c81a3eec3b5b17bbaf5432",
+    "release": "f7c05cf718b4daa0",
+    "browserHarness": "rf-pwa-preview/rf-class-pt-guide-checks.html?demo",
+    "browserResult": "RF DB CLASS PT GUIDE PASS · 84567 checks",
+    "harnessSHA256": "c9ba0430ed054102bfbcea129f794738a7be81cbf7a0188e414874b830da2de5",
     "integrity": {
       "status": "PASS",
-      "release": "74384dccfacda6f3",
+      "release": "f7c05cf718b4daa0",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,98 +1675,33 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
-    "ptSourceAudit": {
-      "status": "PASS",
-      "source": {
-        "name": "gamedata_rf2232.db",
-        "format": "rf2232-static-pt-caps-v1",
-        "sha256": "13a5e16de4ad83453d01c5f9fad99e25e1a9d68b872e1052537ceba489f7cf41",
-        "scope": "Static base-class tables, not effective live character caps. Promotion, release status, cross-class history and race availability can change the usable limit.",
-        "tables": [
-          "warriormasterylimit",
-          "rangermasterylimit",
-          "spiritualistmasterylimit",
-          "specialistmasterylimit"
-        ]
-      },
-      "capRows": 264,
-      "capValuesChecked": 1320,
-      "capFamilies": [
-        {
-          "id": "melee",
-          "label": "Close Range",
-          "column": "m_nBnsMMastery",
-          "curve": "combat"
-        },
-        {
-          "id": "ranged",
-          "label": "Ranged",
-          "column": "m_nBnsMMastery_2",
-          "curve": "combat"
-        },
-        {
-          "id": "special",
-          "label": "Special PT",
-          "column": "m_nBnsSMastery",
-          "curve": "combat"
-        },
-        {
-          "id": "defense",
-          "label": "Defense",
-          "column": "m_nBnsDefMastery",
-          "curve": "defense"
-        },
-        {
-          "id": "shield",
-          "label": "Shield",
-          "column": "m_nBnsPryMastery",
-          "curve": "shield"
-        }
-      ],
-      "expCurves": [
-        "combat",
-        "defense",
-        "shield",
-        "skill",
-        "force",
-        "craft",
-        "ammoCraft",
-        "specialOther"
-      ],
-      "expThresholds": 792,
-      "mathAuditChecks": 7681,
-      "scope": "Base table caps only for Close Range/Ranged/Special/Defense/Shield. Skill/Force/crafting EXP curves available separately, not presented as their cap/unlock rules. No live character reads or game-server/PT changes.",
-      "levelUp": "Displayed delta compares adjacent source table rows; no claim PT points are automatically granted.",
-      "specialRace": "Bellato/Cora Special PT numeric display uses its separate checked curve; not an Animus or MAU-part level guide. Accretia Special uses combat curve. Shield guard numeric threshold kept distinct."
-    },
+    "classSourceAudit": "rf-pwa/class-pt-guide-audit.json",
     "numericAudit": {
       "status": "PASS",
       "checks": 7681,
-      "functions": [
-        "masteryLevelForLine0xc5e860",
-        "specialMasteryLevelFor0xc5e7c0",
-        "masteryLevelReached0xd2c2a0",
-        "cumForMasteryLevelOf0xc53220"
-      ],
-      "scope": "Pure numeric CPU emulation only, no server execution or network."
+      "unchangedCurves": true,
+      "scope": "Pure numeric CPU emulation only, no game-server process/network."
     },
     "checks": [
-      "All4x66basecap source rows exact, all1320combatcap values retained; no beyond66extrapolation.",
-      "All11race/baseclass portrait clicks synchronize the new PT panel without changing original Class selection/skills.",
-      "All5PT type selectors checked at each base/race; every66cap/delta/cumulative row matches retained raw source.",
-      "All8EXP curves/PT1–99 rows: cumulative and to-next differences match audited numeric thresholds;99GM has no nextPT.",
-      "Bellato/Cora Special curve kept separate from Accretia Special and distinct from guarded Shield single-point thresholds.",
-      "New PT panel has no Show/Hide/View/Select action buttons; only data selectors and accessible scrollable tables.",
-      "PT tables/selectors fit320/360/390/500/768/1100; selects fullwidth and internal table scrolling; mobile visual inspected.",
-      "Prior restored Map/Monster/Class interactions and Item-only View button regression retained.",
-      "Previous simpleAmmo/title2lines/levelsuffixcleaning/sharedItemInfogutter/effects/Force/art/maps/drops/canonicalfilters regression retained.",
-      "Original nine job tables unchanged; canonicalgzip/sourcejoins/manifest/offline15assets retained."
+      "Selected exact class record passed from showJob into guide; PT panel nested inside selected detail after class route and before skills. Base guide follows clicked portrait.",
+      "All60namedclasssourcefamily mappings checked; all11roots and49promotions exercised through original clickable surfaces.",
+      "All5PT ceilings visible together, exact sourcefamily cap data; no fabricated bespoke per-promotion limits.",
+      "Selected same-family actual route shown; all8two-parent classes expose actual Lv30route choices, each branch tested.",
+      "Level-up step selectors include from/to character levels and actual class stage names; all5before/after/+delta/points values checked at representative first, promotion-boundary and last levels for every class.",
+      "Base guide bounded before firstpromotionlevel29, not a claim players cannot stay base; promoted guide covers full standardroute1–66.",
+      "Every individualPTn→n+1cost displayed for all5lines and each selectedclass context, stopping at that class standardceiling rather than generic99.",
+      "User example STRIKER ARS1: Ranger→Gunner→Striker, Shield60atLv66 not99; Shield training ends59→60 with61–99outsidecap note.",
+      "RangerbaseLv1→2Shield2→3(+1),45000points tofillnewcap assuming oldcapfull; level29→30Ranger→Gunner and39→40Gunner→Striker shown.",
+      "Generic independent EXP selector removed; unrelated Skill/Force/crafting curves not mixed into playerguide.",
+      "No extra Show/Hide/View/Selectactionbuttons on Map/Monster/Class. PT controls are native data selectors.",
+      "Allpanels/tables/selectors fit320/360/390/500/768/1100; mobileStriker visual inspected.",
+      "Full original source/stat/effects/PT/Force/art/map/drop/filter/itemname/layout/Item-onlyView/restoredMapMonsterClass/offline15asset regression retained."
     ],
     "scopeLimits": [
-      "Base class reference only, not effective live character cap after promotion/release/crossclass/race restrictions.",
-      "Cap change is not automatically granted PT/EXP.",
-      "Skill/Force/crafting curves are EXP reference only, not their cap/unlock tables.",
-      "Special PT is not an Animus-level or MAU-part-level table. No per-hit/cast gains or current server rates inferred."
+      "Standard same-family source table, PT release/crossclass/serveroverrides excluded. Not a live character read.",
+      "Trainpoints assumes previouscapfull, not free level-up PT and not promotionreward.",
+      "Special PT remains stored Specialline, not an Animus/MAUpart level table.",
+      "Skill/Force/crafting cap/unlock rules not inferred."
     ],
     "noServerOperations": true
   },
@@ -1841,12 +1776,12 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 21350,
-      "sha256": "152c12ef288c3a7fa0e52090553f9b23d559b251e28aa2734d007085ee2f7cfb"
+      "bytes": 21716,
+      "sha256": "5d00263dede0f7cecb8908841755f343a85b523e8f63e901a088aa027d355a19"
     },
     "app-install.css": {
-      "bytes": 50791,
-      "sha256": "ba58a6bc75e38ffb575e3df38fb834da280818079c044843579e1699ee6b0855"
+      "bytes": 52649,
+      "sha256": "e00255374249ef388827351f72193c7e54d2e5af69bae697e26c17bf0ab305d0"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1893,8 +1828,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 49471,
-      "sha256": "f4add09b884fe5c90ddc0feb7e1b943aacd5d38da56aba45c7b4e1d0d4786f95"
+      "bytes": 51707,
+      "sha256": "b6e20abc71a63c3e1c1290ab8ae4b5040ff1397c32a3dc44be67f780ef83d021"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1906,7 +1841,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "978439b9db24f9b8ffcd44ea3b1f2202652c00604ff62af7da25e0ac10b78369"
+      "sha256": "f7c9bf48b81375395c166eb8a348f4333397e6288607eff50569f227ae83207e"
     }
   }
 }

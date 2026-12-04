@@ -1,12 +1,13 @@
-# Class — PT progression
+# Class — PT guide for the selected class
 
-- New PT reference below the original Class path/skills, following the selected race and starting class. No added Show/Hide/Select/View controls on Map/Monster/Class cards.
-- Four exact base-class cap tables (Warrior/Ranger/Spiritualist/Specialist), each character level1–66, for Close Range, Ranged, Special, Defense and Shield. Each row shows PT cap, change vs previous level, and cumulative threshold points for that cap.
-- EXP table covers PT1–99 with minimum cumulative points and additional points to the next PT. EXP curve selector also offers Skill, Force, Weapon/Armor crafting, and Ammunition crafting; these extra curves are not their cap or unlock rules.
-- Special PT is a stored mastery line, not an Animus or MAU-part level table. Its Bellato/Cora numeric display curve differs from Accretia. Even single-point float-precision boundaries are retained; Shield guarded thresholds are not merged with Special thresholds.
-- IMPORTANT: These are STATIC BASE TABLES, not effective caps for a live character. Promotion, PT release, cross-class history, race restrictions and unlocks can affect usable caps. A cap increase is NOT a free PT or EXP grant. No per-hit/cast gain, server rate or live character state is guessed.
-- Raw cap source: uploads/rf2232-pt-cap-reference.json retained inside archive/workspace-evidence.tar.xz. Numeric source: archived rf-inspect/gameserver-static.xz, routines0xc5e860/0xc5e7c0/0xd2c2a0/0xc53220. EveryPT1–99 boundary validated with local pure-numeric CPU emulation (7,681 checks); no game server was launched or contacted.
-- Sources/build: build_pt_progression.py, pt_math.py, pt-progression.js (bundled in cached jobs.js, still15runtimeassets). Optional numeric audit: python rf-pwa/verify_pt_math.py (pyelftools/unicorn required). Original nine job tables and canonical gameplay data unchanged.
+- Click a promotion class (for example Striker) and its own PT guide appears inside that class detail, directly after the class route and before the skills. Selecting another class immediately changes the guide. No added Show/Hide/View/Select action buttons on the cards.
+- First: all five standard PT ceilings together, with selected class and character level in the heading. Striker ARS1 resolves through m_nClass1 to the Ranger table: Shield60 at character Lv66, NOT99. The actual same-family route is Ranger -> Gunner -> Striker. Where the source permits two Lv30 parents, a route selector names the selected parent.
+- Second: choose a level-up step, starting at Base Lv1 -> Base Lv2. All five PT types show cap BEFORE -> AFTER (+n) and training EXP to fill newly opened PT, assuming the previous cap was full. These are not free points; promotion reward EXP is excluded.
+- Third: choose the PT to train. The table lists each PT n -> n+1 and its EXP cost, stopping at the selected class ceiling. For Striker Shield this ends59->60; it never advertises61–99 as usable.
+- Starting-class guide stops before its source first-promotion level (normally29); select a promoted class to see the full standard path through66. This is a guide boundary, not a claim that a player is forced to promote or cannot stay in the base class.
+- IMPORTANT: source cap tables are family-level, not separate bespoke caps per promotion. The selected class uses its verified family table. PT release, cross-class paths, server overrides and current character state are not inferred. Generic unrelated Skill/Force/crafting curves were removed from this player guide; all audited numeric curves remain in source data.
+- Sources: original nine GoMMO job tables, retained uploads/rf2232-pt-cap-reference.json in archive/workspace-evidence.tar.xz, and checked numeric routines. No gameplay data or game server/PT operations changed. pt-math-audit.json remains7681checks PASS.
+- Implementation: jobs.js passes the selected class record into pt-progression.js; build_rf_db.py bundles it in cached jobs.js. Source mapping audit class-pt-guide-audit.json; browser harness rf-pwa-preview/rf-class-pt-guide-checks.html?demo.
 
 # RF DB — Simple ammo, compact titles, original Map/Monster/Class interactions
 
@@ -74,7 +75,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_PT_PROGRESSION.zip`.
+1. Ekstrak `RF_DB_CLASS_PT_GUIDE.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.

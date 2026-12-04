@@ -130,3 +130,14 @@ summary[data-button-only]>.rf-disclosure-button{margin-left:10px}
 @media(max-width:760px){.pt-grid{grid-template-columns:minmax(0,1fr);gap:12px}.pt-progression{margin-top:24px}.pt-table-scroll td,.pt-table-scroll th{padding:8px 6px}.pt-table-scroll table{font-size:11px}}
 
 .pt-progression{scroll-margin-top:85px}
+
+/* Selected-class guide: small, contextual steps instead of unrelated mastery curves. */
+.pt-progression{padding:18px;border:1px solid #ddcca6;border-radius:9px;background:#fffdf7;margin:18px 0 28px;min-width:0}
+.pt-heading{display:block}.pt-heading h3{font-size:19px;margin-bottom:7px}.pt-heading .pt-route{font-size:12px;line-height:1.6;color:#715a2c}
+.pt-scope{font-size:11px;line-height:1.7;margin:5px 0 18px;color:#8a7548}.pt-section-title{font:600 13px/1.6 Arial,sans-serif;margin:22px 0 10px;color:#51401f}
+.pt-table-wrap{width:100%;min-width:0;border:1px solid #e1d6bc;border-radius:6px;overflow:hidden}
+.pt-table-wrap table{width:100%;table-layout:fixed;border-collapse:collapse;color:#4c4028;font:400 12px/1.5 Arial,sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.pt-table-wrap th,.pt-table-wrap td{padding:10px 9px;border-bottom:1px solid #eee6d5;overflow-wrap:anywhere}.pt-table-wrap th{background:#efe4cb;color:#6e5827;font-weight:600}.pt-table-wrap tbody tr:nth-child(even){background:#f7f2e7}.pt-table-wrap tr:last-child td{border-bottom:0}.pt-table-wrap th:first-child,.pt-table-wrap td:first-child{text-align:left}
+.pt-class-caps th:first-child{width:60%}.pt-level-changes th:first-child{width:28%}.pt-level-changes th:nth-child(2){width:41%}.pt-level-changes th:last-child{width:31%}
+.pt-stop{font:600 12px/1.7 Arial,sans-serif;margin:10px 0;color:#765827}.pt-progression .pt-table-scroll{max-height:285px;overflow:auto}.pt-progression .pt-source-note{margin-bottom:0}
+@media(max-width:600px){.pt-progression{padding:12px;margin:15px 0 23px}.pt-table-wrap table{font-size:11px}.pt-table-wrap th,.pt-table-wrap td{padding:8px 6px}.pt-section-title{font-size:12px}.pt-heading h3{font-size:18px}.pt-level-changes th:first-child{width:25%}.pt-level-changes th:nth-child(2){width:42%}.pt-level-changes th:last-child{width:33%}}
