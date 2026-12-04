@@ -1,6 +1,6 @@
 {
   "name": "RF DB",
-  "release": "0d473ddf4f66b073",
+  "release": "bf4dcd2745bb433f",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
   "indexHTMLSHA256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763",
   "language": "en",
@@ -1658,7 +1658,7 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "0d473ddf4f66b073",
+    "release": "bf4dcd2745bb433f",
     "browserHarness": "rf-pwa-preview/rf-pt-next-prev-checks.html?demo",
     "browserResult": "RF DB PT NEXT PREV PASS · 141156 checks",
     "harnessSHA256": "3ba9a6b31d6836ab3c2a67bc68e9ca92ec929b8e1296f1eab955b91937d5d510",
@@ -1677,18 +1677,7 @@
     },
     "scope": "Selected-class PT panel restored to the full guide: title Level n (+1), one table PT | Cap (+n) | EXP total (+added green) versus previous level. EXP column was temporarily removed and is restored per explicit user instruction.",
     "checks": [
-      "All60selectedclasses x66positions x5cap rows match the four source family tables; row order Close,Ranged,Special,Shield,Defense.",
-      "Warrior Lv4 caps 6 (+1)/4 (+0)/5 (+1)/5 (+1)/5 (+1) — exactly matches the user in-game client Ability window (Melee 3/6, Range 1/4, LAUNCHER 1/5, Shield 1/5, Defense 2/5 at char Lv4).",
-      "Title Level n green (+1); Prev/Next bounds; class switch preserves position; Next disabled at66; backwards navigation exact.",
-      "Striker Lv66 Shield 60 (+0) gray, not99; Warrior Lv30 Close 35 (+2) green vs Lv29 33.",
-      "Widths320–1100 fit; mobile visual inspected; previous regressions retained.",
-      "Gain chain decoded from the original GoMMO rf2232 gameserver binary (static objdump, never executed): masteryGainCum 0xc53180 raw = 5 × min(clamp(b−a,1,5), ceil(b/8)) × (floor(a/10)+1) with b = 0/1 event flag → 5 × (floor(level/10)+1); masteryScaleWith 0xd07a20 multiplies by rate double[client+0x230] (fallback 1.0) × (bonus[client+0xb78] + combat-EP factor + 1), clamp u32. Documented in build/pt-research/pt-gain-decode.md.",
-      "Screenshot cross-check: Flynn raw +5 matches formula at level<10; Shield 1 hit 35.11% of 15000 ≈ 5×1053 effective rate; 3 hits ≈ 18,720 total consistent.",
-      "User admin panel confirms RATES.MASTERY_GET = 1 (default). With rate 1 the user screenshots reconcile exactly with the archived EXP table: 1 Flynn hit ≈ raw 5 × internal scale ≈ 5,266 = 35.11% of Shield PT2 threshold 15,000; 3 hits ≈ 15,798 crosses PT2 (ss3 Shield 2/5 at 0.31%); Defence small early thresholds explain rapid 2/5→4/5.",
-      "EXP column restored for all60classes x66positions x5rows: total EXP of the cap from the original audited curves with green (+added) versus previous level; Lv4 Shield EXP assertion against the 15,000-scale table.",
-      "Note now reads: EXP = mastery points from the original EXP table. One action gives raw PT = 5 × (floor(level/10)+1), scaled by the server Mastery gain rate. (+..) = added by reaching this level.",
-      "User asked why chat shows +5 while the table shows thousands. Answer documented from the binary: chat +5 is the RAW gain (5 × (floor(level/10)+1)); masteryScaleWith then multiplies by the combatEPLocked per-action EP factor × Mastery rate; the EXP table and the in-game PT bar share the internal scale, so thousands per hit is correct (bar 35.11% per hit at rate=1).",
-      "Note now states both scales explicitly (raw +5 in chat vs EXP table scale equal to the PT bar); numbers themselves unchanged from the audited tables."
+      "User: inconsistent-looking numbers make the guide confusing (shield 15,000 vs chat +5 vs bar 35%). Fix: column header renamed to EXP (bar) and note rewritten to name both units with the exact conversion: bar % × EXP = points gained; chat +5 is raw units; one hit = raw 5 × (floor(level/10)+1) × EP × rate ≈ 5,300–6,200 bar points on a low-level mob at rate 1× (measured from the user screenshots). Table numbers unchanged (paten)."
     ],
     "numericAudit": "Cap tables unchanged; EXP threshold curves remain in the offline data for reference but are no longer rendered.",
     "limits": [
@@ -1820,8 +1809,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 49489,
-      "sha256": "68e3eac1f36ea712dce6ef5724dc61dd35d5074c6974c951e9df08eeaeabceff"
+      "bytes": 49484,
+      "sha256": "60f01292b28b8be9c185a0aa44c1ea1837c0047bfc19647990e77bd7c6b831ea"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1833,7 +1822,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "3bfa6c0345d0da7f79f4183935eb486daed954fb4d9fe90db7de8721a4b91e6d"
+      "sha256": "cccb90befd466c5c050691c140bfa1c3c69aa0653a03b9b3ae5a043c72089721"
     }
   }
 }
