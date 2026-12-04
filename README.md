@@ -1,3 +1,13 @@
+# Class — PT progression
+
+- New PT reference below the original Class path/skills, following the selected race and starting class. No added Show/Hide/Select/View controls on Map/Monster/Class cards.
+- Four exact base-class cap tables (Warrior/Ranger/Spiritualist/Specialist), each character level1–66, for Close Range, Ranged, Special, Defense and Shield. Each row shows PT cap, change vs previous level, and cumulative threshold points for that cap.
+- EXP table covers PT1–99 with minimum cumulative points and additional points to the next PT. EXP curve selector also offers Skill, Force, Weapon/Armor crafting, and Ammunition crafting; these extra curves are not their cap or unlock rules.
+- Special PT is a stored mastery line, not an Animus or MAU-part level table. Its Bellato/Cora numeric display curve differs from Accretia. Even single-point float-precision boundaries are retained; Shield guarded thresholds are not merged with Special thresholds.
+- IMPORTANT: These are STATIC BASE TABLES, not effective caps for a live character. Promotion, PT release, cross-class history, race restrictions and unlocks can affect usable caps. A cap increase is NOT a free PT or EXP grant. No per-hit/cast gain, server rate or live character state is guessed.
+- Raw cap source: uploads/rf2232-pt-cap-reference.json retained inside archive/workspace-evidence.tar.xz. Numeric source: archived rf-inspect/gameserver-static.xz, routines0xc5e860/0xc5e7c0/0xd2c2a0/0xc53220. EveryPT1–99 boundary validated with local pure-numeric CPU emulation (7,681 checks); no game server was launched or contacted.
+- Sources/build: build_pt_progression.py, pt_math.py, pt-progression.js (bundled in cached jobs.js, still15runtimeassets). Optional numeric audit: python rf-pwa/verify_pt_math.py (pyelftools/unicorn required). Original nine job tables and canonical gameplay data unchanged.
+
 # RF DB — Simple ammo, compact titles, original Map/Monster/Class interactions
 
 - Ammo is one short family label, e.g. Bow, Beam Bow, Launcher, Faust Launcher. Special Ammo is simply Purse Charger. No ammunition lists, counts or expanders.
@@ -64,7 +74,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_RESTORED_NAVIGATION.zip`.
+1. Ekstrak `RF_DB_PT_PROGRESSION.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
