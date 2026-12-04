@@ -132,3 +132,6 @@ summary[data-button-only]>.rf-disclosure-button{margin-left:10px}
 .pt-level-changes th:first-child{width:26%;text-align:left}.pt-level-changes thead th:nth-child(2){width:43%}.pt-level-changes thead th:last-child{width:31%}
 .pt-cap-value{white-space:nowrap}.pt-note{font:400 11px/1.6 Arial,sans-serif;color:#85744f;margin:10px 0 6px}.pt-scope{font:400 10px/1.6 Arial,sans-serif;color:#9a8964;margin:0}
 @media(max-width:600px){.pt-progression{padding:12px;margin:15px 0 22px}.pt-title{font-size:17px}.pt-level-nav{grid-template-columns:65px minmax(0,1fr) 65px;gap:5px}.pt-level-label{font-size:12px}.pt-nav-button{font-size:11px}.pt-level-changes{font-size:11px}.pt-level-changes th,.pt-level-changes td{padding:9px 5px}}
+
+.pt-gain{color:#1e7e34;font-weight:600}.pt-flat{color:#9a8964;font-weight:400}
+.pt-level-changes thead th:nth-child(2){width:30%}.pt-level-changes thead th:last-child{width:46%}

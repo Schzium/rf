@@ -1,6 +1,6 @@
 {
   "name": "RF DB",
-  "release": "6db0a99982dfa401",
+  "release": "81989bf463263f13",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
   "indexHTMLSHA256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763",
   "language": "en",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "6db0a99982dfa401",
+    "release": "81989bf463263f13",
     "browserHarness": "rf-pwa-preview/rf-pt-next-prev-checks.html?demo",
-    "browserResult": "RF DB PT NEXT PREV PASS · 77042 checks",
-    "harnessSHA256": "4cc9f49b9f079b1d4bdca32fe5032b51ddd90bd429d1eda31f891dba68948309",
+    "browserResult": "RF DB PT NEXT PREV PASS · 164945 checks",
+    "harnessSHA256": "48a7770489bd45cf5d0807b52d9091ca261b828611373942d52f0aee896ca8df",
     "integrity": {
       "status": "PASS",
-      "release": "6db0a99982dfa401",
+      "release": "81989bf463263f13",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,20 +1675,19 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
-    "scope": "One selected-class PT table. Cap and points adjacent. All base/promoted classes can view every1→2through65→66step using onlyPrev/Next.",
+    "scope": "Selected-class PT panel: title Level n (+1), one table PT|Cap|EXP. EXP is the ORIGINAL EXP-table value of the current cap; green (+..) adds are versus the previous level. Row order Close Range, Ranged, Special PT, Shield, Defense.",
     "checks": [
-      "All60selectedclasscontexts, all65characterleveltransitions, all5PTcapbefore/after/+n/pointrows match retained source tables and audited numeric curves.",
-      "Warrior29→30 present, CloseRange33→35(+2) and78656points; Next30→31 andPrev29→30 work without forced promotion selection.",
-      "One table only and exactly2navigationbuttons; no selectors, extra maxcap/EXP tables or route selectors.",
-      "Prev disabled at1→2, Next disabled at65→66; disabledNext never extrapolates; backwards navigation exact.",
-      "Switching selectedclass preserves compared levelstep; panel still bound to exactsourceclass andfamily.",
-      "Striker65→66Shield60→60(+0),0points, not99.",
-      "Cap and points columns physically adjacent and fully visible320/360/390/500/768/1100; real mobileWarrior29→30 visual inspected.",
-      "Previous full filter/itemstats/effects/PT/art/Force/map/drop/ItemonlyView/restoredMapMonsterClass andoffline15asset regressions retained."
+      "All60selectedclasses x66positions x5rows match audited EXP threshold curves and the four source cap tables; row order and Shield-before-Defense verified.",
+      "Title Level n, green (+1) from level2; Next disabled at66, Prev at1; disabledNext cannot pass66; backwards navigation exact; class switch preserves position.",
+      "Green (+n) span class/text exact; cap 0 or EXP 0 adds are gray, never green.",
+      "Warrior base Level30 reachable: Close35 (+2), EXP510,504 (+78,656); Ranged25 (+2) EXP189,585 (+43,195).",
+      "Striker Level66: Shield60 (+0), EXP52,214,999 (+0) — not99; unchanged caps show gray (+0).",
+      "EXP numbers and (+..) adds use thousands separators; columns adjacent and fully visible320–1100; mobile visual inspected.",
+      "Previous full filter/itemeffect/PT/art/Force/map/drop/restoredinteractions/offline15asset regressions retained."
     ],
-    "numericAudit": "Existing unchanged mastery curves retain7681pure-numericCPUchecks PASS.",
+    "numericAudit": "Unchanged audited curves; Shield EXP thresholds identical (PT50 36,014,999 / PT59 50,459,999 / PT60 52,214,999).",
     "limits": [
-      "Training EXP assumes oldcapfull; not freelevel-upPT or promotionreward.",
+      "EXP is the EXP-table value of the cap, the total PT EXP needed to reach that PT from0, same numbers as the audit; it is not free level-up PT and promotion reward EXP is not included.",
       "Standard sourcefamily limits, noPTrelease/crossclass/serveroverrides/livecharacter read.",
       "No game server/PT operations/deployment/physicalAndroidtest claimed."
     ]
@@ -1768,8 +1767,8 @@
       "sha256": "f387df9a8f157e35363df1231bbab0f23896ad556be422e0a253dfbd46773bab"
     },
     "app-install.css": {
-      "bytes": 50756,
-      "sha256": "69647fc69dab98b1266de7e4f293dcc90aefc88ce16649566783d1ac6b2c5d79"
+      "bytes": 50935,
+      "sha256": "21b176dcb31c109b2a9b294eb39842500c41756e4a7707d23e64251617e5204d"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1816,8 +1815,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 48983,
-      "sha256": "59f2cc5552cea92c1d314e26f34bb7f6293c7362b15cfb9fd0b7f6a72d4107d5"
+      "bytes": 49272,
+      "sha256": "63b068f9ced6fec6804f93d10c3ffe1d2f45353920ed490ac609afb3af6f9951"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1829,7 +1828,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "4ba6d03a57b41a3da4ccc29b4e22dff8f4cdb7f6429069406ac93c70c04497e8"
+      "sha256": "0ee5ff204931d22b78e4ada963d744b5a8f4231e901471e637a933dfcde38f7f"
     }
   }
 }
