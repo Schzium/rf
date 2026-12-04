@@ -1,3 +1,11 @@
+# RF DB — Equipment ability explanations, all grades
+
+- Audited 46,832 equipment records across every source grade (0–9), not only Type C: weapons, all five armor slots, shields, rings, amulets, cloaks/boosters, siege kits and named MAU components.
+- 98,050 nonzero effect slots explained on 45,040 equipment records. Sharp, Wind, Fine, Smart, Strong, Solid, Strength, Advanced Strength, Vampire, Guardian, Protection, Saving, Grand, Endurance and Anti Sharp show actual per-item values and meanings. Intrinsic Force-armor/launcher-armor bonuses, Leon trade-offs and negative shield dodge values are included.
+- Numeric amounts come only from each exact source record. Rates use percentages; additive bonuses remain points/source units; delays are converted from milliseconds to seconds. No generic server balance amounts are copied.
+- These are **Equipment effects**, not fabricated item descriptions. No At a glance or stat-summary paragraphs were restored. Main and nested-drop details retain right-aligned labels, left-aligned values.
+- **Known gap:** the export does not include the set-tier definition table. Set/PvP items show their own effects and an explicit set-bonus limitation, not fabricated thresholds or always-active full-set benefits.
+
 # RF DB — ItemInfo rows and descriptions
 
 - Tidak ada At a glance atau paragraf buatan yang menulis ulang statistik. Deskripsi item hanya memakai teks referensi yang cocok atau deskripsi skill Force yang ditautkan.
@@ -39,7 +47,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_ITEMINFO.zip`.
+1. Ekstrak `RF_DB_EQUIPMENT_EFFECTS.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.

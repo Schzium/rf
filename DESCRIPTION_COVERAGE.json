@@ -17,7 +17,10 @@
     "skillsWithPublicDescription": 206,
     "sourceItemsJoined": 50664,
     "sourceMonsterRecords": 1317,
-    "itemFactBundles": 5754,
+    "equipmentAudited": 46832,
+    "equipmentWithEffects": 45040,
+    "equipmentWithUnmappedEffects": 0,
+    "itemFactBundles": 7429,
     "uniquePublicReferences": 5568,
     "collectedPages": 6182
   },

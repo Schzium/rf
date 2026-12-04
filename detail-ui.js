@@ -62,11 +62,23 @@ const originalItem=gameItemInfo;gameItemInfo=function(r,main=false){const box=or
   content.append(core);
  }else{
   if(sourceRef(extra.ref))content.append(reference(extra.ref,{heading:'Description'}));
-  else content.append(E('p','rf-use-unconfirmed',unknownUse(r)));
+  else if(!extra.equipment)content.append(E('p','rf-use-unconfirmed',unknownUse(r)));
   if(skill){const core=E('section','rf-core-skill');core.append(E('p','rf-description-summary','Linked Force'),RFJobs.skillCard(skill,'force'));content.append(core)}
  }
+ const equipmentEffects=extra.equipment;
+ if(equipmentEffects){
+  // Replace the old movement-only bonus block; never duplicate bonuses.
+  box.querySelectorAll(':scope>.rf-item-effects').forEach(node=>node.remove());
+  const abilities=E('section','rf-equipment-abilities');abilities.append(E('h4','rf-section-heading','Equipment effects'));
+  if(equipmentEffects.activation)abilities.append(E('p','rf-record-notice',equipmentEffects.activation));
+  if(equipmentEffects.setNotice)abilities.append(E('p','rf-record-notice',equipmentEffects.setNotice));
+  const rows=facts(equipmentEffects.effects||[]);if(rows)abilities.append(rows);
+  else abilities.append(E('p','rf-record-notice','No additional per-item effects listed.'));
+  if(equipmentEffects.unknownEffectCodes?.length)abilities.append(E('p','rf-bonus-unconfirmed','Some additional effects could not be identified.'));
+  content.append(abilities);
+ }
  const equipment=E('section','rf-item-values');for(const node of box.querySelectorAll(':scope>.rf-item-body,:scope>.rf-resist,:scope>.rf-item-effects,:scope>.rf-item-upgrade,:scope>.rf-item-trade'))equipment.append(node);if(equipment.textContent.trim()){equipment.prepend(E('h4','rf-section-heading','Stats & requirements'));content.append(equipment)}
- if(r.info?.untranslatedEffects)content.append(E('p','rf-bonus-unconfirmed','Other bonuses have not been confirmed yet.'));
+ if(r.info?.untranslatedEffects&&!extra.equipment)content.append(E('p','rf-bonus-unconfirmed','Other bonuses have not been confirmed yet.'));
  const playerFacts=(extra.facts||[]).filter(([k])=>k!=='Drop to ground');if(extra.destination)playerFacts.unshift(['Destination',extra.destination]);const grid=facts(playerFacts);if(grid){content.append(E('p','rf-description-summary','Item details'),grid)}
  box.querySelector('.rf-item-source')?.remove();
  // Reference-art and untranslated-index audit messages belong in Help, not every tooltip.

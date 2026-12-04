@@ -1,8 +1,8 @@
 {
   "name": "RF DB",
-  "release": "941a6a26363cabdc",
+  "release": "33ccfeedb2383e6c",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
-  "indexHTMLSHA256": "fea04d48adb216bf645b15e44359796a46abdec76b4d25fb9e99234030b88776",
+  "indexHTMLSHA256": "2f37d2dd662f287b6dad6d214aa74aef5d7bc79a6f1a3eaea7bebb41cab6566e",
   "language": "en",
   "flatUpload": true,
   "originalIconDriveId": "1Lgd4vCwARcNkt9NsdrzrHdmR3OHZO4Md",
@@ -1658,13 +1658,13 @@
   "offlinePrecacheAssets": 15,
   "tests": {
     "status": "PASS",
-    "release": "941a6a26363cabdc",
-    "browserHarness": "rf-pwa-preview/rf-iteminfo-checks.html?demo",
-    "browserResult": "RF DB ITEMINFO PASS · 7273 checks",
-    "harnessSHA256": "85184cb9b51ea79068c29ef32899d35e96da832eceda217495a55831257194db",
+    "release": "33ccfeedb2383e6c",
+    "browserHarness": "rf-pwa-preview/rf-equipment-effects-checks.html?demo",
+    "browserResult": "RF DB EQUIPMENT EFFECTS PASS · 18315 checks",
+    "harnessSHA256": "597ce5353d6e5913f31213c7938d94e9787db06752bd4fd2338d293f45c242dd",
     "integrity": {
       "status": "PASS",
-      "release": "941a6a26363cabdc",
+      "release": "33ccfeedb2383e6c",
       "playerPayloadByteIdenticalToDeliveredClassPath": true,
       "nineGoMMOTablesExact": true,
       "itemSourceJoins": 50664,
@@ -1675,22 +1675,201 @@
       "canonicalGzipUnchanged": true,
       "noServerOperations": true
     },
+    "equipmentAudit": {
+      "equipmentItemsAudited": 46832,
+      "withEffects": 45040,
+      "effectSlotsExplained": 98050,
+      "unmappedEquipmentEffectSlots": 0,
+      "allGrades": {
+        "0": {
+          "items": 3568,
+          "withEffects": 2443,
+          "effects": 4142,
+          "negativeEffects": 252
+        },
+        "1": {
+          "items": 2113,
+          "withEffects": 1695,
+          "effects": 3020,
+          "negativeEffects": 201
+        },
+        "2": {
+          "items": 2534,
+          "withEffects": 2534,
+          "effects": 3068,
+          "negativeEffects": 763
+        },
+        "3": {
+          "items": 35602,
+          "withEffects": 35539,
+          "effects": 84186,
+          "negativeEffects": 8097
+        },
+        "4": {
+          "items": 193,
+          "withEffects": 144,
+          "effects": 145,
+          "negativeEffects": 11
+        },
+        "5": {
+          "items": 1267,
+          "withEffects": 1243,
+          "effects": 1243,
+          "negativeEffects": 300
+        },
+        "6": {
+          "items": 56,
+          "withEffects": 12,
+          "effects": 12,
+          "negativeEffects": 0
+        },
+        "7": {
+          "items": 767,
+          "withEffects": 763,
+          "effects": 1253,
+          "negativeEffects": 71
+        },
+        "8": {
+          "items": 697,
+          "withEffects": 636,
+          "effects": 920,
+          "negativeEffects": 108
+        },
+        "9": {
+          "items": 35,
+          "withEffects": 31,
+          "effects": 61,
+          "negativeEffects": 20
+        }
+      },
+      "equipmentTables": {
+        "amuletitem": {
+          "items": 737,
+          "withEffects": 583,
+          "effects": 1000,
+          "negativeEffects": 25
+        },
+        "cloakitem": {
+          "items": 1249,
+          "withEffects": 1219,
+          "effects": 1220,
+          "negativeEffects": 300
+        },
+        "gauntletitem": {
+          "items": 6825,
+          "withEffects": 6825,
+          "effects": 16628,
+          "negativeEffects": 1353
+        },
+        "helmetitem": {
+          "items": 7158,
+          "withEffects": 7158,
+          "effects": 17685,
+          "negativeEffects": 1358
+        },
+        "loweritem": {
+          "items": 6825,
+          "withEffects": 6825,
+          "effects": 16628,
+          "negativeEffects": 1353
+        },
+        "ringitem": {
+          "items": 814,
+          "withEffects": 665,
+          "effects": 1357,
+          "negativeEffects": 23
+        },
+        "shielditem": {
+          "items": 1717,
+          "withEffects": 1717,
+          "effects": 3321,
+          "negativeEffects": 1976
+        },
+        "shoeitem": {
+          "items": 6825,
+          "withEffects": 6825,
+          "effects": 16628,
+          "negativeEffects": 1353
+        },
+        "siegekititem": {
+          "items": 16,
+          "withEffects": 16,
+          "effects": 45,
+          "negativeEffects": 11
+        },
+        "unitarms": {
+          "items": 80,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unitback": {
+          "items": 84,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unitbullet": {
+          "items": 84,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unithead": {
+          "items": 80,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unitlower": {
+          "items": 80,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unitshoulder": {
+          "items": 84,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "unitupper": {
+          "items": 80,
+          "withEffects": 0,
+          "effects": 0,
+          "negativeEffects": 0
+        },
+        "upperitem": {
+          "items": 6829,
+          "withEffects": 6829,
+          "effects": 16620,
+          "negativeEffects": 1365
+        },
+        "weaponitem": {
+          "items": 7265,
+          "withEffects": 6378,
+          "effects": 6918,
+          "negativeEffects": 706
+        }
+      }
+    },
     "checks": [
-      "No At a glance renderer, stat-summary paragraphs, itemPurpose function or generated summary DOM",
-      "Only actual matched public item prose or linked Force prose appears as Description",
-      "Original reference description preserved verbatim",
-      "Two actual columns in every base item row: right-aligned label, left-aligned value,10px gutter, overlapping vertical position",
-      "Required Level |40 exact example in main and nested-drop views",
-      "Base and supplemental item rows verified320/360/390/768/1100px; same content main/drop",
-      "All original detailed-modern/unified regression: filters/name/code/grades/PT, exact map/drop/monster behavior,49class links/137skill slots,3952image decodes",
-      "All76Forcecore panels320px, main/category/maps responsive320–1100",
-      "Cache Update and15 runtime offline assets",
-      "Browser visual inspection390px Required Level40 item"
+      "Complete prior 7273-check ItemInfo regression retained except legacy movement-only assertion updated to the new equipment effect rows.",
+      "Every equipment source pair matched by exact name, code, level, grade, attack and defense; all four effect slots audited.",
+      "Independent rate/points/millisecond unit and sign checks across all 98050 effect slots.",
+      "Every grade0–9 and every equipment table included, not only TypeC.",
+      "Ability families and equipment categories rendered at320/390/768/1100; all values/explanations present and same nested-drop component.",
+      "No duplicate legacy Special Effects block, generic untranslated equipment warning, At a glance or generated description summary.",
+      "Shield -100dodge preserved; Leon -0.3s Force delay AND+270%FP consumption penalty retained.",
+      "Single tooltip/76Forcecores/AcuityCelerity/3952image decodes/classes/maps/drops/filters/PT regression.",
+      "Check updates / Update applied from941a6a baseline;15offline runtime assets cached."
     ],
-    "notes": [
-      "First harness attempt crashed a browser tab; optimized test logging and cleared transient decoded test-image sources. Fresh full browser run passed7273checks; no app runtime workaround introduced.",
-      "Known item-description gaps unchanged. No generated summaries substituted for descriptions. Exact destination data retained as Destination row.",
-      "No physicalAndroid or deployment claim; no new server-stopped test; no game server/PT operations"
+    "limitations": [
+      "No set-tier table in the supplied export. Set/PvP equipment explicitly distinguishes per-item effects from unverified set bonuses.",
+      "Descriptions remain actual matched prose only; equipment effects are separately labeled.",
+      "No potion, bullet or resource code semantics inferred from equipment codes.",
+      "No source numeric, item grade, name, PT or canonical payload changed.",
+      "No physical Android, deployment, or new server-stopped claim. No game server/PT operations."
     ]
   },
   "descriptionCoverage": {
@@ -1702,7 +1881,10 @@
     "skillsWithPublicDescription": 206,
     "sourceItemsJoined": 50664,
     "sourceMonsterRecords": 1317,
-    "itemFactBundles": 5754,
+    "equipmentAudited": 46832,
+    "equipmentWithEffects": 45040,
+    "equipmentWithUnmappedEffects": 0,
+    "itemFactBundles": 7429,
     "uniquePublicReferences": 5568,
     "collectedPages": 6182
   },
@@ -1725,7 +1907,10 @@
       "skillsWithPublicDescription": 206,
       "sourceItemsJoined": 50664,
       "sourceMonsterRecords": 1317,
-      "itemFactBundles": 5754,
+      "equipmentAudited": 46832,
+      "equipmentWithEffects": 45040,
+      "equipmentWithUnmappedEffects": 0,
+      "itemFactBundles": 7429,
       "uniquePublicReferences": 5568,
       "collectedPages": 6182
     },
@@ -1742,8 +1927,8 @@
       "sha256": "54bcad524721c23c3c7fe22a877ef8062ad417dc26fddc7c6ff1eceb5eceacce"
     },
     "DESCRIPTION_COVERAGE.json": {
-      "bytes": 936,
-      "sha256": "b394caf46aefbea85d1dc6d62aa64cee55617b78ba94200899723867706aa992"
+      "bytes": 1041,
+      "sha256": "da97d3ec3e7c238201575817f5913f3fc86f12b49db6479ff8e37cd2e6656a8f"
     },
     "ITEM_AUDIT.csv": {
       "bytes": 488,
@@ -1758,8 +1943,8 @@
       "sha256": "0b6ad18059afbf4a1e692a5c132904b704c438674bb840c8b76e4bf7d9ee0a1d"
     },
     "README.md": {
-      "bytes": 15440,
-      "sha256": "c82af44cbffc01fc110a1535db2183b1dfc81365db9e882773b694027277f49b"
+      "bytes": 16706,
+      "sha256": "a4fc7cce2adef21079f17d5e7818ae6fbd1e970b39e05ce3ebd6afcf2f72d0f7"
     },
     "app-install.css": {
       "bytes": 42160,
@@ -1774,12 +1959,12 @@
       "sha256": "d0a81c91b996d35397bd707a6ef5ff51193f1b20830b4bc01832453b9442fd74"
     },
     "detail-data.js": {
-      "bytes": 2213887,
-      "sha256": "cfe57da6856fbf91104f6821f25b9c54160d0abcd50e645dd5af3a11e360b105"
+      "bytes": 3325645,
+      "sha256": "88ab1a6dae80775ab449ddcd56954d828d749648dba1e5d33da4ab8c4db4eea3"
     },
     "detail-ui.js": {
-      "bytes": 11429,
-      "sha256": "1bd6ddf37dfd3a1db423c2146d2517b139c58837336883b6f6b4987ec552a8ce"
+      "bytes": 12373,
+      "sha256": "cc70131a11fb97887051de9decdc6fde5f97d44693d195d10415b17b12e6d4ef"
     },
     "english-ui.js": {
       "bytes": 14530,
@@ -1798,8 +1983,8 @@
       "sha256": "941872204268e808344a2f97fb2587c5faa7f71ddbd445be241d136fcea72860"
     },
     "index.html": {
-      "bytes": 14707399,
-      "sha256": "fea04d48adb216bf645b15e44359796a46abdec76b4d25fb9e99234030b88776"
+      "bytes": 14707707,
+      "sha256": "2f37d2dd662f287b6dad6d214aa74aef5d7bc79a6f1a3eaea7bebb41cab6566e"
     },
     "jobs-art.js": {
       "bytes": 1999846,
@@ -1823,7 +2008,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "5cdefd8b0e3c62320eae829af88566306fdac0c7f286f28eb7dab9bca94cfa6b"
+      "sha256": "5302e4fcad5a3ff8e33e866552706d9f0f71524898b08b22294f25a21e3843f0"
     }
   }
 }
