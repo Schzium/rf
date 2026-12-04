@@ -2,14 +2,14 @@
   "catalogueRecordsAudited": 52012,
   "auditCSVRows": 52303,
   "statuses": {
-    "No verified narrative": 46563,
-    "Public reference description": 5683,
+    "No verified narrative": 46562,
+    "Public reference description": 5684,
     "Brief public summary": 8,
     "Paraphrased public class role": 49
   },
   "classRoles": 49,
   "supplement": {
-    "itemsWithPublicDescription": 5457,
+    "itemsWithPublicDescription": 5458,
     "monstersWithPublicDescription": 0,
     "mapsWithPublicDescription": 20,
     "mapsWithExactPublicIdentity": 18,
@@ -20,8 +20,8 @@
     "equipmentAudited": 46832,
     "equipmentWithEffects": 45040,
     "equipmentWithUnmappedEffects": 0,
-    "itemFactBundles": 7429,
-    "uniquePublicReferences": 5568,
+    "itemFactBundles": 7559,
+    "uniquePublicReferences": 5569,
     "collectedPages": 6182
   },
   "policy": "Coverage is not a completeness claim. Some sources contain only brief text; no unverified descriptions are generated. Numeric gameplay and actual drops remain GoMMO. Internal map records and custom item/monster variants may have no public narrative."

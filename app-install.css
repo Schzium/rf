@@ -70,3 +70,33 @@ body.jobs-view .section-heading,body.jobs-view .controls,body.jobs-view #chips,b
 .rf-player-item .rf-detail-facts>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;align-items:baseline;padding:5px 0;grid-column:auto}
 .rf-player-item .rf-detail-facts>div>small{text-align:right;margin:0;line-height:1.7}
 .rf-player-item .rf-detail-facts>div>b{text-align:left;min-width:0}
+
+/* RFDB reference ItemInfo: one actual table, not separately sized half-grids. */
+.modal.item-modal{background:#0d1721;border:1px solid #d4b34c;border-radius:0;box-shadow:0 12px 60px #0008;color:#f2f3f5;font-family:Arial,sans-serif}
+.modal.item-modal .modal-top{padding:24px 12px 12px}
+.rf-item-info.rf-client-item{background:#0d1721;border:0;border-radius:0;box-shadow:none;padding:12px;color:#f2f3f5;font-family:Arial,sans-serif;font-size:14px;line-height:1.45;text-align:left;max-width:none}
+.modal.item-modal #detail>.rf-client-item{background:#0d1721}
+.rf-client-header{display:flex;align-items:flex-start;gap:18px;margin:0 0 20px}
+.rf-client-header>.portrait{width:62px;height:62px;min-width:62px;flex:0 0 62px;border-radius:0;border:1px solid #5b5130;background:#101b27;padding:0;box-shadow:none}
+.rf-client-header>.portrait img{width:100%;height:100%;object-fit:contain}
+.rf-client-header .rf-item-name{font:700 clamp(20px,4.8vw,32px)/1.2 Arial,sans-serif;text-align:left;margin:6px 0 0;letter-spacing:0;overflow-wrap:anywhere}
+.rf-client-item .rf-item-extended{margin:0}
+.rf-client-table{width:100%;border-collapse:collapse;table-layout:fixed;font:400 14px/1.45 Arial,sans-serif;margin:0;color:#f3f4f6}
+.rf-client-table .rf-client-label-column{width:119px}
+.rf-item-info .rf-client-table .rf-info-row{display:table-row;padding:0;background:none;border:0}
+.rf-item-info .rf-client-table .rf-info-label,.rf-item-info .rf-client-table .rf-info-value{display:table-cell;vertical-align:top;padding:2px 0;border:0;background:none;font:400 14px/1.45 Arial,sans-serif;letter-spacing:0;text-transform:none;white-space:normal;overflow-wrap:anywhere}
+.rf-item-info .rf-client-table .rf-info-label{width:auto;min-width:0;color:#819fc3;text-align:right;padding-right:12px}
+.rf-item-info .rf-client-table .rf-info-value{color:#f1f3f7;text-align:left}
+.rf-client-effects>div{margin:0 0 3px}.rf-client-effects>div:last-child{margin-bottom:0}
+.rf-client-table .rf-slots{font-size:18px;letter-spacing:2px;color:#bca56b;line-height:1.1;display:inline;word-break:normal;overflow-wrap:anywhere}
+.rf-client-item>.rf-item-extended>.rf-description{border:0;background:none;border-radius:0;box-shadow:none;margin:10px 0 0;padding:0;color:#f3f4f6;font:400 14px/1.45 Arial,sans-serif}
+.rf-client-item>.rf-item-extended>.rf-description h4{margin:0 0 3px;font:400 14px/1.45 Arial,sans-serif;color:#819fc3;letter-spacing:0;text-transform:none}
+.rf-client-item .rf-reference-prose{margin:0;font:inherit;color:#f3f4f6}.rf-client-item .rf-reference-link{color:#819fc3;font-size:10px;margin-top:4px}
+.rf-client-item .rf-original-name,.rf-client-item .rf-item-acquisition,.rf-client-item .rf-item-conditions{font-size:11px;color:#819fc3;margin-top:12px;border:0;padding:0;text-align:left}
+.rf-client-item details>summary{cursor:pointer}.rf-client-item .rf-original-name p,.rf-client-item .rf-item-conditions p{font-size:12px;color:#d5dfed;margin:5px 0;line-height:1.5}
+.rf-client-item .rf-ammo-list{font:inherit;color:inherit}.rf-client-item .rf-ammo-list summary{color:inherit;font:inherit}.rf-client-item .rf-ammo-list ul{padding-left:18px;margin:5px 0;max-height:220px;overflow:auto}.rf-client-item .rf-ammo-list li{margin:2px 0}
+.rf-client-item .rf-item-acquisition .rf-description{margin:6px 0;padding:8px;background:#101d2b;border:1px solid #314253}
+@media(max-width:600px){.modal.item-modal{border-radius:0}.modal.item-modal .modal-top{padding:30px 10px 12px}.rf-client-header{gap:12px;margin-bottom:16px}.rf-client-header>.portrait{width:52px;height:52px;min-width:52px;flex-basis:52px}.rf-client-table .rf-client-label-column{width:112px}.rf-item-info .rf-client-table .rf-info-label{padding-right:10px}.rf-item-info.rf-client-item{padding:10px}.rf-client-header .rf-item-name{font-size:23px}}
+
+.rf-client-item .rf-ammo-list>summary{list-style:none}.rf-client-item .rf-ammo-list>summary::-webkit-details-marker{display:none}
+.rf-client-table .rf-slots{display:flex;flex-wrap:wrap;gap:2px;letter-spacing:0;line-height:1;align-items:center}.rf-client-table .rf-slots img{display:block;width:18px;height:25px;object-fit:contain;border:0;background:none}
