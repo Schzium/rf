@@ -1,10 +1,10 @@
 # RF DB — siap unggah ke GitHub Pages
 
-Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_black.ico` yang kamu berikan. Menu langsung **Items · Monsters · Maps · Classes & Jobs**, tanpa banner sambutan. Bisa dipasang dari Chrome Android dan dipakai offline setelah unduhan pertama selesai.
+Aplikasi RF Online berbahasa **English**, bernama **RF DB**, dengan ikon `rf_black.ico` yang kamu berikan. Menu langsung **Items · Monsters · Maps · Class**, tanpa banner sambutan. Bisa dipasang dari Chrome Android dan dipakai offline setelah unduhan pertama selesai.
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_ITEM_IMAGES.zip`.
+1. Ekstrak `RF_DB_CLASS_PATH.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
@@ -52,33 +52,33 @@ Ini **PWA**, bukan APK/Play Store. Penawaran instalasi bergantung Chrome/perangk
 - Semua nama asli tetap tersimpan dan dapat dicari/dibuka di Original source name, termasuk asal nama pengganti. Identitas, varian, statistik, PT, grade dan data drop tidak berubah.
 - Audit gambar lanjutan menemukan bahwa file ada belum tentu berisi gambar item. Hasil lengkap terbaru ada pada bagian audit gambar di bawah dan CSV yang disertakan.
 
-### Audit gambar — seluruh 50.664 item
+### MAU dan Force core — revisi tampilan pemain
 
-- Keberadaan file saja **bukan** bukti ada artwork. Pemeriksaan sebelumnya keliru menghitung file bertuliskan **Default / NO IMAGE** sebagai gambar item; hitungan itu dikoreksi di revisi ini.
-- **54 entri MAU kepala/badan diperbaiki**, memakai 18 tile dari sprite sumber. Halaman kepala dan badan pada folder ikon hasil ekstraksi tertukar. Halaman lengan, kaki, shoulder dan back diperiksa terpisah dan **tidak** ikut ditukar.
-- **119 file placeholder** ditolak sebagai artwork: 18 Force `Not Available` dan 101 gambar referensi dari beberapa kategori. Bukan diganti gambar item lain.
-- Hasil: **50.220 entri memiliki gambar**, **444 entri belum memiliki gambar terverifikasi**. Rinciannya: MAU 320, weapon 90, tools/other 22 (termasuk 18 Force `Not Available`), material 5, ammo 4, armor 3.
-- Force memiliki 94 record: **76 memakai artwork**, 18 record sumber bernama `Not Available` ditandai Image unavailable, bukan gambar NO IMAGE yang dianggap berhasil.
-- Semua entri tetap dapat dicari; tidak ada item dihapus atau disembunyikan untuk memperbagus persentase. Gambar kosong memakai simbol netral dan keterangan seragam pada katalog/detail/drop.
-- **3.948 file gambar tersisa berhasil didecode di Python dan browser.** Audit CSV mencatat setiap item, record sumber/indeks, status gambar dan alasan gap. Ini bukan klaim verifikasi visual manual terhadap seluruh 50.220 varian.
-- **320 gap MAU memakai indeks sumber 100**, yang tidak memiliki artwork sesuai pada paket kiriman. Memperbaiki semuanya memerlukan aset client yang cocok; tidak diisi dengan bagian MAU mirip/indeks terdekat.
-- Data item, nama mentah, grade, PT, statistik, probability/drop, monster, map dan spawn tetap sama. Berkas sumber kanonik tidak ditimpa; koreksi hanya diterapkan pada gambar saat build.
+- **329 komponen MAU bernama Temporary/bernomor disembunyikan** dari katalog. Ini filter tampilan saja, bukan menonaktifkan item di server atau menghapus record sumber.
+- Katalog MAU sekarang **163 entri bernama**. Sebanyak 19 belum punya artwork terverifikasi; entri valid ini tetap tersedia, tidak ikut dibuang hanya karena ikon kosong.
+- **76 Force core valid semuanya memakai gambar inventory bulat asli sesuai kode item.** Bukan gambar skill kotak yang dipotong dengan CSS. Sebanyak 18 record sumber bernama `Not Available` disembunyikan.
+- Total katalog pemain **50.317 item**, sedangkan seluruh **50.664 record asli tetap tersimpan**. Ada 347 placeholder yang tidak muncul di daftar pemain.
+- **54 entri kepala/badan MAU** tetap memakai koreksi sprite dari revisi sebelumnya. Halaman lengan/kaki/shoulder/back tidak ditukar.
+- Audit isi gambar tetap menolak 119 file literal Default/NO IMAGE. Kini ada **125 entri terlihat tanpa gambar terverifikasi**, bukan 444 gap yang semuanya ditampilkan. Audit mentah masih mencatat 444 gap termasuk placeholder tersembunyi.
+- **3.952 file gambar** diperiksa/decode. `ITEM_IMAGE_AUDIT.csv` mencatat seluruh 50.664 record termasuk kolom visibility; `ITEM_IMAGE_ISSUES.csv` mencatat semua gap, termasuk placeholder tersembunyi.
+- Tidak ada statistik, grade, PT, monster, map, spawn, atau nilai drop yang diganti. Drop yang benar-benar menunjuk sebuah record sumber tetap dipertahankan, meskipun record itu disembunyikan dari katalog biasa.
 
 ### Map / monster
 
 - Atlas/legend memakai permukaan terang dengan nama gelap. Popup monster tetap gelap dengan nama terang eksplisit. Bukan lagi teks hitam di latar hitam.
 - Marker, legenda nama di kiri/level-swatch kanan, exact hit, popup lokal dan tooltip nested drop tetap dipertahankan.
 
-### Classes & Jobs — tampilan pemain yang ringkas
+### Class — alur promosi dan skill dalam satu tempat
 
-- Urutan **bangsa → gambar kelas dasar → satu job promosi**. Pilihan kelas menggunakan 11 gambar asli sesuai ras dari referensi wiki yang kamu tunjukkan, sudah tertanam agar tetap offline.
-- **Warrior / Ranger / Spiritualist / Specialist hanya judul bagian**. Tidak ada kartu job dasar atau simbol kategori buatan.
-- **49 job promosi memakai ikon client kirimanmu**. Semua **137 slot skill langsung pada job** tetap ditampilkan dengan ikon sumber yang cocok.
-- Tombol **!**, kode/field teknis, dan panel show/hide pada job/skill **dihapus seluruhnya**. Skill menjadi baris biasa: ikon, nama, dan biaya HP/FP/SP bila tercatat.
-- Skill disabled, unnamed, placeholder, duplikat kode dan tanpa ikon terverifikasi tidak ditampilkan pada katalog. Tersisa **120 job skills, 56 general skills, 66 force**. Skill pasif yang valid tetap ada; seluruh record sumber tetap tersimpan tanpa perubahan.
-- Bagian skill kosong tidak ditampilkan. Deskripsi tidak dikarang karena ekspor GoMMO tidak berisi prosa penjelasan; teks/statistik wiki tidak disalin sebagai data server.
-- Cabang dan level promosi tetap berasal dari GoMMO. Tidak menebak skill warisan atau kelayakan live.
-- Pencarian, daftar skill berhalaman, navigasi balik ke item/map dan semua perbaikan sebelumnya tetap ada.
+- Menu cukup **Class**. Tidak ada lagi menu bernama Class & Jobs atau pilihan katalog skill terpisah.
+- Urutan **bangsa → gambar kelas awal → promosi Lv.30 → promosi Lv.40**. Dua tahap promosi memiliki kolom dan label terpisah, dengan panah per cabang berdasarkan tautan GoMMO.
+- Job yang memiliki dua jalur masuk muncul pada kedua cabang; bukan koneksi yang ditebak dari wiki. Nama kelas tetap mengikuti sumber GoMMO.
+- **Klik kelas promosi untuk membuka skill kelas itu di bawah pohon**, lalu tampilan bergeser ke bagian skill. Tidak otomatis memenuhi halaman dengan skill sebelum dipilih.
+- **137 slot skill langsung / 120 skill unik** memiliki deskripsi ringkas yang diadaptasi dari web sesuai permintaanmu. Deskripsi ditandai sebagai **referensi publik**, tidak diklaim identik dengan efek GoMMO.
+- Rujukan: RF Online Wiki untuk Accretia/Bellato/Cora. Laboring Breath menggunakan referensi nama yang tepat karena wiki menampilkan Magnetic Net sebagai penggantinya; tidak disamakan.
+- Angka biaya HP/FP/SP berasal dari GoMMO; persentase, cooldown, dan angka efek wiki tidak dimasukkan sebagai angka server.
+- Skill pasif tetap muncul dan ditandai Passive. Tombol !, panel raw/teknis, expander kosong, serta ikon kategori buatan tetap tidak ada.
+- Deskripsi dan gambar tertanam/offline. Membuka tautan referensi web tentu memerlukan koneksi.
 
 ### Upload dan update
 
@@ -89,7 +89,7 @@ Upload **seluruh 20 file flat**, termasuk `jobs-data.js`, `jobs-art.js`, `jobs.j
 - Data GoMMO tertanam **tidak diubah**: 50.664 item, 1.317 monster, 31 map; grade/PT/drop/spawn sama dengan revisi sebelumnya.
 - English adalah lapisan tampilan. Nilai filter internal, nama asli sumber, kode item/monster/map dan angka tetap utuh. Nama item/map sebagai proper name tidak dikarang ulang. Pencarian juga menerima label jenis item dalam English.
 - Jenis armor berasal dari persyaratan PT; entri tanpa catatan tetap **Not recorded**, bukan ditebak dari nama.
-- Setelah file placeholder ditolak, **58 entri** masih memakai gambar referensi kode yang benar-benar berisi artwork. **444 entri** belum punya gambar terverifikasi. Gambar custom bisa berbeda.
+- Setelah file placeholder ditolak, **128 entri** masih memakai gambar referensi kode yang benar-benar berisi artwork. **444 entri** belum punya gambar terverifikasi. Gambar custom bisa berbeda.
 - Ikon aplikasi memakai sumber ICO yang diberikan (resolusi maksimum 256×256). Ukuran 512 merupakan hasil resize, bukan klaim aset sumber 512. Varian maskable diberi ruang aman agar logo tidak terpotong.
 - Tidak ada analytics, login atau koneksi ke server game. Seluruh aset runtime berasal dari origin Pages yang sama; data/gambar game sudah tertanam.
 - Cache tidak permanen: Android/Chrome dapat menghapusnya karena ruang rendah atau penghapusan data browser. Buka saat online untuk menyimpan kembali.

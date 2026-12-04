@@ -1,445 +1,445 @@
-row,code,name,category,sourceRecords,sourceIndices,imageKey,imageStatus,reason
-448,ibfir49,Bullet,Amunisi,item:bulletitem:148,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-449,ibfir50,Bullet,Amunisi,item:bulletitem:149,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-3528,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:757,170,,unavailable,No verified artwork for this source item/index
-3775,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:761,171,,unavailable,No verified artwork for this source item/index
-4074,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:765,172,,unavailable,No verified artwork for this source item/index
-6398,unsh031,(Catapult)Temporary Shoulder11,Komponen MAU,item:unitshoulder:32,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6399,unsh032,(Catapult)Temporary Shoulder12,Komponen MAU,item:unitshoulder:33,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6400,unsh037,(Catapult)Temporary Shoulder17,Komponen MAU,item:unitshoulder:38,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6401,unsh038,(Catapult)Temporary Shoulder18,Komponen MAU,item:unitshoulder:39,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6402,unsh039,(Catapult)Temporary Shoulder19,Komponen MAU,item:unitshoulder:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6404,unsh040,(Catapult)Temporary Shoulder20,Komponen MAU,item:unitshoulder:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6407,unsh025,(Catapult)Temporary Shoulder5,Komponen MAU,item:unitshoulder:26,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6408,unsh026,(Catapult)Temporary Shoulder6,Komponen MAU,item:unitshoulder:27,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6409,unsh027,(Catapult)Temporary Shoulder7,Komponen MAU,item:unitshoulder:28,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6410,unsh028,(Catapult)Temporary Shoulder8,Komponen MAU,item:unitshoulder:29,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6411,unsh029,(Catapult)Temporary Shoulder9,Komponen MAU,item:unitshoulder:30,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6412,unse000,(Engineer)Shoulder Adaptor,Komponen MAU,item:unitshoulder:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6413,unsh041,(Engineer)Temporary Shoulder1,Komponen MAU,item:unitshoulder:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6414,unsh050,(Engineer)Temporary Shoulder10,Komponen MAU,item:unitshoulder:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6415,unsh051,(Engineer)Temporary Shoulder11,Komponen MAU,item:unitshoulder:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6416,unsh052,(Engineer)Temporary Shoulder12,Komponen MAU,item:unitshoulder:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6417,unsh053,(Engineer)Temporary Shoulder13,Komponen MAU,item:unitshoulder:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6418,unsh054,(Engineer)Temporary Shoulder14,Komponen MAU,item:unitshoulder:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6419,unsh055,(Engineer)Temporary Shoulder15,Komponen MAU,item:unitshoulder:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6420,unsh056,(Engineer)Temporary Shoulder16,Komponen MAU,item:unitshoulder:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6421,unsh057,(Engineer)Temporary Shoulder17,Komponen MAU,item:unitshoulder:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6422,unsh058,(Engineer)Temporary Shoulder18,Komponen MAU,item:unitshoulder:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6423,unsh059,(Engineer)Temporary Shoulder19,Komponen MAU,item:unitshoulder:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6424,unsh042,(Engineer)Temporary Shoulder2,Komponen MAU,item:unitshoulder:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6425,unsh060,(Engineer)Temporary Shoulder20,Komponen MAU,item:unitshoulder:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6426,unsh043,(Engineer)Temporary Shoulder3,Komponen MAU,item:unitshoulder:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6427,unsh044,(Engineer)Temporary Shoulder4,Komponen MAU,item:unitshoulder:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6428,unsh045,(Engineer)Temporary Shoulder5,Komponen MAU,item:unitshoulder:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6429,unsh046,(Engineer)Temporary Shoulder6,Komponen MAU,item:unitshoulder:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6430,unsh047,(Engineer)Temporary Shoulder7,Komponen MAU,item:unitshoulder:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6431,unsh048,(Engineer)Temporary Shoulder8,Komponen MAU,item:unitshoulder:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6432,unsh049,(Engineer)Temporary Shoulder9,Komponen MAU,item:unitshoulder:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6433,unsh011,(Goliath)Temporary Shoulder11,Komponen MAU,item:unitshoulder:11,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6434,unsh012,(Goliath)Temporary Shoulder12,Komponen MAU,item:unitshoulder:12,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6435,unsh017,(Goliath)Temporary Shoulder17,Komponen MAU,item:unitshoulder:17,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6436,unsh018,(Goliath)Temporary Shoulder18,Komponen MAU,item:unitshoulder:18,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6437,unsh019,(Goliath)Temporary Shoulder19,Komponen MAU,item:unitshoulder:19,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6439,unsh020,(Goliath)Temporary Shoulder20,Komponen MAU,item:unitshoulder:20,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6442,unsh005,(Goliath)Temporary Shoulder5,Komponen MAU,item:unitshoulder:5,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6443,unsh006,(Goliath)Temporary Shoulder6,Komponen MAU,item:unitshoulder:6,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6444,unsh007,(Goliath)Temporary Shoulder7,Komponen MAU,item:unitshoulder:7,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6445,unsh008,(Goliath)Temporary Shoulder8,Komponen MAU,item:unitshoulder:8,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6446,unsh009,(Goliath)Temporary Shoulder9,Komponen MAU,item:unitshoulder:9,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6447,unsn000,(Nomad)Shoulder Adaptor,Komponen MAU,item:unitshoulder:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6448,unsh061,(Nomad)Temporary Shoulder1,Komponen MAU,item:unitshoulder:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6449,unsh070,(Nomad)Temporary Shoulder10,Komponen MAU,item:unitshoulder:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6450,unsh071,(Nomad)Temporary Shoulder11,Komponen MAU,item:unitshoulder:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6451,unsh072,(Nomad)Temporary Shoulder12,Komponen MAU,item:unitshoulder:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6452,unsh073,(Nomad)Temporary Shoulder13,Komponen MAU,item:unitshoulder:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6453,unsh074,(Nomad)Temporary Shoulder14,Komponen MAU,item:unitshoulder:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6454,unsh075,(Nomad)Temporary Shoulder15,Komponen MAU,item:unitshoulder:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6455,unsh076,(Nomad)Temporary Shoulder16,Komponen MAU,item:unitshoulder:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6456,unsh077,(Nomad)Temporary Shoulder17,Komponen MAU,item:unitshoulder:80,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6457,unsh078,(Nomad)Temporary Shoulder18,Komponen MAU,item:unitshoulder:81,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6458,unsh079,(Nomad)Temporary Shoulder19,Komponen MAU,item:unitshoulder:82,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6459,unsh062,(Nomad)Temporary Shoulder2,Komponen MAU,item:unitshoulder:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6460,unsh080,(Nomad)Temporary Shoulder20,Komponen MAU,item:unitshoulder:83,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6461,unsh063,(Nomad)Temporary Shoulder3,Komponen MAU,item:unitshoulder:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6462,unsh064,(Nomad)Temporary Shoulder4,Komponen MAU,item:unitshoulder:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6463,unsh065,(Nomad)Temporary Shoulder5,Komponen MAU,item:unitshoulder:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6464,unsh066,(Nomad)Temporary Shoulder6,Komponen MAU,item:unitshoulder:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6465,unsh067,(Nomad)Temporary Shoulder7,Komponen MAU,item:unitshoulder:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6466,unsh068,(Nomad)Temporary Shoulder8,Komponen MAU,item:unitshoulder:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-6467,unsh069,(Nomad)Temporary Shoulder9,Komponen MAU,item:unitshoulder:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-25665,iwuzh50,Advanced Strength Intense Launcher50(45),Senjata,item:weaponitem:8248,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-25776,iwsbd46,Baal Hamon's Black Stick Bid(Relic),Senjata,item:weaponitem:8494,226,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-25777,iwkbd46,Baal Hamon's Gun Blade(Relic),Senjata,item:weaponitem:8493,225,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-26038,iwuzb50,Endurance Intense Launcher50(45),Senjata,item:weaponitem:8242,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-26271,iwuzl50,Grand Intense Launcher50(45),Senjata,item:weaponitem:8252,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-26376,iwuzj50,Guardian Intense Launcher50(45),Senjata,item:weaponitem:8250,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-26638,iwuzc50,Pain Intense Launcher50(45),Senjata,item:weaponitem:8243,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-26921,iwuzk50,Sharp Intense Launcher50(45),Senjata,item:weaponitem:8251,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27025,iwuzd50,Smart Intense Launcher50(45),Senjata,item:weaponitem:8244,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27128,iwuzf50,Solid Intense Launcher50(45),Senjata,item:weaponitem:8246,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27300,iwuzg50,Strength Intense Launcher50(45),Senjata,item:weaponitem:8247,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27471,iwuze50,Strong Intense Launcher50(45),Senjata,item:weaponitem:8245,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27702,iwuzi50,Vampire Intense Launcher50(45),Senjata,item:weaponitem:8249,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27821,iwuza50,wind Intense Launcher50(45),Senjata,item:weaponitem:8241,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-27892,iwuqh50,Advanced Strength Intense Launcher50(46),Senjata,item:weaponitem:7588,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28006,iwuqb50,Endurance Intense Launcher50(46),Senjata,item:weaponitem:7582,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28132,iwuql50,Grand Intense Launcher50(46),Senjata,item:weaponitem:7592,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28195,iwuqj50,Guardian Intense Launcher50(46),Senjata,item:weaponitem:7590,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28281,iwuqc50,Pain Intense Launcher50(46),Senjata,item:weaponitem:7583,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28452,iwuqk50,Sharp Intense Launcher50(46),Senjata,item:weaponitem:7591,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28505,iwuqd50,Smart Intense Launcher50(46),Senjata,item:weaponitem:7584,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28566,iwuqf50,Solid Intense Launcher50(46),Senjata,item:weaponitem:7586,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28673,iwuqg50,Strength Intense Launcher50(46),Senjata,item:weaponitem:7587,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28777,iwuqe50,Strong Intense Launcher50(46),Senjata,item:weaponitem:7585,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28881,iwuqi50,Vampire Intense Launcher50(46),Senjata,item:weaponitem:7589,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-28934,iwuqa50,wind Intense Launcher50(46),Senjata,item:weaponitem:7581,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29012,iwumh50,Advanced Strength Intense Launcher50(47),Senjata,item:weaponitem:6928,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29229,iwumb50,Endurance Intense Launcher50(47),Senjata,item:weaponitem:6922,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29435,iwuml50,Grand Intense Launcher50(47),Senjata,item:weaponitem:6932,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29516,iwumj50,Guardian Intense Launcher50(47),Senjata,item:weaponitem:6930,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29703,iwumc50,Pain Intense Launcher50(47),Senjata,item:weaponitem:6923,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-29953,iwumk50,Sharp Intense Launcher50(47),Senjata,item:weaponitem:6931,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30042,iwumd50,Smart Intense Launcher50(47),Senjata,item:weaponitem:6924,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30120,iwumf50,Solid Intense Launcher50(47),Senjata,item:weaponitem:6926,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30274,iwumg50,Strength Intense Launcher50(47),Senjata,item:weaponitem:6927,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30425,iwume50,Strong Intense Launcher50(47),Senjata,item:weaponitem:6925,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30579,iwumi50,Vampire Intense Launcher50(47),Senjata,item:weaponitem:6929,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30662,iwuma50,wind Intense Launcher50(47),Senjata,item:weaponitem:6921,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30720,iwuvh50,Advanced Strength Intense Launcher50(48),Senjata,item:weaponitem:6268,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30829,iwuvb50,Endurance Intense Launcher50(48),Senjata,item:weaponitem:6262,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-30975,iwuvl50,Grand Intense Launcher50(48),Senjata,item:weaponitem:6272,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31032,iwuvj50,Guardian Intense Launcher50(48),Senjata,item:weaponitem:6270,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31121,iwuvc50,Pain Intense Launcher50(48),Senjata,item:weaponitem:6263,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31275,iwuvk50,Sharp Intense Launcher50(48),Senjata,item:weaponitem:6271,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31331,iwuvd50,Smart Intense Launcher50(48),Senjata,item:weaponitem:6264,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31387,iwuvf50,Solid Intense Launcher50(48),Senjata,item:weaponitem:6266,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31489,iwuvg50,Strength Intense Launcher50(48),Senjata,item:weaponitem:6267,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31591,iwuve50,Strong Intense Launcher50(48),Senjata,item:weaponitem:6265,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31693,iwuvi50,Vampire Intense Launcher50(48),Senjata,item:weaponitem:6269,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31748,iwuva50,wind Intense Launcher50(48),Senjata,item:weaponitem:6261,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-31850,iwukh50,Advanced Strength Intense Launcher50(49),Senjata,item:weaponitem:5608,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32001,iwukb50,Endurance Intense Launcher50(49),Senjata,item:weaponitem:5602,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32180,iwukl50,Grand Intense Launcher50(49),Senjata,item:weaponitem:5612,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32282,iwukj50,Guardian Intense Launcher50(49),Senjata,item:weaponitem:5610,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32382,iwukc50,Pain Intense Launcher50(49),Senjata,item:weaponitem:5603,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32629,iwukk50,Sharp Intense Launcher50(49),Senjata,item:weaponitem:5611,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32685,iwukd50,Smart Intense Launcher50(49),Senjata,item:weaponitem:5604,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32786,iwukf50,Solid Intense Launcher50(49),Senjata,item:weaponitem:5606,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-32936,iwukg50,Strength Intense Launcher50(49),Senjata,item:weaponitem:5607,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33083,iwuke50,Strong Intense Launcher50(49),Senjata,item:weaponitem:5605,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33231,iwuki50,Vampire Intense Launcher50(49),Senjata,item:weaponitem:5609,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33288,iwuka50,wind Intense Launcher50(49),Senjata,item:weaponitem:5601,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33422,iwujh50,Advanced Strength Intense Launcher50(50),Senjata,item:weaponitem:4948,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33469,iwuhh50,Advanced Strength Launcher50,Senjata,item:weaponitem:3976,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33543,iwsbd51,Baal Hamon's Black Stick Bid(Relic),Senjata,item:weaponitem:8496,226,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33544,iwkbd51,Baal Hamon's Gun Blade(Relic),Senjata,item:weaponitem:8495,225,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33816,iwujb50,Endurance Intense Launcher50(50),Senjata,item:weaponitem:4942,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-33862,iwuhb50,Endurance Launcher50,Senjata,item:weaponitem:3970,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34052,iwuhc50,Fine Launcher50,Senjata,item:weaponitem:3971,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34139,iwujl50,Grand Intense Launcher50(50),Senjata,item:weaponitem:4952,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34141,iwuhl50,Grand Launcher50,Senjata,item:weaponitem:3980,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34264,iwujj50,Guardian Intense Launcher50(50),Senjata,item:weaponitem:4950,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34311,iwuhj50,Guardian Launcher50,Senjata,item:weaponitem:3978,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34458,iwlub50,Intense Launcher50(B),Senjata,item:weaponitem:1599,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34543,iwlua50,Launcher50(A),Senjata,item:weaponitem:1598,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34605,iwujc50,Pain Intense Launcher50(50),Senjata,item:weaponitem:4943,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-34993,iwujk50,Sharp Intense Launcher50(50),Senjata,item:weaponitem:4951,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35040,iwuhk50,Sharp Launcher50,Senjata,item:weaponitem:3979,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35116,iwujd50,Smart Intense Launcher50(50),Senjata,item:weaponitem:4944,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35117,iwuhd50,Smart Launcher50,Senjata,item:weaponitem:3972,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35237,iwujf50,Solid Intense Launcher50(50),Senjata,item:weaponitem:4946,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35284,iwuhf50,Solid Launcher50,Senjata,item:weaponitem:3974,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35455,iwujg50,Strength Intense Launcher50(50),Senjata,item:weaponitem:4947,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35502,iwuhg50,Strength Launcher50,Senjata,item:weaponitem:3975,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35671,iwuje50,Strong Intense Launcher50(50),Senjata,item:weaponitem:4945,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35718,iwuhe50,Strong Launcher50,Senjata,item:weaponitem:3973,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35887,iwuji50,Vampire Intense Launcher50(50),Senjata,item:weaponitem:4949,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-35934,iwuhi50,Vampire Launcher50,Senjata,item:weaponitem:3977,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-36022,iwuja50,wind Intense Launcher50(50),Senjata,item:weaponitem:4941,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-36023,iwuha50,Wind Launcher50,Senjata,item:weaponitem:3969,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-47843,unba031,(Catapult)Temporary Back11,Komponen MAU,item:unitback:32,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47844,unba032,(Catapult)Temporary Back12,Komponen MAU,item:unitback:33,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47845,unba037,(Catapult)Temporary Back17,Komponen MAU,item:unitback:38,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47846,unba038,(Catapult)Temporary Back18,Komponen MAU,item:unitback:39,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47847,unba039,(Catapult)Temporary Back19,Komponen MAU,item:unitback:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47848,unba022,(Catapult)Temporary Back2,Komponen MAU,item:unitback:23,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47849,unba040,(Catapult)Temporary Back20,Komponen MAU,item:unitback:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47850,unba023,(Catapult)Temporary Back3,Komponen MAU,item:unitback:24,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47851,unba024,(Catapult)Temporary Back4,Komponen MAU,item:unitback:25,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47852,unba025,(Catapult)Temporary Back5,Komponen MAU,item:unitback:26,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47853,unba026,(Catapult)Temporary Back6,Komponen MAU,item:unitback:27,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47854,unba027,(Catapult)Temporary Back7,Komponen MAU,item:unitback:28,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47855,unba028,(Catapult)Temporary Back8,Komponen MAU,item:unitback:29,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47856,unba029,(Catapult)Temporary Back9,Komponen MAU,item:unitback:30,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47860,unhe028,(Catapult)Temporary Head8,Komponen MAU,item:unithead:27,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47861,unhe029,(Catapult)Temporary Head9,Komponen MAU,item:unithead:28,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47862,unlo031,(Catapult)Temporary Pants11,Komponen MAU,item:unitlower:30,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47866,unlo029,(Catapult)Temporary Pants9,Komponen MAU,item:unitlower:28,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47867,unup031,(Catapult)Temporary Shirt11,Komponen MAU,item:unitupper:30,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47871,unup029,(Catapult)Temporary Shirt9,Komponen MAU,item:unitupper:28,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47872,unar041,(Engineer)Temporary Arm1,Komponen MAU,item:unitarms:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47873,unar050,(Engineer)Temporary Arm10,Komponen MAU,item:unitarms:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47874,unar051,(Engineer)Temporary Arm11,Komponen MAU,item:unitarms:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47875,unar052,(Engineer)Temporary Arm12,Komponen MAU,item:unitarms:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47876,unar053,(Engineer)Temporary Arm13,Komponen MAU,item:unitarms:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47877,unar054,(Engineer)Temporary Arm14,Komponen MAU,item:unitarms:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47878,unar055,(Engineer)Temporary Arm15,Komponen MAU,item:unitarms:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47879,unar056,(Engineer)Temporary Arm16,Komponen MAU,item:unitarms:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47880,unar057,(Engineer)Temporary Arm17,Komponen MAU,item:unitarms:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47881,unar058,(Engineer)Temporary Arm18,Komponen MAU,item:unitarms:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47882,unar059,(Engineer)Temporary Arm19,Komponen MAU,item:unitarms:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47883,unar042,(Engineer)Temporary Arm2,Komponen MAU,item:unitarms:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47884,unar060,(Engineer)Temporary Arm20,Komponen MAU,item:unitarms:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47885,unar043,(Engineer)Temporary Arm3,Komponen MAU,item:unitarms:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47886,unar044,(Engineer)Temporary Arm4,Komponen MAU,item:unitarms:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47887,unar045,(Engineer)Temporary Arm5,Komponen MAU,item:unitarms:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47888,unar046,(Engineer)Temporary Arm6,Komponen MAU,item:unitarms:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47889,unar047,(Engineer)Temporary Arm7,Komponen MAU,item:unitarms:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47890,unar048,(Engineer)Temporary Arm8,Komponen MAU,item:unitarms:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47891,unar049,(Engineer)Temporary Arm9,Komponen MAU,item:unitarms:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47892,unba041,(Engineer)Temporary Back1,Komponen MAU,item:unitback:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47893,unba050,(Engineer)Temporary Back10,Komponen MAU,item:unitback:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47894,unba051,(Engineer)Temporary Back11,Komponen MAU,item:unitback:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47895,unba052,(Engineer)Temporary Back12,Komponen MAU,item:unitback:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47896,unba053,(Engineer)Temporary Back13,Komponen MAU,item:unitback:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47897,unba054,(Engineer)Temporary Back14,Komponen MAU,item:unitback:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47898,unba055,(Engineer)Temporary Back15,Komponen MAU,item:unitback:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47899,unba056,(Engineer)Temporary Back16,Komponen MAU,item:unitback:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47900,unba057,(Engineer)Temporary Back17,Komponen MAU,item:unitback:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47901,unba058,(Engineer)Temporary Back18,Komponen MAU,item:unitback:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47902,unba059,(Engineer)Temporary Back19,Komponen MAU,item:unitback:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47903,unba042,(Engineer)Temporary Back2,Komponen MAU,item:unitback:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47904,unba060,(Engineer)Temporary Back20,Komponen MAU,item:unitback:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47905,unba043,(Engineer)Temporary Back3,Komponen MAU,item:unitback:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47906,unba044,(Engineer)Temporary Back4,Komponen MAU,item:unitback:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47907,unba045,(Engineer)Temporary Back5,Komponen MAU,item:unitback:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47908,unba046,(Engineer)Temporary Back6,Komponen MAU,item:unitback:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47909,unba047,(Engineer)Temporary Back7,Komponen MAU,item:unitback:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47910,unba048,(Engineer)Temporary Back8,Komponen MAU,item:unitback:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47911,unba049,(Engineer)Temporary Back9,Komponen MAU,item:unitback:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47912,unhe041,(Engineer)Temporary Head1,Komponen MAU,item:unithead:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47913,unhe050,(Engineer)Temporary Head10,Komponen MAU,item:unithead:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47914,unhe051,(Engineer)Temporary Head11,Komponen MAU,item:unithead:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47915,unhe052,(Engineer)Temporary Head12,Komponen MAU,item:unithead:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47916,unhe053,(Engineer)Temporary Head13,Komponen MAU,item:unithead:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47917,unhe054,(Engineer)Temporary Head14,Komponen MAU,item:unithead:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47918,unhe055,(Engineer)Temporary Head15,Komponen MAU,item:unithead:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47919,unhe056,(Engineer)Temporary Head16,Komponen MAU,item:unithead:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47920,unhe057,(Engineer)Temporary Head17,Komponen MAU,item:unithead:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47921,unhe058,(Engineer)Temporary Head18,Komponen MAU,item:unithead:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47922,unhe059,(Engineer)Temporary Head19,Komponen MAU,item:unithead:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47923,unhe042,(Engineer)Temporary Head2,Komponen MAU,item:unithead:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47924,unhe060,(Engineer)Temporary Head20,Komponen MAU,item:unithead:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47925,unhe043,(Engineer)Temporary Head3,Komponen MAU,item:unithead:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47926,unhe044,(Engineer)Temporary Head4,Komponen MAU,item:unithead:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47927,unhe045,(Engineer)Temporary Head5,Komponen MAU,item:unithead:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47928,unhe046,(Engineer)Temporary Head6,Komponen MAU,item:unithead:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47929,unhe047,(Engineer)Temporary Head7,Komponen MAU,item:unithead:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47930,unhe048,(Engineer)Temporary Head8,Komponen MAU,item:unithead:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47931,unhe049,(Engineer)Temporary Head9,Komponen MAU,item:unithead:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47932,unlo041,(Engineer)Temporary Pants1,Komponen MAU,item:unitlower:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47933,unlo050,(Engineer)Temporary Pants10,Komponen MAU,item:unitlower:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47934,unlo051,(Engineer)Temporary Pants11,Komponen MAU,item:unitlower:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47935,unlo052,(Engineer)Temporary Pants12,Komponen MAU,item:unitlower:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47936,unlo053,(Engineer)Temporary Pants13,Komponen MAU,item:unitlower:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47937,unlo054,(Engineer)Temporary Pants14,Komponen MAU,item:unitlower:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47938,unlo055,(Engineer)Temporary Pants15,Komponen MAU,item:unitlower:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47939,unlo056,(Engineer)Temporary Pants16,Komponen MAU,item:unitlower:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47940,unlo057,(Engineer)Temporary Pants17,Komponen MAU,item:unitlower:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47941,unlo058,(Engineer)Temporary Pants18,Komponen MAU,item:unitlower:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47942,unlo059,(Engineer)Temporary Pants19,Komponen MAU,item:unitlower:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47943,unlo042,(Engineer)Temporary Pants2,Komponen MAU,item:unitlower:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47944,unlo060,(Engineer)Temporary Pants20,Komponen MAU,item:unitlower:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47945,unlo043,(Engineer)Temporary Pants3,Komponen MAU,item:unitlower:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47946,unlo044,(Engineer)Temporary Pants4,Komponen MAU,item:unitlower:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47947,unlo045,(Engineer)Temporary Pants5,Komponen MAU,item:unitlower:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47948,unlo046,(Engineer)Temporary Pants6,Komponen MAU,item:unitlower:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47949,unlo047,(Engineer)Temporary Pants7,Komponen MAU,item:unitlower:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47950,unlo048,(Engineer)Temporary Pants8,Komponen MAU,item:unitlower:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47951,unlo049,(Engineer)Temporary Pants9,Komponen MAU,item:unitlower:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47952,unup041,(Engineer)Temporary Shirt1,Komponen MAU,item:unitupper:40,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47953,unup050,(Engineer)Temporary Shirt10,Komponen MAU,item:unitupper:49,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47954,unup051,(Engineer)Temporary Shirt11,Komponen MAU,item:unitupper:50,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47955,unup052,(Engineer)Temporary Shirt12,Komponen MAU,item:unitupper:51,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47956,unup053,(Engineer)Temporary Shirt13,Komponen MAU,item:unitupper:52,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47957,unup054,(Engineer)Temporary Shirt14,Komponen MAU,item:unitupper:53,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47958,unup055,(Engineer)Temporary Shirt15,Komponen MAU,item:unitupper:54,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47959,unup056,(Engineer)Temporary Shirt16,Komponen MAU,item:unitupper:55,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47960,unup057,(Engineer)Temporary Shirt17,Komponen MAU,item:unitupper:56,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47961,unup058,(Engineer)Temporary Shirt18,Komponen MAU,item:unitupper:57,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47962,unup059,(Engineer)Temporary Shirt19,Komponen MAU,item:unitupper:58,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47963,unup042,(Engineer)Temporary Shirt2,Komponen MAU,item:unitupper:41,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47964,unup060,(Engineer)Temporary Shirt20,Komponen MAU,item:unitupper:59,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47965,unup043,(Engineer)Temporary Shirt3,Komponen MAU,item:unitupper:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47966,unup044,(Engineer)Temporary Shirt4,Komponen MAU,item:unitupper:43,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47967,unup045,(Engineer)Temporary Shirt5,Komponen MAU,item:unitupper:44,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47968,unup046,(Engineer)Temporary Shirt6,Komponen MAU,item:unitupper:45,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47969,unup047,(Engineer)Temporary Shirt7,Komponen MAU,item:unitupper:46,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47970,unup048,(Engineer)Temporary Shirt8,Komponen MAU,item:unitupper:47,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47971,unup049,(Engineer)Temporary Shirt9,Komponen MAU,item:unitupper:48,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47974,unba011,(Goliath)Temporary Back11,Komponen MAU,item:unitback:11,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47975,unba012,(Goliath)Temporary Back12,Komponen MAU,item:unitback:12,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47976,unba017,(Goliath)Temporary Back17,Komponen MAU,item:unitback:17,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47977,unba018,(Goliath)Temporary Back18,Komponen MAU,item:unitback:18,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47978,unba019,(Goliath)Temporary Back19,Komponen MAU,item:unitback:19,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47979,unba020,(Goliath)Temporary Back20,Komponen MAU,item:unitback:20,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47980,unba004,(Goliath)Temporary Back4,Komponen MAU,item:unitback:4,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47981,unba005,(Goliath)Temporary Back5,Komponen MAU,item:unitback:5,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47982,unba006,(Goliath)Temporary Back6,Komponen MAU,item:unitback:6,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47983,unba007,(Goliath)Temporary Back7,Komponen MAU,item:unitback:7,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47984,unba008,(Goliath)Temporary Back8,Komponen MAU,item:unitback:8,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47985,unba009,(Goliath)Temporary Back9,Komponen MAU,item:unitback:9,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47989,unhe008,(Goliath)Temporary Head8,Komponen MAU,item:unithead:7,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47990,unhe009,(Goliath)Temporary Head9,Komponen MAU,item:unithead:8,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47991,unlo011,(Goliath)Temporary Pants11,Komponen MAU,item:unitlower:10,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47995,unlo009,(Goliath)Temporary Pants9,Komponen MAU,item:unitlower:8,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-47996,unup011,(Goliath)Temporary Shirt11,Komponen MAU,item:unitupper:10,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48000,unup008,(Goliath)Temporary Shirt8,Komponen MAU,item:unitupper:7,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48001,unup009,(Goliath)Temporary Shirt9,Komponen MAU,item:unitupper:8,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48002,unar061,(Nomad)Temporary Arm1,Komponen MAU,item:unitarms:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48003,unar070,(Nomad)Temporary Arm10,Komponen MAU,item:unitarms:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48004,unar071,(Nomad)Temporary Arm11,Komponen MAU,item:unitarms:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48005,unar072,(Nomad)Temporary Arm12,Komponen MAU,item:unitarms:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48006,unar073,(Nomad)Temporary Arm13,Komponen MAU,item:unitarms:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48007,unar074,(Nomad)Temporary Arm14,Komponen MAU,item:unitarms:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48008,unar075,(Nomad)Temporary Arm15,Komponen MAU,item:unitarms:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48009,unar076,(Nomad)Temporary Arm16,Komponen MAU,item:unitarms:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48010,unar077,(Nomad)Temporary Arm17,Komponen MAU,item:unitarms:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48011,unar078,(Nomad)Temporary Arm18,Komponen MAU,item:unitarms:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48012,unar079,(Nomad)Temporary Arm19,Komponen MAU,item:unitarms:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48013,unar062,(Nomad)Temporary Arm2,Komponen MAU,item:unitarms:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48014,unar080,(Nomad)Temporary Arm20,Komponen MAU,item:unitarms:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48015,unar063,(Nomad)Temporary Arm3,Komponen MAU,item:unitarms:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48016,unar064,(Nomad)Temporary Arm4,Komponen MAU,item:unitarms:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48017,unar065,(Nomad)Temporary Arm5,Komponen MAU,item:unitarms:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48018,unar066,(Nomad)Temporary Arm6,Komponen MAU,item:unitarms:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48019,unar067,(Nomad)Temporary Arm7,Komponen MAU,item:unitarms:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48020,unar068,(Nomad)Temporary Arm8,Komponen MAU,item:unitarms:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48021,unar069,(Nomad)Temporary Arm9,Komponen MAU,item:unitarms:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48022,unba061,(Nomad)Temporary Back1,Komponen MAU,item:unitback:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48023,unba070,(Nomad)Temporary Back10,Komponen MAU,item:unitback:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48024,unba071,(Nomad)Temporary Back11,Komponen MAU,item:unitback:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48025,unba072,(Nomad)Temporary Back12,Komponen MAU,item:unitback:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48026,unba073,(Nomad)Temporary Back13,Komponen MAU,item:unitback:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48027,unba074,(Nomad)Temporary Back14,Komponen MAU,item:unitback:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48028,unba075,(Nomad)Temporary Back15,Komponen MAU,item:unitback:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48029,unba076,(Nomad)Temporary Back16,Komponen MAU,item:unitback:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48030,unba077,(Nomad)Temporary Back17,Komponen MAU,item:unitback:80,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48031,unba078,(Nomad)Temporary Back18,Komponen MAU,item:unitback:81,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48032,unba079,(Nomad)Temporary Back19,Komponen MAU,item:unitback:82,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48033,unba062,(Nomad)Temporary Back2,Komponen MAU,item:unitback:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48034,unba080,(Nomad)Temporary Back20,Komponen MAU,item:unitback:83,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48035,unba063,(Nomad)Temporary Back3,Komponen MAU,item:unitback:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48036,unba064,(Nomad)Temporary Back4,Komponen MAU,item:unitback:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48037,unba065,(Nomad)Temporary Back5,Komponen MAU,item:unitback:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48038,unba066,(Nomad)Temporary Back6,Komponen MAU,item:unitback:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48039,unba067,(Nomad)Temporary Back7,Komponen MAU,item:unitback:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48040,unba068,(Nomad)Temporary Back8,Komponen MAU,item:unitback:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48041,unba069,(Nomad)Temporary Back9,Komponen MAU,item:unitback:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48042,unhe061,(Nomad)Temporary Head1,Komponen MAU,item:unithead:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48043,unhe070,(Nomad)Temporary Head10,Komponen MAU,item:unithead:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48044,unhe071,(Nomad)Temporary Head11,Komponen MAU,item:unithead:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48045,unhe072,(Nomad)Temporary Head12,Komponen MAU,item:unithead:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48046,unhe073,(Nomad)Temporary Head13,Komponen MAU,item:unithead:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48047,unhe074,(Nomad)Temporary Head14,Komponen MAU,item:unithead:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48048,unhe075,(Nomad)Temporary Head15,Komponen MAU,item:unithead:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48049,unhe076,(Nomad)Temporary Head16,Komponen MAU,item:unithead:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48050,unhe077,(Nomad)Temporary Head17,Komponen MAU,item:unithead:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48051,unhe078,(Nomad)Temporary Head18,Komponen MAU,item:unithead:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48052,unhe079,(Nomad)Temporary Head19,Komponen MAU,item:unithead:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48053,unhe062,(Nomad)Temporary Head2,Komponen MAU,item:unithead:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48054,unhe080,(Nomad)Temporary Head20,Komponen MAU,item:unithead:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48055,unhe063,(Nomad)Temporary Head3,Komponen MAU,item:unithead:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48056,unhe064,(Nomad)Temporary Head4,Komponen MAU,item:unithead:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48057,unhe065,(Nomad)Temporary Head5,Komponen MAU,item:unithead:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48058,unhe066,(Nomad)Temporary Head6,Komponen MAU,item:unithead:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48059,unhe067,(Nomad)Temporary Head7,Komponen MAU,item:unithead:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48060,unhe068,(Nomad)Temporary Head8,Komponen MAU,item:unithead:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48061,unhe069,(Nomad)Temporary Head9,Komponen MAU,item:unithead:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48062,unlo061,(Nomad)Temporary Pants1,Komponen MAU,item:unitlower:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48063,unlo070,(Nomad)Temporary Pants10,Komponen MAU,item:unitlower:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48064,unlo071,(Nomad)Temporary Pants11,Komponen MAU,item:unitlower:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48065,unlo072,(Nomad)Temporary Pants12,Komponen MAU,item:unitlower:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48066,unlo073,(Nomad)Temporary Pants13,Komponen MAU,item:unitlower:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48067,unlo074,(Nomad)Temporary Pants14,Komponen MAU,item:unitlower:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48068,unlo075,(Nomad)Temporary Pants15,Komponen MAU,item:unitlower:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48069,unlo076,(Nomad)Temporary Pants16,Komponen MAU,item:unitlower:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48070,unlo077,(Nomad)Temporary Pants17,Komponen MAU,item:unitlower:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48071,unlo078,(Nomad)Temporary Pants18,Komponen MAU,item:unitlower:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48072,unlo079,(Nomad)Temporary Pants19,Komponen MAU,item:unitlower:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48073,unlo062,(Nomad)Temporary Pants2,Komponen MAU,item:unitlower:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48074,unlo080,(Nomad)Temporary Pants20,Komponen MAU,item:unitlower:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48075,unlo063,(Nomad)Temporary Pants3,Komponen MAU,item:unitlower:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48076,unlo064,(Nomad)Temporary Pants4,Komponen MAU,item:unitlower:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48077,unlo065,(Nomad)Temporary Pants5,Komponen MAU,item:unitlower:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48078,unlo066,(Nomad)Temporary Pants6,Komponen MAU,item:unitlower:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48079,unlo067,(Nomad)Temporary Pants7,Komponen MAU,item:unitlower:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48080,unlo068,(Nomad)Temporary Pants8,Komponen MAU,item:unitlower:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48081,unlo069,(Nomad)Temporary Pants9,Komponen MAU,item:unitlower:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48082,unup061,(Nomad)Temporary Shirt1,Komponen MAU,item:unitupper:60,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48083,unup070,(Nomad)Temporary Shirt10,Komponen MAU,item:unitupper:69,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48084,unup071,(Nomad)Temporary Shirt11,Komponen MAU,item:unitupper:70,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48085,unup072,(Nomad)Temporary Shirt12,Komponen MAU,item:unitupper:71,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48086,unup073,(Nomad)Temporary Shirt13,Komponen MAU,item:unitupper:72,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48087,unup074,(Nomad)Temporary Shirt14,Komponen MAU,item:unitupper:73,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48088,unup075,(Nomad)Temporary Shirt15,Komponen MAU,item:unitupper:74,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48089,unup076,(Nomad)Temporary Shirt16,Komponen MAU,item:unitupper:75,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48090,unup077,(Nomad)Temporary Shirt17,Komponen MAU,item:unitupper:76,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48091,unup078,(Nomad)Temporary Shirt18,Komponen MAU,item:unitupper:77,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48092,unup079,(Nomad)Temporary Shirt19,Komponen MAU,item:unitupper:78,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48093,unup062,(Nomad)Temporary Shirt2,Komponen MAU,item:unitupper:61,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48094,unup080,(Nomad)Temporary Shirt20,Komponen MAU,item:unitupper:79,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48095,unup063,(Nomad)Temporary Shirt3,Komponen MAU,item:unitupper:62,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48096,unup064,(Nomad)Temporary Shirt4,Komponen MAU,item:unitupper:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48097,unup065,(Nomad)Temporary Shirt5,Komponen MAU,item:unitupper:64,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48098,unup066,(Nomad)Temporary Shirt6,Komponen MAU,item:unitupper:65,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48099,unup067,(Nomad)Temporary Shirt7,Komponen MAU,item:unitupper:66,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48100,unup068,(Nomad)Temporary Shirt8,Komponen MAU,item:unitupper:67,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48101,unup069,(Nomad)Temporary Shirt9,Komponen MAU,item:unitupper:68,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48102,unlo004,Advance Goliath Leg,Komponen MAU,item:unitlower:3,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48103,unup004,Advance Pressed Armor,Komponen MAU,item:unitupper:3,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48104,unlo006,Annex Goliath Leg,Komponen MAU,item:unitlower:5,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48106,unar027,Electronic Dynamo Launcher,Komponen MAU,item:unitarms:26,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48107,unar007,Exploding Punch,Komponen MAU,item:unitarms:6,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48108,unup005,F.Coating Protect,Komponen MAU,item:unitupper:4,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48109,unlo007,F.Reflect Leg,Komponen MAU,item:unitlower:6,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48110,unup024,Heavy Catapult Armor,Komponen MAU,item:unitupper:23,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48111,unlo024,Heavy Catapult Leg,Komponen MAU,item:unitlower:23,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48112,unlo026,High Density Catapult Leg,Komponen MAU,item:unitlower:25,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48113,unup027,High Density Slender Armor,Komponen MAU,item:unitupper:26,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48114,unlo027,High Density Slender Leg,Komponen MAU,item:unitlower:26,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48116,unba002,Light Back,Komponen MAU,item:unitback:2,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48117,unba003,Normal Booster Back,Komponen MAU,item:unitback:3,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48118,unup025,Slender Armor,Komponen MAU,item:unitupper:24,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48119,unbe000,Unarmed Back,Komponen MAU,item:unitback:42,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48120,unbn000,Unarmed Back,Komponen MAU,item:unitback:63,100,,unavailable,MAU source icon index 100; no corresponding artwork in supplied pack
-48625,evddd04,Broken Crystal,Alat & lainnya,item:eventitem:3,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-48628,evddd01,Broken Tombstone,Alat & lainnya,item:eventitem:0,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-48713,unbu036,Cleaner-CT,Amunisi,item:unitbullet:37,25,,unavailable,No verified artwork for this source item/index
-48753,evddd03,Crystal of fire,Alat & lainnya,item:eventitem:2,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-48755,iydon01,Dalant,Material,item:bootyitem:1804,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49129,evddd02,Key of Darkness,Alat & lainnya,item:eventitem:1,0,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49521,icata01,Not Available,Alat & lainnya,item:forceitem:56,53,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49522,icata02,Not Available,Alat & lainnya,item:forceitem:57,54,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49523,icata03,Not Available,Alat & lainnya,item:forceitem:58,55,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49524,icata04,Not Available,Alat & lainnya,item:forceitem:59,56,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49525,icdts01,Not Available,Alat & lainnya,item:forceitem:13,10,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49526,icdts02,Not Available,Alat & lainnya,item:forceitem:14,11,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49527,icdts03,Not Available,Alat & lainnya,item:forceitem:15,12,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49528,icfta01,Not Available,Alat & lainnya,item:forceitem:40,37,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49529,icfta02,Not Available,Alat & lainnya,item:forceitem:41,38,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49530,icfta03,Not Available,Alat & lainnya,item:forceitem:42,39,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49531,icfta04,Not Available,Alat & lainnya,item:forceitem:43,40,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49532,ichts01,Not Available,Alat & lainnya,item:forceitem:25,22,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49533,ichts02,Not Available,Alat & lainnya,item:forceitem:26,23,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49534,ichts03,Not Available,Alat & lainnya,item:forceitem:27,24,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49535,ictta01,Not Available,Alat & lainnya,item:forceitem:72,69,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49536,ictta02,Not Available,Alat & lainnya,item:forceitem:73,70,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49537,ictta03,Not Available,Alat & lainnya,item:forceitem:74,71,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49538,ictta04,Not Available,Alat & lainnya,item:forceitem:75,72,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49540,iynwa00,Nuclear Controller(Accretia),Material,item:bootyitem:576,398,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49541,iynwb00,Nuclear Controller(Bellato),Material,item:bootyitem:574,396,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49542,iynwc00,Nuclear Controller(Cora),Material,item:bootyitem:575,397,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49708,iymap02,Ruined Nature Hologram,Material,item:bootyitem:593,416,,unavailable,"Source image is literal Default/NO IMAGE, not item artwork"
-49716,unbu037,Scatter-CTX,Amunisi,item:unitbullet:38,26,,unavailable,No verified artwork for this source item/index
+row,code,name,category,sourceRecords,sourceIndices,imageKey,imageStatus,catalogueVisibility,reason
+448,ibfir49,Bullet,Amunisi,item:bulletitem:148,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+449,ibfir50,Bullet,Amunisi,item:bulletitem:149,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+3528,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:757,170,,unavailable,visible,No verified artwork for this source item/index
+3775,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:761,171,,unavailable,visible,No verified artwork for this source item/index
+4074,ihafb04,Intense Accretia Other Head(Accretia Launcher TypeB),Armor,item:helmetitem:765,172,,unavailable,visible,No verified artwork for this source item/index
+6398,unsh031,(Catapult)Temporary Shoulder11,Komponen MAU,item:unitshoulder:32,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6399,unsh032,(Catapult)Temporary Shoulder12,Komponen MAU,item:unitshoulder:33,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6400,unsh037,(Catapult)Temporary Shoulder17,Komponen MAU,item:unitshoulder:38,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6401,unsh038,(Catapult)Temporary Shoulder18,Komponen MAU,item:unitshoulder:39,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6402,unsh039,(Catapult)Temporary Shoulder19,Komponen MAU,item:unitshoulder:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6404,unsh040,(Catapult)Temporary Shoulder20,Komponen MAU,item:unitshoulder:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6407,unsh025,(Catapult)Temporary Shoulder5,Komponen MAU,item:unitshoulder:26,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6408,unsh026,(Catapult)Temporary Shoulder6,Komponen MAU,item:unitshoulder:27,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6409,unsh027,(Catapult)Temporary Shoulder7,Komponen MAU,item:unitshoulder:28,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6410,unsh028,(Catapult)Temporary Shoulder8,Komponen MAU,item:unitshoulder:29,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6411,unsh029,(Catapult)Temporary Shoulder9,Komponen MAU,item:unitshoulder:30,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6412,unse000,(Engineer)Shoulder Adaptor,Komponen MAU,item:unitshoulder:42,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+6413,unsh041,(Engineer)Temporary Shoulder1,Komponen MAU,item:unitshoulder:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6414,unsh050,(Engineer)Temporary Shoulder10,Komponen MAU,item:unitshoulder:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6415,unsh051,(Engineer)Temporary Shoulder11,Komponen MAU,item:unitshoulder:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6416,unsh052,(Engineer)Temporary Shoulder12,Komponen MAU,item:unitshoulder:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6417,unsh053,(Engineer)Temporary Shoulder13,Komponen MAU,item:unitshoulder:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6418,unsh054,(Engineer)Temporary Shoulder14,Komponen MAU,item:unitshoulder:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6419,unsh055,(Engineer)Temporary Shoulder15,Komponen MAU,item:unitshoulder:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6420,unsh056,(Engineer)Temporary Shoulder16,Komponen MAU,item:unitshoulder:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6421,unsh057,(Engineer)Temporary Shoulder17,Komponen MAU,item:unitshoulder:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6422,unsh058,(Engineer)Temporary Shoulder18,Komponen MAU,item:unitshoulder:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6423,unsh059,(Engineer)Temporary Shoulder19,Komponen MAU,item:unitshoulder:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6424,unsh042,(Engineer)Temporary Shoulder2,Komponen MAU,item:unitshoulder:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6425,unsh060,(Engineer)Temporary Shoulder20,Komponen MAU,item:unitshoulder:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6426,unsh043,(Engineer)Temporary Shoulder3,Komponen MAU,item:unitshoulder:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6427,unsh044,(Engineer)Temporary Shoulder4,Komponen MAU,item:unitshoulder:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6428,unsh045,(Engineer)Temporary Shoulder5,Komponen MAU,item:unitshoulder:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6429,unsh046,(Engineer)Temporary Shoulder6,Komponen MAU,item:unitshoulder:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6430,unsh047,(Engineer)Temporary Shoulder7,Komponen MAU,item:unitshoulder:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6431,unsh048,(Engineer)Temporary Shoulder8,Komponen MAU,item:unitshoulder:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6432,unsh049,(Engineer)Temporary Shoulder9,Komponen MAU,item:unitshoulder:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6433,unsh011,(Goliath)Temporary Shoulder11,Komponen MAU,item:unitshoulder:11,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6434,unsh012,(Goliath)Temporary Shoulder12,Komponen MAU,item:unitshoulder:12,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6435,unsh017,(Goliath)Temporary Shoulder17,Komponen MAU,item:unitshoulder:17,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6436,unsh018,(Goliath)Temporary Shoulder18,Komponen MAU,item:unitshoulder:18,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6437,unsh019,(Goliath)Temporary Shoulder19,Komponen MAU,item:unitshoulder:19,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6439,unsh020,(Goliath)Temporary Shoulder20,Komponen MAU,item:unitshoulder:20,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6442,unsh005,(Goliath)Temporary Shoulder5,Komponen MAU,item:unitshoulder:5,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6443,unsh006,(Goliath)Temporary Shoulder6,Komponen MAU,item:unitshoulder:6,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6444,unsh007,(Goliath)Temporary Shoulder7,Komponen MAU,item:unitshoulder:7,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6445,unsh008,(Goliath)Temporary Shoulder8,Komponen MAU,item:unitshoulder:8,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6446,unsh009,(Goliath)Temporary Shoulder9,Komponen MAU,item:unitshoulder:9,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6447,unsn000,(Nomad)Shoulder Adaptor,Komponen MAU,item:unitshoulder:63,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+6448,unsh061,(Nomad)Temporary Shoulder1,Komponen MAU,item:unitshoulder:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6449,unsh070,(Nomad)Temporary Shoulder10,Komponen MAU,item:unitshoulder:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6450,unsh071,(Nomad)Temporary Shoulder11,Komponen MAU,item:unitshoulder:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6451,unsh072,(Nomad)Temporary Shoulder12,Komponen MAU,item:unitshoulder:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6452,unsh073,(Nomad)Temporary Shoulder13,Komponen MAU,item:unitshoulder:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6453,unsh074,(Nomad)Temporary Shoulder14,Komponen MAU,item:unitshoulder:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6454,unsh075,(Nomad)Temporary Shoulder15,Komponen MAU,item:unitshoulder:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6455,unsh076,(Nomad)Temporary Shoulder16,Komponen MAU,item:unitshoulder:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6456,unsh077,(Nomad)Temporary Shoulder17,Komponen MAU,item:unitshoulder:80,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6457,unsh078,(Nomad)Temporary Shoulder18,Komponen MAU,item:unitshoulder:81,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6458,unsh079,(Nomad)Temporary Shoulder19,Komponen MAU,item:unitshoulder:82,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6459,unsh062,(Nomad)Temporary Shoulder2,Komponen MAU,item:unitshoulder:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6460,unsh080,(Nomad)Temporary Shoulder20,Komponen MAU,item:unitshoulder:83,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6461,unsh063,(Nomad)Temporary Shoulder3,Komponen MAU,item:unitshoulder:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6462,unsh064,(Nomad)Temporary Shoulder4,Komponen MAU,item:unitshoulder:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6463,unsh065,(Nomad)Temporary Shoulder5,Komponen MAU,item:unitshoulder:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6464,unsh066,(Nomad)Temporary Shoulder6,Komponen MAU,item:unitshoulder:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6465,unsh067,(Nomad)Temporary Shoulder7,Komponen MAU,item:unitshoulder:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6466,unsh068,(Nomad)Temporary Shoulder8,Komponen MAU,item:unitshoulder:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+6467,unsh069,(Nomad)Temporary Shoulder9,Komponen MAU,item:unitshoulder:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+25665,iwuzh50,Advanced Strength Intense Launcher50(45),Senjata,item:weaponitem:8248,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+25776,iwsbd46,Baal Hamon's Black Stick Bid(Relic),Senjata,item:weaponitem:8494,226,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+25777,iwkbd46,Baal Hamon's Gun Blade(Relic),Senjata,item:weaponitem:8493,225,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+26038,iwuzb50,Endurance Intense Launcher50(45),Senjata,item:weaponitem:8242,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+26271,iwuzl50,Grand Intense Launcher50(45),Senjata,item:weaponitem:8252,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+26376,iwuzj50,Guardian Intense Launcher50(45),Senjata,item:weaponitem:8250,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+26638,iwuzc50,Pain Intense Launcher50(45),Senjata,item:weaponitem:8243,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+26921,iwuzk50,Sharp Intense Launcher50(45),Senjata,item:weaponitem:8251,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27025,iwuzd50,Smart Intense Launcher50(45),Senjata,item:weaponitem:8244,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27128,iwuzf50,Solid Intense Launcher50(45),Senjata,item:weaponitem:8246,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27300,iwuzg50,Strength Intense Launcher50(45),Senjata,item:weaponitem:8247,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27471,iwuze50,Strong Intense Launcher50(45),Senjata,item:weaponitem:8245,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27702,iwuzi50,Vampire Intense Launcher50(45),Senjata,item:weaponitem:8249,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27821,iwuza50,wind Intense Launcher50(45),Senjata,item:weaponitem:8241,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+27892,iwuqh50,Advanced Strength Intense Launcher50(46),Senjata,item:weaponitem:7588,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28006,iwuqb50,Endurance Intense Launcher50(46),Senjata,item:weaponitem:7582,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28132,iwuql50,Grand Intense Launcher50(46),Senjata,item:weaponitem:7592,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28195,iwuqj50,Guardian Intense Launcher50(46),Senjata,item:weaponitem:7590,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28281,iwuqc50,Pain Intense Launcher50(46),Senjata,item:weaponitem:7583,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28452,iwuqk50,Sharp Intense Launcher50(46),Senjata,item:weaponitem:7591,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28505,iwuqd50,Smart Intense Launcher50(46),Senjata,item:weaponitem:7584,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28566,iwuqf50,Solid Intense Launcher50(46),Senjata,item:weaponitem:7586,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28673,iwuqg50,Strength Intense Launcher50(46),Senjata,item:weaponitem:7587,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28777,iwuqe50,Strong Intense Launcher50(46),Senjata,item:weaponitem:7585,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28881,iwuqi50,Vampire Intense Launcher50(46),Senjata,item:weaponitem:7589,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+28934,iwuqa50,wind Intense Launcher50(46),Senjata,item:weaponitem:7581,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29012,iwumh50,Advanced Strength Intense Launcher50(47),Senjata,item:weaponitem:6928,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29229,iwumb50,Endurance Intense Launcher50(47),Senjata,item:weaponitem:6922,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29435,iwuml50,Grand Intense Launcher50(47),Senjata,item:weaponitem:6932,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29516,iwumj50,Guardian Intense Launcher50(47),Senjata,item:weaponitem:6930,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29703,iwumc50,Pain Intense Launcher50(47),Senjata,item:weaponitem:6923,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+29953,iwumk50,Sharp Intense Launcher50(47),Senjata,item:weaponitem:6931,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30042,iwumd50,Smart Intense Launcher50(47),Senjata,item:weaponitem:6924,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30120,iwumf50,Solid Intense Launcher50(47),Senjata,item:weaponitem:6926,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30274,iwumg50,Strength Intense Launcher50(47),Senjata,item:weaponitem:6927,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30425,iwume50,Strong Intense Launcher50(47),Senjata,item:weaponitem:6925,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30579,iwumi50,Vampire Intense Launcher50(47),Senjata,item:weaponitem:6929,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30662,iwuma50,wind Intense Launcher50(47),Senjata,item:weaponitem:6921,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30720,iwuvh50,Advanced Strength Intense Launcher50(48),Senjata,item:weaponitem:6268,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30829,iwuvb50,Endurance Intense Launcher50(48),Senjata,item:weaponitem:6262,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+30975,iwuvl50,Grand Intense Launcher50(48),Senjata,item:weaponitem:6272,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31032,iwuvj50,Guardian Intense Launcher50(48),Senjata,item:weaponitem:6270,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31121,iwuvc50,Pain Intense Launcher50(48),Senjata,item:weaponitem:6263,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31275,iwuvk50,Sharp Intense Launcher50(48),Senjata,item:weaponitem:6271,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31331,iwuvd50,Smart Intense Launcher50(48),Senjata,item:weaponitem:6264,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31387,iwuvf50,Solid Intense Launcher50(48),Senjata,item:weaponitem:6266,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31489,iwuvg50,Strength Intense Launcher50(48),Senjata,item:weaponitem:6267,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31591,iwuve50,Strong Intense Launcher50(48),Senjata,item:weaponitem:6265,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31693,iwuvi50,Vampire Intense Launcher50(48),Senjata,item:weaponitem:6269,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31748,iwuva50,wind Intense Launcher50(48),Senjata,item:weaponitem:6261,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+31850,iwukh50,Advanced Strength Intense Launcher50(49),Senjata,item:weaponitem:5608,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32001,iwukb50,Endurance Intense Launcher50(49),Senjata,item:weaponitem:5602,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32180,iwukl50,Grand Intense Launcher50(49),Senjata,item:weaponitem:5612,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32282,iwukj50,Guardian Intense Launcher50(49),Senjata,item:weaponitem:5610,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32382,iwukc50,Pain Intense Launcher50(49),Senjata,item:weaponitem:5603,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32629,iwukk50,Sharp Intense Launcher50(49),Senjata,item:weaponitem:5611,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32685,iwukd50,Smart Intense Launcher50(49),Senjata,item:weaponitem:5604,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32786,iwukf50,Solid Intense Launcher50(49),Senjata,item:weaponitem:5606,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+32936,iwukg50,Strength Intense Launcher50(49),Senjata,item:weaponitem:5607,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33083,iwuke50,Strong Intense Launcher50(49),Senjata,item:weaponitem:5605,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33231,iwuki50,Vampire Intense Launcher50(49),Senjata,item:weaponitem:5609,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33288,iwuka50,wind Intense Launcher50(49),Senjata,item:weaponitem:5601,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33422,iwujh50,Advanced Strength Intense Launcher50(50),Senjata,item:weaponitem:4948,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33469,iwuhh50,Advanced Strength Launcher50,Senjata,item:weaponitem:3976,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33543,iwsbd51,Baal Hamon's Black Stick Bid(Relic),Senjata,item:weaponitem:8496,226,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33544,iwkbd51,Baal Hamon's Gun Blade(Relic),Senjata,item:weaponitem:8495,225,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33816,iwujb50,Endurance Intense Launcher50(50),Senjata,item:weaponitem:4942,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+33862,iwuhb50,Endurance Launcher50,Senjata,item:weaponitem:3970,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34052,iwuhc50,Fine Launcher50,Senjata,item:weaponitem:3971,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34139,iwujl50,Grand Intense Launcher50(50),Senjata,item:weaponitem:4952,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34141,iwuhl50,Grand Launcher50,Senjata,item:weaponitem:3980,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34264,iwujj50,Guardian Intense Launcher50(50),Senjata,item:weaponitem:4950,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34311,iwuhj50,Guardian Launcher50,Senjata,item:weaponitem:3978,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34458,iwlub50,Intense Launcher50(B),Senjata,item:weaponitem:1599,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34543,iwlua50,Launcher50(A),Senjata,item:weaponitem:1598,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34605,iwujc50,Pain Intense Launcher50(50),Senjata,item:weaponitem:4943,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+34993,iwujk50,Sharp Intense Launcher50(50),Senjata,item:weaponitem:4951,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35040,iwuhk50,Sharp Launcher50,Senjata,item:weaponitem:3979,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35116,iwujd50,Smart Intense Launcher50(50),Senjata,item:weaponitem:4944,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35117,iwuhd50,Smart Launcher50,Senjata,item:weaponitem:3972,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35237,iwujf50,Solid Intense Launcher50(50),Senjata,item:weaponitem:4946,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35284,iwuhf50,Solid Launcher50,Senjata,item:weaponitem:3974,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35455,iwujg50,Strength Intense Launcher50(50),Senjata,item:weaponitem:4947,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35502,iwuhg50,Strength Launcher50,Senjata,item:weaponitem:3975,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35671,iwuje50,Strong Intense Launcher50(50),Senjata,item:weaponitem:4945,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35718,iwuhe50,Strong Launcher50,Senjata,item:weaponitem:3973,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35887,iwuji50,Vampire Intense Launcher50(50),Senjata,item:weaponitem:4949,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+35934,iwuhi50,Vampire Launcher50,Senjata,item:weaponitem:3977,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+36022,iwuja50,wind Intense Launcher50(50),Senjata,item:weaponitem:4941,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+36023,iwuha50,Wind Launcher50,Senjata,item:weaponitem:3969,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+47843,unba031,(Catapult)Temporary Back11,Komponen MAU,item:unitback:32,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47844,unba032,(Catapult)Temporary Back12,Komponen MAU,item:unitback:33,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47845,unba037,(Catapult)Temporary Back17,Komponen MAU,item:unitback:38,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47846,unba038,(Catapult)Temporary Back18,Komponen MAU,item:unitback:39,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47847,unba039,(Catapult)Temporary Back19,Komponen MAU,item:unitback:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47848,unba022,(Catapult)Temporary Back2,Komponen MAU,item:unitback:23,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47849,unba040,(Catapult)Temporary Back20,Komponen MAU,item:unitback:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47850,unba023,(Catapult)Temporary Back3,Komponen MAU,item:unitback:24,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47851,unba024,(Catapult)Temporary Back4,Komponen MAU,item:unitback:25,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47852,unba025,(Catapult)Temporary Back5,Komponen MAU,item:unitback:26,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47853,unba026,(Catapult)Temporary Back6,Komponen MAU,item:unitback:27,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47854,unba027,(Catapult)Temporary Back7,Komponen MAU,item:unitback:28,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47855,unba028,(Catapult)Temporary Back8,Komponen MAU,item:unitback:29,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47856,unba029,(Catapult)Temporary Back9,Komponen MAU,item:unitback:30,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47860,unhe028,(Catapult)Temporary Head8,Komponen MAU,item:unithead:27,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47861,unhe029,(Catapult)Temporary Head9,Komponen MAU,item:unithead:28,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47862,unlo031,(Catapult)Temporary Pants11,Komponen MAU,item:unitlower:30,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47866,unlo029,(Catapult)Temporary Pants9,Komponen MAU,item:unitlower:28,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47867,unup031,(Catapult)Temporary Shirt11,Komponen MAU,item:unitupper:30,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47871,unup029,(Catapult)Temporary Shirt9,Komponen MAU,item:unitupper:28,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47872,unar041,(Engineer)Temporary Arm1,Komponen MAU,item:unitarms:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47873,unar050,(Engineer)Temporary Arm10,Komponen MAU,item:unitarms:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47874,unar051,(Engineer)Temporary Arm11,Komponen MAU,item:unitarms:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47875,unar052,(Engineer)Temporary Arm12,Komponen MAU,item:unitarms:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47876,unar053,(Engineer)Temporary Arm13,Komponen MAU,item:unitarms:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47877,unar054,(Engineer)Temporary Arm14,Komponen MAU,item:unitarms:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47878,unar055,(Engineer)Temporary Arm15,Komponen MAU,item:unitarms:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47879,unar056,(Engineer)Temporary Arm16,Komponen MAU,item:unitarms:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47880,unar057,(Engineer)Temporary Arm17,Komponen MAU,item:unitarms:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47881,unar058,(Engineer)Temporary Arm18,Komponen MAU,item:unitarms:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47882,unar059,(Engineer)Temporary Arm19,Komponen MAU,item:unitarms:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47883,unar042,(Engineer)Temporary Arm2,Komponen MAU,item:unitarms:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47884,unar060,(Engineer)Temporary Arm20,Komponen MAU,item:unitarms:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47885,unar043,(Engineer)Temporary Arm3,Komponen MAU,item:unitarms:42,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47886,unar044,(Engineer)Temporary Arm4,Komponen MAU,item:unitarms:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47887,unar045,(Engineer)Temporary Arm5,Komponen MAU,item:unitarms:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47888,unar046,(Engineer)Temporary Arm6,Komponen MAU,item:unitarms:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47889,unar047,(Engineer)Temporary Arm7,Komponen MAU,item:unitarms:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47890,unar048,(Engineer)Temporary Arm8,Komponen MAU,item:unitarms:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47891,unar049,(Engineer)Temporary Arm9,Komponen MAU,item:unitarms:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47892,unba041,(Engineer)Temporary Back1,Komponen MAU,item:unitback:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47893,unba050,(Engineer)Temporary Back10,Komponen MAU,item:unitback:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47894,unba051,(Engineer)Temporary Back11,Komponen MAU,item:unitback:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47895,unba052,(Engineer)Temporary Back12,Komponen MAU,item:unitback:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47896,unba053,(Engineer)Temporary Back13,Komponen MAU,item:unitback:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47897,unba054,(Engineer)Temporary Back14,Komponen MAU,item:unitback:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47898,unba055,(Engineer)Temporary Back15,Komponen MAU,item:unitback:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47899,unba056,(Engineer)Temporary Back16,Komponen MAU,item:unitback:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47900,unba057,(Engineer)Temporary Back17,Komponen MAU,item:unitback:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47901,unba058,(Engineer)Temporary Back18,Komponen MAU,item:unitback:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47902,unba059,(Engineer)Temporary Back19,Komponen MAU,item:unitback:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47903,unba042,(Engineer)Temporary Back2,Komponen MAU,item:unitback:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47904,unba060,(Engineer)Temporary Back20,Komponen MAU,item:unitback:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47905,unba043,(Engineer)Temporary Back3,Komponen MAU,item:unitback:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47906,unba044,(Engineer)Temporary Back4,Komponen MAU,item:unitback:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47907,unba045,(Engineer)Temporary Back5,Komponen MAU,item:unitback:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47908,unba046,(Engineer)Temporary Back6,Komponen MAU,item:unitback:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47909,unba047,(Engineer)Temporary Back7,Komponen MAU,item:unitback:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47910,unba048,(Engineer)Temporary Back8,Komponen MAU,item:unitback:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47911,unba049,(Engineer)Temporary Back9,Komponen MAU,item:unitback:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47912,unhe041,(Engineer)Temporary Head1,Komponen MAU,item:unithead:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47913,unhe050,(Engineer)Temporary Head10,Komponen MAU,item:unithead:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47914,unhe051,(Engineer)Temporary Head11,Komponen MAU,item:unithead:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47915,unhe052,(Engineer)Temporary Head12,Komponen MAU,item:unithead:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47916,unhe053,(Engineer)Temporary Head13,Komponen MAU,item:unithead:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47917,unhe054,(Engineer)Temporary Head14,Komponen MAU,item:unithead:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47918,unhe055,(Engineer)Temporary Head15,Komponen MAU,item:unithead:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47919,unhe056,(Engineer)Temporary Head16,Komponen MAU,item:unithead:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47920,unhe057,(Engineer)Temporary Head17,Komponen MAU,item:unithead:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47921,unhe058,(Engineer)Temporary Head18,Komponen MAU,item:unithead:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47922,unhe059,(Engineer)Temporary Head19,Komponen MAU,item:unithead:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47923,unhe042,(Engineer)Temporary Head2,Komponen MAU,item:unithead:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47924,unhe060,(Engineer)Temporary Head20,Komponen MAU,item:unithead:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47925,unhe043,(Engineer)Temporary Head3,Komponen MAU,item:unithead:42,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47926,unhe044,(Engineer)Temporary Head4,Komponen MAU,item:unithead:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47927,unhe045,(Engineer)Temporary Head5,Komponen MAU,item:unithead:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47928,unhe046,(Engineer)Temporary Head6,Komponen MAU,item:unithead:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47929,unhe047,(Engineer)Temporary Head7,Komponen MAU,item:unithead:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47930,unhe048,(Engineer)Temporary Head8,Komponen MAU,item:unithead:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47931,unhe049,(Engineer)Temporary Head9,Komponen MAU,item:unithead:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47932,unlo041,(Engineer)Temporary Pants1,Komponen MAU,item:unitlower:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47933,unlo050,(Engineer)Temporary Pants10,Komponen MAU,item:unitlower:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47934,unlo051,(Engineer)Temporary Pants11,Komponen MAU,item:unitlower:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47935,unlo052,(Engineer)Temporary Pants12,Komponen MAU,item:unitlower:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47936,unlo053,(Engineer)Temporary Pants13,Komponen MAU,item:unitlower:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47937,unlo054,(Engineer)Temporary Pants14,Komponen MAU,item:unitlower:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47938,unlo055,(Engineer)Temporary Pants15,Komponen MAU,item:unitlower:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47939,unlo056,(Engineer)Temporary Pants16,Komponen MAU,item:unitlower:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47940,unlo057,(Engineer)Temporary Pants17,Komponen MAU,item:unitlower:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47941,unlo058,(Engineer)Temporary Pants18,Komponen MAU,item:unitlower:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47942,unlo059,(Engineer)Temporary Pants19,Komponen MAU,item:unitlower:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47943,unlo042,(Engineer)Temporary Pants2,Komponen MAU,item:unitlower:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47944,unlo060,(Engineer)Temporary Pants20,Komponen MAU,item:unitlower:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47945,unlo043,(Engineer)Temporary Pants3,Komponen MAU,item:unitlower:42,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47946,unlo044,(Engineer)Temporary Pants4,Komponen MAU,item:unitlower:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47947,unlo045,(Engineer)Temporary Pants5,Komponen MAU,item:unitlower:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47948,unlo046,(Engineer)Temporary Pants6,Komponen MAU,item:unitlower:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47949,unlo047,(Engineer)Temporary Pants7,Komponen MAU,item:unitlower:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47950,unlo048,(Engineer)Temporary Pants8,Komponen MAU,item:unitlower:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47951,unlo049,(Engineer)Temporary Pants9,Komponen MAU,item:unitlower:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47952,unup041,(Engineer)Temporary Shirt1,Komponen MAU,item:unitupper:40,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47953,unup050,(Engineer)Temporary Shirt10,Komponen MAU,item:unitupper:49,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47954,unup051,(Engineer)Temporary Shirt11,Komponen MAU,item:unitupper:50,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47955,unup052,(Engineer)Temporary Shirt12,Komponen MAU,item:unitupper:51,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47956,unup053,(Engineer)Temporary Shirt13,Komponen MAU,item:unitupper:52,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47957,unup054,(Engineer)Temporary Shirt14,Komponen MAU,item:unitupper:53,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47958,unup055,(Engineer)Temporary Shirt15,Komponen MAU,item:unitupper:54,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47959,unup056,(Engineer)Temporary Shirt16,Komponen MAU,item:unitupper:55,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47960,unup057,(Engineer)Temporary Shirt17,Komponen MAU,item:unitupper:56,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47961,unup058,(Engineer)Temporary Shirt18,Komponen MAU,item:unitupper:57,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47962,unup059,(Engineer)Temporary Shirt19,Komponen MAU,item:unitupper:58,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47963,unup042,(Engineer)Temporary Shirt2,Komponen MAU,item:unitupper:41,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47964,unup060,(Engineer)Temporary Shirt20,Komponen MAU,item:unitupper:59,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47965,unup043,(Engineer)Temporary Shirt3,Komponen MAU,item:unitupper:42,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47966,unup044,(Engineer)Temporary Shirt4,Komponen MAU,item:unitupper:43,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47967,unup045,(Engineer)Temporary Shirt5,Komponen MAU,item:unitupper:44,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47968,unup046,(Engineer)Temporary Shirt6,Komponen MAU,item:unitupper:45,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47969,unup047,(Engineer)Temporary Shirt7,Komponen MAU,item:unitupper:46,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47970,unup048,(Engineer)Temporary Shirt8,Komponen MAU,item:unitupper:47,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47971,unup049,(Engineer)Temporary Shirt9,Komponen MAU,item:unitupper:48,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47974,unba011,(Goliath)Temporary Back11,Komponen MAU,item:unitback:11,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47975,unba012,(Goliath)Temporary Back12,Komponen MAU,item:unitback:12,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47976,unba017,(Goliath)Temporary Back17,Komponen MAU,item:unitback:17,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47977,unba018,(Goliath)Temporary Back18,Komponen MAU,item:unitback:18,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47978,unba019,(Goliath)Temporary Back19,Komponen MAU,item:unitback:19,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47979,unba020,(Goliath)Temporary Back20,Komponen MAU,item:unitback:20,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47980,unba004,(Goliath)Temporary Back4,Komponen MAU,item:unitback:4,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47981,unba005,(Goliath)Temporary Back5,Komponen MAU,item:unitback:5,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47982,unba006,(Goliath)Temporary Back6,Komponen MAU,item:unitback:6,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47983,unba007,(Goliath)Temporary Back7,Komponen MAU,item:unitback:7,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47984,unba008,(Goliath)Temporary Back8,Komponen MAU,item:unitback:8,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47985,unba009,(Goliath)Temporary Back9,Komponen MAU,item:unitback:9,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47989,unhe008,(Goliath)Temporary Head8,Komponen MAU,item:unithead:7,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47990,unhe009,(Goliath)Temporary Head9,Komponen MAU,item:unithead:8,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47991,unlo011,(Goliath)Temporary Pants11,Komponen MAU,item:unitlower:10,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47995,unlo009,(Goliath)Temporary Pants9,Komponen MAU,item:unitlower:8,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+47996,unup011,(Goliath)Temporary Shirt11,Komponen MAU,item:unitupper:10,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48000,unup008,(Goliath)Temporary Shirt8,Komponen MAU,item:unitupper:7,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48001,unup009,(Goliath)Temporary Shirt9,Komponen MAU,item:unitupper:8,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48002,unar061,(Nomad)Temporary Arm1,Komponen MAU,item:unitarms:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48003,unar070,(Nomad)Temporary Arm10,Komponen MAU,item:unitarms:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48004,unar071,(Nomad)Temporary Arm11,Komponen MAU,item:unitarms:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48005,unar072,(Nomad)Temporary Arm12,Komponen MAU,item:unitarms:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48006,unar073,(Nomad)Temporary Arm13,Komponen MAU,item:unitarms:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48007,unar074,(Nomad)Temporary Arm14,Komponen MAU,item:unitarms:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48008,unar075,(Nomad)Temporary Arm15,Komponen MAU,item:unitarms:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48009,unar076,(Nomad)Temporary Arm16,Komponen MAU,item:unitarms:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48010,unar077,(Nomad)Temporary Arm17,Komponen MAU,item:unitarms:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48011,unar078,(Nomad)Temporary Arm18,Komponen MAU,item:unitarms:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48012,unar079,(Nomad)Temporary Arm19,Komponen MAU,item:unitarms:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48013,unar062,(Nomad)Temporary Arm2,Komponen MAU,item:unitarms:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48014,unar080,(Nomad)Temporary Arm20,Komponen MAU,item:unitarms:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48015,unar063,(Nomad)Temporary Arm3,Komponen MAU,item:unitarms:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48016,unar064,(Nomad)Temporary Arm4,Komponen MAU,item:unitarms:63,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48017,unar065,(Nomad)Temporary Arm5,Komponen MAU,item:unitarms:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48018,unar066,(Nomad)Temporary Arm6,Komponen MAU,item:unitarms:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48019,unar067,(Nomad)Temporary Arm7,Komponen MAU,item:unitarms:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48020,unar068,(Nomad)Temporary Arm8,Komponen MAU,item:unitarms:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48021,unar069,(Nomad)Temporary Arm9,Komponen MAU,item:unitarms:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48022,unba061,(Nomad)Temporary Back1,Komponen MAU,item:unitback:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48023,unba070,(Nomad)Temporary Back10,Komponen MAU,item:unitback:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48024,unba071,(Nomad)Temporary Back11,Komponen MAU,item:unitback:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48025,unba072,(Nomad)Temporary Back12,Komponen MAU,item:unitback:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48026,unba073,(Nomad)Temporary Back13,Komponen MAU,item:unitback:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48027,unba074,(Nomad)Temporary Back14,Komponen MAU,item:unitback:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48028,unba075,(Nomad)Temporary Back15,Komponen MAU,item:unitback:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48029,unba076,(Nomad)Temporary Back16,Komponen MAU,item:unitback:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48030,unba077,(Nomad)Temporary Back17,Komponen MAU,item:unitback:80,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48031,unba078,(Nomad)Temporary Back18,Komponen MAU,item:unitback:81,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48032,unba079,(Nomad)Temporary Back19,Komponen MAU,item:unitback:82,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48033,unba062,(Nomad)Temporary Back2,Komponen MAU,item:unitback:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48034,unba080,(Nomad)Temporary Back20,Komponen MAU,item:unitback:83,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48035,unba063,(Nomad)Temporary Back3,Komponen MAU,item:unitback:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48036,unba064,(Nomad)Temporary Back4,Komponen MAU,item:unitback:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48037,unba065,(Nomad)Temporary Back5,Komponen MAU,item:unitback:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48038,unba066,(Nomad)Temporary Back6,Komponen MAU,item:unitback:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48039,unba067,(Nomad)Temporary Back7,Komponen MAU,item:unitback:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48040,unba068,(Nomad)Temporary Back8,Komponen MAU,item:unitback:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48041,unba069,(Nomad)Temporary Back9,Komponen MAU,item:unitback:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48042,unhe061,(Nomad)Temporary Head1,Komponen MAU,item:unithead:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48043,unhe070,(Nomad)Temporary Head10,Komponen MAU,item:unithead:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48044,unhe071,(Nomad)Temporary Head11,Komponen MAU,item:unithead:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48045,unhe072,(Nomad)Temporary Head12,Komponen MAU,item:unithead:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48046,unhe073,(Nomad)Temporary Head13,Komponen MAU,item:unithead:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48047,unhe074,(Nomad)Temporary Head14,Komponen MAU,item:unithead:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48048,unhe075,(Nomad)Temporary Head15,Komponen MAU,item:unithead:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48049,unhe076,(Nomad)Temporary Head16,Komponen MAU,item:unithead:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48050,unhe077,(Nomad)Temporary Head17,Komponen MAU,item:unithead:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48051,unhe078,(Nomad)Temporary Head18,Komponen MAU,item:unithead:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48052,unhe079,(Nomad)Temporary Head19,Komponen MAU,item:unithead:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48053,unhe062,(Nomad)Temporary Head2,Komponen MAU,item:unithead:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48054,unhe080,(Nomad)Temporary Head20,Komponen MAU,item:unithead:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48055,unhe063,(Nomad)Temporary Head3,Komponen MAU,item:unithead:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48056,unhe064,(Nomad)Temporary Head4,Komponen MAU,item:unithead:63,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48057,unhe065,(Nomad)Temporary Head5,Komponen MAU,item:unithead:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48058,unhe066,(Nomad)Temporary Head6,Komponen MAU,item:unithead:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48059,unhe067,(Nomad)Temporary Head7,Komponen MAU,item:unithead:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48060,unhe068,(Nomad)Temporary Head8,Komponen MAU,item:unithead:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48061,unhe069,(Nomad)Temporary Head9,Komponen MAU,item:unithead:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48062,unlo061,(Nomad)Temporary Pants1,Komponen MAU,item:unitlower:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48063,unlo070,(Nomad)Temporary Pants10,Komponen MAU,item:unitlower:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48064,unlo071,(Nomad)Temporary Pants11,Komponen MAU,item:unitlower:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48065,unlo072,(Nomad)Temporary Pants12,Komponen MAU,item:unitlower:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48066,unlo073,(Nomad)Temporary Pants13,Komponen MAU,item:unitlower:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48067,unlo074,(Nomad)Temporary Pants14,Komponen MAU,item:unitlower:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48068,unlo075,(Nomad)Temporary Pants15,Komponen MAU,item:unitlower:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48069,unlo076,(Nomad)Temporary Pants16,Komponen MAU,item:unitlower:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48070,unlo077,(Nomad)Temporary Pants17,Komponen MAU,item:unitlower:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48071,unlo078,(Nomad)Temporary Pants18,Komponen MAU,item:unitlower:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48072,unlo079,(Nomad)Temporary Pants19,Komponen MAU,item:unitlower:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48073,unlo062,(Nomad)Temporary Pants2,Komponen MAU,item:unitlower:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48074,unlo080,(Nomad)Temporary Pants20,Komponen MAU,item:unitlower:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48075,unlo063,(Nomad)Temporary Pants3,Komponen MAU,item:unitlower:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48076,unlo064,(Nomad)Temporary Pants4,Komponen MAU,item:unitlower:63,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48077,unlo065,(Nomad)Temporary Pants5,Komponen MAU,item:unitlower:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48078,unlo066,(Nomad)Temporary Pants6,Komponen MAU,item:unitlower:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48079,unlo067,(Nomad)Temporary Pants7,Komponen MAU,item:unitlower:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48080,unlo068,(Nomad)Temporary Pants8,Komponen MAU,item:unitlower:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48081,unlo069,(Nomad)Temporary Pants9,Komponen MAU,item:unitlower:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48082,unup061,(Nomad)Temporary Shirt1,Komponen MAU,item:unitupper:60,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48083,unup070,(Nomad)Temporary Shirt10,Komponen MAU,item:unitupper:69,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48084,unup071,(Nomad)Temporary Shirt11,Komponen MAU,item:unitupper:70,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48085,unup072,(Nomad)Temporary Shirt12,Komponen MAU,item:unitupper:71,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48086,unup073,(Nomad)Temporary Shirt13,Komponen MAU,item:unitupper:72,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48087,unup074,(Nomad)Temporary Shirt14,Komponen MAU,item:unitupper:73,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48088,unup075,(Nomad)Temporary Shirt15,Komponen MAU,item:unitupper:74,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48089,unup076,(Nomad)Temporary Shirt16,Komponen MAU,item:unitupper:75,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48090,unup077,(Nomad)Temporary Shirt17,Komponen MAU,item:unitupper:76,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48091,unup078,(Nomad)Temporary Shirt18,Komponen MAU,item:unitupper:77,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48092,unup079,(Nomad)Temporary Shirt19,Komponen MAU,item:unitupper:78,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48093,unup062,(Nomad)Temporary Shirt2,Komponen MAU,item:unitupper:61,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48094,unup080,(Nomad)Temporary Shirt20,Komponen MAU,item:unitupper:79,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48095,unup063,(Nomad)Temporary Shirt3,Komponen MAU,item:unitupper:62,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48096,unup064,(Nomad)Temporary Shirt4,Komponen MAU,item:unitupper:63,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48097,unup065,(Nomad)Temporary Shirt5,Komponen MAU,item:unitupper:64,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48098,unup066,(Nomad)Temporary Shirt6,Komponen MAU,item:unitupper:65,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48099,unup067,(Nomad)Temporary Shirt7,Komponen MAU,item:unitupper:66,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48100,unup068,(Nomad)Temporary Shirt8,Komponen MAU,item:unitupper:67,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48101,unup069,(Nomad)Temporary Shirt9,Komponen MAU,item:unitupper:68,100,,unavailable,hidden-placeholder,MAU source icon index 100; no corresponding artwork in supplied pack
+48102,unlo004,Advance Goliath Leg,Komponen MAU,item:unitlower:3,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48103,unup004,Advance Pressed Armor,Komponen MAU,item:unitupper:3,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48104,unlo006,Annex Goliath Leg,Komponen MAU,item:unitlower:5,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48106,unar027,Electronic Dynamo Launcher,Komponen MAU,item:unitarms:26,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48107,unar007,Exploding Punch,Komponen MAU,item:unitarms:6,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48108,unup005,F.Coating Protect,Komponen MAU,item:unitupper:4,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48109,unlo007,F.Reflect Leg,Komponen MAU,item:unitlower:6,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48110,unup024,Heavy Catapult Armor,Komponen MAU,item:unitupper:23,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48111,unlo024,Heavy Catapult Leg,Komponen MAU,item:unitlower:23,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48112,unlo026,High Density Catapult Leg,Komponen MAU,item:unitlower:25,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48113,unup027,High Density Slender Armor,Komponen MAU,item:unitupper:26,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48114,unlo027,High Density Slender Leg,Komponen MAU,item:unitlower:26,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48116,unba002,Light Back,Komponen MAU,item:unitback:2,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48117,unba003,Normal Booster Back,Komponen MAU,item:unitback:3,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48118,unup025,Slender Armor,Komponen MAU,item:unitupper:24,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48119,unbe000,Unarmed Back,Komponen MAU,item:unitback:42,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48120,unbn000,Unarmed Back,Komponen MAU,item:unitback:63,100,,unavailable,visible,MAU source icon index 100; no corresponding artwork in supplied pack
+48625,evddd04,Broken Crystal,Alat & lainnya,item:eventitem:3,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+48628,evddd01,Broken Tombstone,Alat & lainnya,item:eventitem:0,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+48713,unbu036,Cleaner-CT,Amunisi,item:unitbullet:37,25,,unavailable,visible,No verified artwork for this source item/index
+48753,evddd03,Crystal of fire,Alat & lainnya,item:eventitem:2,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+48755,iydon01,Dalant,Material,item:bootyitem:1804,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49129,evddd02,Key of Darkness,Alat & lainnya,item:eventitem:1,0,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49521,icata01,Not Available,Alat & lainnya,item:forceitem:56,53,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49522,icata02,Not Available,Alat & lainnya,item:forceitem:57,54,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49523,icata03,Not Available,Alat & lainnya,item:forceitem:58,55,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49524,icata04,Not Available,Alat & lainnya,item:forceitem:59,56,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49525,icdts01,Not Available,Alat & lainnya,item:forceitem:13,10,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49526,icdts02,Not Available,Alat & lainnya,item:forceitem:14,11,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49527,icdts03,Not Available,Alat & lainnya,item:forceitem:15,12,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49528,icfta01,Not Available,Alat & lainnya,item:forceitem:40,37,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49529,icfta02,Not Available,Alat & lainnya,item:forceitem:41,38,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49530,icfta03,Not Available,Alat & lainnya,item:forceitem:42,39,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49531,icfta04,Not Available,Alat & lainnya,item:forceitem:43,40,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49532,ichts01,Not Available,Alat & lainnya,item:forceitem:25,22,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49533,ichts02,Not Available,Alat & lainnya,item:forceitem:26,23,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49534,ichts03,Not Available,Alat & lainnya,item:forceitem:27,24,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49535,ictta01,Not Available,Alat & lainnya,item:forceitem:72,69,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49536,ictta02,Not Available,Alat & lainnya,item:forceitem:73,70,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49537,ictta03,Not Available,Alat & lainnya,item:forceitem:74,71,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49538,ictta04,Not Available,Alat & lainnya,item:forceitem:75,72,,unavailable,hidden-placeholder,"Source image is literal Default/NO IMAGE, not item artwork"
+49540,iynwa00,Nuclear Controller(Accretia),Material,item:bootyitem:576,398,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49541,iynwb00,Nuclear Controller(Bellato),Material,item:bootyitem:574,396,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49542,iynwc00,Nuclear Controller(Cora),Material,item:bootyitem:575,397,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49708,iymap02,Ruined Nature Hologram,Material,item:bootyitem:593,416,,unavailable,visible,"Source image is literal Default/NO IMAGE, not item artwork"
+49716,unbu037,Scatter-CTX,Amunisi,item:unitbullet:38,26,,unavailable,visible,No verified artwork for this source item/index
