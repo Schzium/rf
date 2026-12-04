@@ -100,3 +100,21 @@ body.jobs-view .section-heading,body.jobs-view .controls,body.jobs-view #chips,b
 
 .rf-client-item .rf-ammo-list>summary{list-style:none}.rf-client-item .rf-ammo-list>summary::-webkit-details-marker{display:none}
 .rf-client-table .rf-slots{display:flex;flex-wrap:wrap;gap:2px;letter-spacing:0;line-height:1;align-items:center}.rf-client-table .rf-slots img{display:block;width:18px;height:25px;object-fit:contain;border:0;background:none}
+
+/* Compact, at most two title lines; the full readable name remains accessible. */
+.rf-item-info.rf-client-item .rf-client-header .rf-item-name{font:600 16px/1.25 Arial,sans-serif!important;min-width:0;flex:1;text-align:left;margin:0;padding:0;overflow:hidden;overflow-wrap:normal;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;max-height:2.5em}
+.rf-client-header{align-items:center;gap:12px;margin-bottom:15px;min-width:0}.rf-client-header>.portrait{width:46px;height:46px;min-width:46px;flex-basis:46px}.rf-client-header>.portrait img{max-width:100%;max-height:100%}
+.card h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+/* Non-action surfaces no longer lift, point, or toggle. */
+article.card,.monster-card,.monster-card>summary,.atlas-legend-row,.item-spoiler-trigger,.job-choice,.job-class-photo,summary{cursor:default}
+.card:hover{transform:none;border-color:#bda15a;box-shadow:0 2px 8px #5d441115}.card-top:hover,.card-body:hover{cursor:default}
+.card-view,.rf-disclosure-button,.job-select-button,.job-view-button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;border:1px solid #b79a51;border-radius:5px;background:#292315;color:#ffe2a0;font-size:11px;line-height:1.3;font-weight:500;padding:7px 11px;min-height:30px;white-space:nowrap;text-decoration:none;box-shadow:none}
+.card-view:hover,.rf-disclosure-button:hover,.job-select-button:hover,.job-view-button:hover{background:#44351c;border-color:#d4b34c}
+.card-foot{align-items:center}.card-view{margin-left:auto;flex-shrink:0}.card-foot .card-view{color:#ffe2a0}
+summary{list-style:none}summary::-webkit-details-marker{display:none}.monster-toggle-label:after,.monster-card[open] .monster-toggle-label:after,.atlas-legend-name:after,.atlas-legend-entry[open] .atlas-legend-name:after,.item-spoiler-trigger .mob-drop-name:after,.item-spoiler[open]>.item-spoiler-trigger .mob-drop-name:after{content:none!important}
+summary>.rf-disclosure-button{margin-left:10px}.atlas-legend-row>.rf-disclosure-button{padding:5px 8px;min-height:28px;font-size:10px;flex-shrink:0}.item-spoiler-trigger .rf-disclosure-button{margin-top:5px;padding:4px 9px;min-height:26px;font-size:10px}.item-spoiler-trigger:hover .mob-drop-name>span{text-decoration:none}
+.rf-original-name>summary,.rf-item-acquisition>summary,.rf-item-conditions>summary{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.job-class-photo{display:flex;flex-direction:column;align-items:stretch}.job-class-photo>.job-select-button{margin:6px;min-height:32px}.job-class-photo:hover{transform:none}.job-class-photo>img{display:block;width:100%;height:auto}
+.job-choice{display:grid;grid-template-columns:auto minmax(0,1fr);cursor:default}.job-choice>.job-view-button{grid-column:1/-1;justify-self:end;margin-top:4px;padding:5px 10px;min-height:28px;font-size:10px}.job-choice:hover{transform:none}
+.rf-reference-link,.job-extra-reference,.job-reference-note>a{display:inline-block;padding:4px 8px;border:1px solid #6c7390;border-radius:4px;text-decoration:none}
+@media(max-width:600px){.rf-item-info.rf-client-item .rf-client-header .rf-item-name{font-size:16px!important}.rf-client-header{gap:10px}.rf-client-header>.portrait{width:42px;height:42px;min-width:42px;flex-basis:42px}.job-select-button{padding:5px;font-size:10px}.job-choice>.job-view-button{padding:5px 9px}.atlas-legend-row{gap:6px}}

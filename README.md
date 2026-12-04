@@ -1,9 +1,18 @@
+# RF DB — Simple ammo, normal titles, explicit action buttons
+
+- Ammo is one short family label, e.g. Bow, Beam Bow, Launcher, Faust Launcher. Special Ammo is simply Purse Charger. No ammunition lists, counts or expanders.
+- ItemInfo titles use a normal 16px font and at most two lines, not the previous oversized heading. The full displayed name remains accessible via title/aria-label.
+- 3,954 redundant Type-C weapon level suffixes, e.g. Cannon(25), are removed from displayed names in catalogue and ItemInfo. This suffix equals Required Level25 in the source, which remains in the Required Level row. Original raw names/codes are unchanged and available with the Source Show button. Accessory and Leon variant numbers are not stripped.
+- Item and map cards are noninteractive articles: only their View button opens details. Monster cards, map legend rows, drop items and disclosures use explicit Show/Hide/View buttons; names, pictures and whole rows do not toggle them.
+- Class portraits use Select buttons and promotion cards use View buttons. Race tabs, filters, map toolbar and exact square map marker buttons remain proper controls. Blank map/backdrop clicks no longer close or reset anything; use Close or toolbar buttons. Keyboard Escape is retained.
+- One shared aligned ItemInfo table, all source stats/effects/PT/drops, complete linked Force data, real artwork, and the offline/update mechanism are preserved.
+
 # RF DB — Reference ItemInfo layout
 
 - ItemInfo follows the supplied RFDatabase screenshot: icon left of the title; one continuous label/value table; Special Effects, Upgrade and Trade in the same table; [Description] below it.
 - Every label ends at the same horizontal position and every value starts at the same horizontal position, including Ammo and Special Effects. There are no separately sized header/equipment/stats grids.
 - Ability names appear only in the item name. Special Effects use concise actual effects such as Increase maximum HP/FP by 5% and Increase moving speed by 1.00. No repeated Advanced Strength/Wind/Sharp prefix, Equipment effects heading, Stats & requirements heading, or explanatory filler.
-- Ammo and Special Ammo use the source compatibility markers and exact ammunition records. The first name is visible; expand the row for all matching variants. No public ammunition balance imported.
+- Ammo and Special Ammo use the source compatibility markers and exact ammunition records. The row shows only its simple source-derived weapon/ammo family (for example Bow, Beam Bow, Launcher or Faust Launcher), not individual ammunition names or variant counts. No public ammunition balance imported.
 - Original name/code/grade and acquisition remain available in disclosures. Complete linked Force data and all per-item effects/penalties are preserved. Set-tier definitions remain unavailable, not invented.
 
 # RF DB — Equipment ability explanations, all grades
@@ -55,7 +64,7 @@ Buka `DESCRIPTION_COVERAGE.json` untuk angka aktual paket ini. CSV memuat status
 
 ## Upload: sekarang TIDAK ADA folder icons
 
-1. Ekstrak `RF_DB_REFERENCE_ITEMINFO.zip`.
+1. Ekstrak `RF_DB_SIMPLE_BUTTONS.zip`.
 2. Buka repository GitHub → **Add file → Upload files**.
 3. Pilih **semua file hasil ekstrak sekaligus**, lalu unggah dan **Commit changes**.
 4. Semua file sudah sejajar: `index.html`, `manifest.webmanifest`, `sw.js`, `app-install.js`, `app-install.css`, `english-ui.js`, `jobs.js`, `jobs-data.js`, `jobs-art.js`, `favicon.ico`, `icon-192.png`, `icon-512.png`, `maskable-512.png`, `apple-touch-icon.png`, `README.md`, dan `RELEASE.json`, dan `ITEM_AUDIT.csv`, `ITEM_IMAGE_AUDIT.csv`, `ITEM_IMAGE_ISSUES.csv`. `.nojekyll` opsional jika tidak terlihat pada pemilih file.
