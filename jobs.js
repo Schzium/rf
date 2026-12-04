@@ -53,16 +53,15 @@ function skillCard(r,t){const outer=E('article','job-skill-record');outer.datase
 window.RFJobs={data,named,byCode,children,links,skillMap,open:openJobs,showJob,skillCard,jump,name,jobSkills,playerSkills,usefulSkill};
 })();
 
-// One selected-class table, one level position at a time. EXP values come only from the original EXP tables.
+// One selected-class table, one level position at a time. Caps come from the original family tables.
 (()=>{'use strict';
 const data=window.RFPTData;if(!data)return;
-const E=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n},fmt=n=>n.toLocaleString('en-US');
+const E=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=String(text);return n};
 let context=null,step=1;
 const panel=E('section','pt-progression');panel.id='pt-progression';panel.setAttribute('aria-label','Class PT guide');
 function model(race,category,selected=null){const J=window.RFJobs,root=J.named.find(r=>r.m_nRaceCode===race&&r.m_nClass===category&&r.m_nGrade===0);return {race,category,r:selected||root,root,maxLevel:data.maxLevel,name:J.name}}
-function curve(info){return info.id==='special'&&context.race!==2?'specialOther':info.curve}
 function move(delta){step=Math.max(1,Math.min(data.maxLevel,step+delta));render();const b=document.getElementById(delta>0?'pt-next':'pt-prev'),other=document.getElementById(delta>0?'pt-prev':'pt-next');(b.disabled?other:b).focus({preventScroll:true})}
-function gain(n){return E('span',n>0?'pt-gain':'pt-flat','(+'+fmt(n)+')')}
+function gain(n){return E('span',n>0?'pt-gain':'pt-flat','(+'+n+')')}
 function render(){
  if(!context)return;const c=context,rows=data.caps[c.category];step=Math.max(1,Math.min(data.maxLevel,step));const prev=step>1?rows[step-2]:null,cur=rows[step-1];
  panel.replaceChildren();Object.assign(panel.dataset,{category:String(c.category),race:String(c.race),code:c.r.m_strCode,step:String(step),maxLevel:String(data.maxLevel)});
@@ -71,12 +70,11 @@ function render(){
  const prevB=E('button','pt-nav-button','← Prev'),nextB=E('button','pt-nav-button','Next →'),label=E('span','pt-level-label');prevB.id='pt-prev';nextB.id='pt-next';prevB.type=nextB.type='button';prevB.disabled=step===1;nextB.disabled=step===data.maxLevel;prevB.setAttribute('aria-label','Previous level');nextB.setAttribute('aria-label','Next level');label.id='pt-level-label';label.setAttribute('aria-live','polite');label.setAttribute('aria-atomic','true');
  label.append('Level '+step);if(step>1)label.append(' ',gain(1));
  prevB.onclick=()=>move(-1);nextB.onclick=()=>move(1);nav.append(prevB,label,nextB);panel.append(nav);
- const wrap=E('div','pt-table-wrap'),table=E('table','pt-level-changes'),head=E('thead'),tr=E('tr');for(const t of ['PT','Cap','EXP']){const th=E('th','',t);th.scope='col';tr.append(th)}head.append(tr);table.append(head);const body=E('tbody');
- data.lines.forEach((info,j)=>{const cap=cur[j+1],points=data.curves[curve(info)],exp=points[cap-1],capGain=prev?cap-prev[j+1]:null,expGain=prev?exp-points[prev[j+1]-1]:null,row=E('tr');row.dataset.line=info.id;row.dataset.cap=cap;row.dataset.exp=exp;const name=E('th','',info.label);name.scope='row';
+ const wrap=E('div','pt-table-wrap'),table=E('table','pt-level-changes'),head=E('thead'),tr=E('tr');for(const t of ['PT','Cap']){const th=E('th','',t);th.scope='col';tr.append(th)}head.append(tr);table.append(head);const body=E('tbody');
+ data.lines.forEach((info,j)=>{const cap=cur[j+1],capGain=prev?cap-prev[j+1]:null,row=E('tr');row.dataset.line=info.id;row.dataset.cap=cap;const name=E('th','',info.label);name.scope='row';
  const capCell=E('td','pt-cap-value');capCell.append(String(cap));if(capGain!==null)capCell.append(' ',gain(capGain));
- const expCell=E('td','pt-exp-value');expCell.append(fmt(exp));if(expGain!==null)expCell.append(' ',gain(expGain));
- row.append(name,capCell,expCell);body.append(row)});table.append(body);wrap.append(table);panel.append(wrap);
- panel.append(E('p','pt-note','EXP = PT EXP of this cap from the original EXP table. (+..) = added by reaching this level.'),E('p','pt-scope','Standard '+c.name(c.root)+' caps · PT release / cross-class overrides not included.'));
+ row.append(name,capCell);body.append(row)});table.append(body);wrap.append(table);panel.append(wrap);
+ panel.append(E('p','pt-note','How it fills: each event gives raw PT = 5 × (floor(level/10)+1) in the original server code, and the server then scales it by its own PT rate. Caps below are universal; fill speed follows the rate of each server.'),E('p','pt-scope','Standard '+c.name(c.root)+' caps · PT release / cross-class overrides not included.'));
 }
 window.RFPTUI={data,model,get context(){return context},show(race,category,selected=null){context=model(race,category,selected);const detail=document.getElementById('job-detail'),mount=selected?detail.querySelector('.job-route'):document.querySelector('.jobs-content');mount.after(panel);render()},render};
 })();
