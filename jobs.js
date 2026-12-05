@@ -19,7 +19,7 @@ const section=E('section','jobs-section');section.id='jobs-section';section.hidd
 const tab=button('Class',()=>openJobs(),'tab');tab.id='jobs-tab';tab.dataset.tab='jobs';const navIcon=document.createElementNS('http://www.w3.org/2000/svg','svg');navIcon.setAttribute('viewBox','0 0 24 24');navIcon.setAttribute('fill','none');navIcon.setAttribute('stroke','currentColor');navIcon.setAttribute('stroke-width','1.5');const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M9 3h6v5H9zM2 16h6v5H2zM16 16h6v5h-6zM12 8v4M5 16v-4h14v4');navIcon.append(path);tab.prepend(navIcon);document.querySelector('.tabs').append(tab);
 for(const b of document.querySelectorAll('.tab:not(#jobs-tab)')){const old=b.onclick;b.onclick=e=>{document.body.classList.remove('jobs-view');section.hidden=true;old?.call(b,e)}}
 const sel={race:null,base:null,lv30:undefined,lv40:null};
-const heading=E('div','jobs-heading');heading.append(E('span','job-eyebrow','CLASS'),E('h2','','Choose your path'));
+const heading=E('div','jobs-heading');heading.append(E('h2','','Classes'));
 const crumbs=E('div','wiz-crumbs');crumbs.id='wiz-crumbs';crumbs.setAttribute('aria-label','Path steps');
 const content=E('div','jobs-content'),detail=E('div','job-detail');detail.id='job-detail';section.append(heading,crumbs,content,detail);
 const baseOf=(race,fam)=>named.find(r=>r.m_nRaceCode===race&&r.m_nClass===fam&&r.m_nGrade===0);
@@ -28,29 +28,30 @@ function step(){if(sel.race===null)return 1;if(sel.base===null)return 2;if(sel.l
 function openJobs(){document.body.classList.add('jobs-view');document.body.dataset.view='jobs';document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===tab));section.hidden=false;draw()}
 function wizCard(label,sub,fn,cls='',img=null,aria=null){const b=button('',fn,'wiz-card '+cls);if(aria){b.setAttribute('aria-label',aria);b.setAttribute('aria-pressed','false')}if(img)b.append(img);const text=E('span','wiz-card-text');text.append(E('b','',label));if(sub)text.append(E('small','',sub));b.append(text);return b}
 function crumbChip(text,go,active){const b=button(text,go,'wiz-chip'+(active?' active':''));b.setAttribute('aria-label','Go back to '+text);return b}
-function drawCrumbs(){crumbs.replaceChildren();const st=step();if(st===1&&!sel.race!==null)return;
+function drawCrumbs(){crumbs.replaceChildren();const st=step();
  const items=[];if(sel.race!==null)items.push(['1 · '+races[sel.race],()=>{sel.race=null;sel.base=null;sel.lv30=undefined;sel.lv40=null;draw()},st>1]);
  if(sel.base!==null)items.push(['2 · '+types[byCode.get(sel.base).m_nClass],()=>{sel.base=null;sel.lv30=undefined;sel.lv40=null;draw()},st>2]);
  if(sel.lv30!==undefined&&sel.lv30!==null)items.push(['3 · '+name(byCode.get(sel.lv30)),()=>{sel.lv30=undefined;sel.lv40=null;draw()},st>3]);
- if(sel.lv30===null)items.push(['3 · Stay base (no promote)',()=>{sel.lv30=undefined;sel.lv40=null;draw()},st>3]);
+ if(sel.lv30===null)items.push(['3 · No promote',()=>{sel.lv30=undefined;sel.lv40=null;draw()},st>3]);
  if(sel.lv40!==null)items.push(['4 · '+name(byCode.get(sel.lv40)),null,false]);
  for(const [t,go,act] of items)crumbs.append(go?crumbChip(t,go,act):E('span','wiz-chip active',t));}
 function draw(){drawCrumbs();content.replaceChildren();detail.replaceChildren();const st=step();
- if(st===0){if(sel.lv30===null)renderBase(byCode.get(sel.base));else showJob(byCode.get(sel.lv40||sel.lv30));return}
+ if(st!==0&&window.RFPTUI?.hide)window.RFPTUI.hide();
+ if(st===0){if(sel.lv30===null)renderBase(byCode.get(sel.base));else showJob(byCode.get(sel.lv40||sel.lv30));detail.scrollIntoView({block:'start'});return}
  if(st===1){content.append(E('h3','wiz-title','1 · Pick a race'));const grid=E('div','wiz-grid');
-  for(const i of [2,0,1])grid.append(wizCard(races[i],'3 races · class paths',()=>{sel.race=i;sel.base=null;sel.lv30=undefined;sel.lv40=null;draw()},'',null,races[i]));content.append(grid);return}
- if(st===2){const base=byCode.get(sel.base);content.append(E('h3','wiz-title','2 · Pick a starting class'));const grid=E('div','wiz-grid wiz-grid-photo');
-  for(const r of gradeN(sel.race,0)){const img=E('img');img.src=window.RFJobArt.baseClass[sel.race+'/'+r.m_nClass];img.alt=races[sel.race]+' '+types[r.m_nClass];img.width=161;img.height=277;grid.append(wizCard(types[r.m_nClass],'Base class · Lv. 1-30',()=>{sel.base=r.m_strCode;sel.lv30=undefined;sel.lv40=null;draw()},'wiz-photo',img,races[sel.race]+' '+types[r.m_nClass]))}
+  for(const i of [2,0,1])grid.append(wizCard(races[i],'',()=>{sel.race=i;sel.base=null;sel.lv30=undefined;sel.lv40=null;draw()},'',null,races[i]));content.append(grid);return}
+ if(st===2){content.append(E('h3','wiz-title','2 · Pick a starting class'),E('p','wiz-hint','Your class from Lv. 1 to 29.'));const grid=E('div','wiz-grid wiz-grid-photo');
+  for(const r of gradeN(sel.race,0)){const box=E('span','wiz-photo-box'),img=E('img');img.src=window.RFJobArt.baseClass[sel.race+'/'+r.m_nClass];img.alt=races[sel.race]+' '+types[r.m_nClass];img.loading='lazy';box.append(img);grid.append(wizCard(types[r.m_nClass],'Lv. 1-29',()=>{sel.base=r.m_strCode;sel.lv30=undefined;sel.lv40=null;draw()},'wiz-photo',box,races[sel.race]+' '+types[r.m_nClass]))}
   content.append(grid);return}
- if(st===3){const base=byCode.get(sel.base),fam=base.m_nClass;content.append(E('h3','wiz-title','3 · Pick your Lv. 30 class'),E('p','wiz-hint','Pure continues your own family; Cross promotes into another family (never into Spiritualist). Caps are measured per path.'));
-  const grid=E('div','wiz-grid');grid.append(wizCard('Stay '+name(base),'No promote · PT guide Lv. 1-50',()=>{sel.lv30=null;sel.lv40=null;draw()},'wiz-keep',null,'Stay '+name(base)+' without promoting'));
+ if(st===3){const base=byCode.get(sel.base),fam=base.m_nClass;content.append(E('h3','wiz-title','3 · Pick your Lv. 30 class'),E('p','wiz-hint','Pure stays in your family. Cross moves to another family.'));
+  const grid=E('div','wiz-grid');grid.append(wizCard('No promote','Stay '+name(base),()=>{sel.lv30=null;sel.lv40=null;draw()},'wiz-keep',null,'Stay '+name(base)+' without promoting'));
   content.append(grid);
-  for(const f of [0,1,2,3]){if(f===2&&fam!==2)continue;const g=gradeN(sel.race,1,f);if(!g.length)continue;const label=f===fam?'Continue '+types[f]+' (pure)':'Cross into '+types[f];const grid2=E('div','wiz-grid');
-   for(const r of g)grid2.append(wizCard(name(r),label+' · Lv. 30',()=>{sel.lv30=r.m_strCode;sel.lv40=null;draw()},'','',name(r)));
+  for(const f of [0,1,2,3]){if(f===2&&fam!==2)continue;const g=gradeN(sel.race,1,f);if(!g.length)continue;const label=f===fam?'Pure':'Cross into '+types[f];const grid2=E('div','wiz-grid');
+   for(const r of g)grid2.append(wizCard(name(r),'',()=>{sel.lv30=r.m_strCode;sel.lv40=null;draw()},'',icon(r),name(r)));
    content.append(E('p','wiz-group',label),grid2)}
   return}
- if(st===4){const lv30=byCode.get(sel.lv30);content.append(E('h3','wiz-title','4 · Pick your Lv. 40 line'),E('p','wiz-hint','The Lv. 40 promote adds no PT cap bonus on this server.'));
-  const grid=E('div','wiz-grid');for(const r of gradeN(sel.race,2,lv30.m_nClass))grid.append(wizCard(name(r),types[lv30.m_nClass]+' line · Lv. 40',()=>{sel.lv40=r.m_strCode;draw()},'','',name(r)));
+ if(st===4){const lv30=byCode.get(sel.lv30);content.append(E('h3','wiz-title','4 · Pick your Lv. 40 class'),E('p','wiz-hint','The Lv. 40 promote adds no PT cap bonus.'));
+  const grid=E('div','wiz-grid');for(const r of gradeN(sel.race,2,lv30.m_nClass))grid.append(wizCard(name(r),'',()=>{sel.lv40=r.m_strCode;draw()},'',icon(r),name(r)));
   content.append(grid);return}
 }
 function renderBase(base){detail.replaceChildren();detail.dataset.code=base.m_strCode;sel.base=base.m_strCode;
@@ -60,8 +61,11 @@ function renderBase(base){detail.replaceChildren();detail.dataset.code=base.m_st
 }
 function jump(c){const r=byCode.get(c);if(!r)return;sel.race=r.m_nRaceCode;sel.base=baseOf(r.m_nRaceCode,r.m_nClass).m_strCode;sel.lv30=r.m_nGrade===0?null:(r.m_nGrade===1?r.m_strCode:gradeN(r.m_nRaceCode,1,r.m_nClass)[0].m_strCode);sel.lv40=r.m_nGrade===2?r.m_strCode:null;draw();if(r.m_nGrade===1)showJob(r)}
 function pathButton(c){return button(name(byCode.get(c)),()=>jump(c),'job-path-link')}
+function siblingRow(r){const sibs=named.filter(x=>x.m_nRaceCode===r.m_nRaceCode&&x.m_nClass===r.m_nClass&&x.m_nGrade===r.m_nGrade&&x.m_strCode!==r.m_strCode);if(!sibs.length)return null;
+ const row=E('div','job-siblings');row.append(E('span','job-siblings-label',r.m_nGrade===1?'Other Lv. 30 classes':'Other Lv. 40 classes'));for(const s of sibs)row.append(pathButton(s.m_strCode));return row}
 function showJob(r){if(!r||r.m_nGrade===0){renderBase(r);return}detail.replaceChildren();detail.dataset.code=r.m_strCode;
  const top=E('div','job-detail-title'),text=E('div','job-title-text');text.append(E('small','',races[r.m_nRaceCode]+' · '+types[r.m_nClass]),E('h3','',name(r)),E('span','job-stage',r.m_nGrade===1?'Lv. 30 promotion':'Lv. 40 promotion'));top.append(icon(r),text);detail.append(top);
+ const sibs=siblingRow(r);if(sibs)detail.append(sibs);
  const base=byCode.get(sel.base)||baseOf(r.m_nRaceCode,r.m_nClass),lv30=(sel.lv30&&byCode.get(sel.lv30))||(r.m_nGrade===2?gradeN(r.m_nRaceCode,1,r.m_nClass)[0]:r);
  window.RFPTUI?.show(r.m_nRaceCode,base.m_nClass,r,[name(base),lv30?name(lv30):null,r.m_nGrade===2?name(r):null]);
  const overview=window.RFDetailUI?.classOverview(r);if(overview)detail.append(overview);const skills=jobSkills(r);if(skills.length){const head=E('div','job-skills-title');head.append(E('h4','','Skills'));const note=E('p','job-reference-note');note.append('Reference descriptions · ');const a=E('a','','RF Online Wiki');a.href='https://wiki.rfdatabase.net/'+['bellato','cora','accretia'][r.m_nRaceCode];a.target='_blank';a.rel='noopener noreferrer';note.append(a,'.');head.append(note);detail.append(head);for(const skill of skills)detail.append(skillCard(skill,'classskill'))}else detail.append(E('p','job-empty-skills','No class-specific skills are linked to this class.'));
@@ -112,5 +116,5 @@ function render(){
  if(step===end)panel.append(E('p','pt-note',c.base?'All PT lines reach their base ceiling at Lv.50; the server sheet has no no-promote data above Lv.50.':'All PT lines are capped (GM) at this level; caps do not change above Level '+end+'.'));
  panel.append(E('p','pt-note','Bar points are the exact numbers behind the in-game PT bar: bar % × this EXP = points gained. The chat +5 is a different unit (raw): one hit = raw 5 × (floor(level/10)+1) × EP × rate; on a low-level mob at rate 1× that is about 5,300–6,200 bar points per hit. (+..) = added by reaching this level.'),E('p','pt-scope','Caps measured on this server · levels 1-29 = server tables · race does not change caps.'));
 }
-window.RFPTUI={data,model,get context(){return context},show(race,origin,selected=null,labels=null){const m=model(race,origin,selected);if(!m)return;m.labels=labels||(m.baseRoot?[window.RFJobs.name(m.baseRoot)]:[]);context=m;step=Math.min(step,m.block.end);const detail=document.getElementById('job-detail'),mount=detail&&detail.childNodes.length?detail:document.querySelector('.jobs-content');mount.after(panel);render()},render};
+window.RFPTUI={data,model,get context(){return context},show(race,origin,selected=null,labels=null){const m=model(race,origin,selected);if(!m)return;m.labels=labels||(m.baseRoot?[window.RFJobs.name(m.baseRoot)]:[]);context=m;step=Math.min(step,m.block.end);const detail=document.getElementById('job-detail');if(detail&&detail.childNodes.length){const anchor=detail.querySelector('.job-siblings')||detail.querySelector('.job-detail-title');if(anchor)anchor.after(panel);else detail.prepend(panel)}else{const c=document.querySelector('.jobs-content');(c||document.body).after?c?.after(panel):document.body.append(panel)}render()},render,hide(){panel.remove()}};
 })();
