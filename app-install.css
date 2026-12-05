@@ -135,3 +135,7 @@ summary[data-button-only]>.rf-disclosure-button{margin-left:10px}
 
 .pt-gain{color:#1e7e34;font-weight:600}.pt-flat{color:#9a8964;font-weight:400}
 .pt-level-changes thead th:nth-child(2){width:30%}.pt-level-changes thead th:last-child{width:46%}
+
+.pt-origin{display:flex;align-items:center;gap:8px;margin:0 0 12px;font:600 10px/1.4 Arial,sans-serif;color:#8a7546}
+.pt-origin select{min-width:150px;min-height:34px;border:1px solid #d8c89f;border-radius:6px;background:#fffdf7;color:#45371c;padding:5px 8px;font:400 12px Arial,sans-serif}
+.pt-promo{font:600 11px/1.5 Arial,sans-serif;color:#7a5b1e;background:#f7edd2;border:1px solid #e4d39f;border-radius:6px;padding:6px 9px;margin:0 0 10px}
