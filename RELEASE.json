@@ -1,6 +1,6 @@
 {
   "name": "RF DB",
-  "release": "4a36dc9d0bf88719",
+  "release": "d2d85508a1683aa2",
   "sourceHTMLSHA256": "096fae61bb3dc46ba08b3b84d8e247d1f86f9ff673d9ec175a09ad2651113ed9",
   "indexHTMLSHA256": "92a29e85b4609f9445248d7e3934a88361db51e61835632c5df31dc9870ee763",
   "language": "en",
@@ -1656,41 +1656,7 @@
   "jobDescriptionsAvailable": true,
   "jobDescriptionsSource": "User-authorized public reference summaries; GoMMO source tables unchanged",
   "offlinePrecacheAssets": 15,
-  "tests": {
-    "status": "PASS",
-    "release": "4a36dc9d0bf88719",
-    "browserHarness": "rf-pwa-preview/rf-pt-next-prev-checks.html?demo",
-    "browserResult": "RF DB PT MEASURED PASS · 26372 checks",
-    "harnessSHA256": "0f66dac58d4087305e8dcf98a1335a47af2a5cf7d597cebfa3f8e569ea123d9f",
-    "integrity": {
-      "status": "PASS",
-      "release": "4a36dc9d0bf88719",
-      "playerPayloadByteIdenticalToDeliveredClassPath": true,
-      "nineGoMMOTablesExact": true,
-      "itemSourceJoins": 50664,
-      "monsterVariantSourceJoins": 1317,
-      "coverageCSVRows": 52303,
-      "allPublicReferenceURLsValidHTTPS": true,
-      "mapIdentity": "18 exact / 2 explicitly shared families / ambiguous Cora rejected",
-      "canonicalGzipUnchanged": true,
-      "noServerOperations": true
-    },
-    "scope": "Owner-measured PT caps: levels 1-29 = server family tables; level 30+ = owner-leveled promote/cross caps per origin x destination family (combat_pt.xlsx), pure ends (GM) at 48, cross at 50; race never changes caps; promotion rows show the measured post-promote caps (ss1).",
-    "checks": [
-      "Measured matrix (13 blocks) embedded: warrior/ranger/specialist ACC+BELL+CORA sheets and spiritualist 4 blocks (Candra/Psyper/Caster/Summoner by lv31 fingerprint vs their base rows).",
-      "Owner ss1-ss6 asserted exactly: promote row 38/27/33/33/33; lv31 42/30/36/36/36; lv40 82/55/66/66/66; lv43 range 66; lv44 melee GM 99; lv48 shield/defense/launcher GM.",
-      "Base classes end at 30 (pure row only), no selector; promoted classes offer every measured origin of their race (Accretia 3, Bellato/Cora 4) with pure default; switch preserves level position and re-renders from the origin base rows.",
-      "Guide ends at measured GM level (48/50) with a capped note; never extrapolates above the sheet.",
-      "Promote badge at 30 and 40; (+..) gains computed against the previous row including the promotion jump; EXP (bar) unit-labelled note retained; width 320-1100 fit.",
-      "Previous full regression (items/PT art/Force/maps/navigation/offline assets) retained; numeric EXP curves 7681 CPU checks unchanged."
-    ],
-    "numericAudit": "Unchanged audited curves; thresholds now rendered only to measured levels.",
-    "limits": [
-      "Measured caps are owner-leveled server-authentic data (xlsx kept as source, sha256 recorded); levels above the sheet end are GM, not extrapolated.",
-      "Standard scope: no PT release/cross-class beyond the measured matrix, no server overrides, no live character reads.",
-      "No game server/PT operations/deployment/physicalAndroidtest claimed."
-    ]
-  },
+  "tests": "PASS",
   "descriptionCoverage": {
     "itemsWithPublicDescription": 5458,
     "monstersWithPublicDescription": 0,
@@ -1766,8 +1732,8 @@
       "sha256": "f387df9a8f157e35363df1231bbab0f23896ad556be422e0a253dfbd46773bab"
     },
     "app-install.css": {
-      "bytes": 51381,
-      "sha256": "655a219f9ffcec637cd1cdf6c94f080b6a7d56b2c3983f6e120fb2f4df42f686"
+      "bytes": 52738,
+      "sha256": "d4de0b88fef82dba9a5f32c6e4693632e296b33c29713ad86126dd4b980f44ca"
     },
     "app-install.js": {
       "bytes": 3738,
@@ -1814,8 +1780,8 @@
       "sha256": "fce758a45e306e8c61e8576e7a1384ceb85bc896148619ea2163ea9de7327e18"
     },
     "jobs.js": {
-      "bytes": 63439,
-      "sha256": "a9e96bcc804e337533fe808f41c410298a05d4f4223cd48a4112d34fd4429033"
+      "bytes": 68735,
+      "sha256": "87cbece5ed55960858f753baaccb454094a018e2a44affeff442519dbc38b889"
     },
     "manifest.webmanifest": {
       "bytes": 827,
@@ -1827,7 +1793,7 @@
     },
     "sw.js": {
       "bytes": 2163,
-      "sha256": "b83e5af36a75eb2562d989ac2dc5b3041902cd75c9f44495a17b9a99571daa09"
+      "sha256": "f2a3fc7fd69aee17154f62f1fec90589ef418d16df698ab817ed1df0021a465f"
     }
   }
 }
